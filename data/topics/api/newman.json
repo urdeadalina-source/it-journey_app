@@ -20,7 +20,7 @@
   "definition_en": "Newman is Postman's command-line tool — it runs an exported Postman collection straight from a terminal or a CI pipeline, without the GUI.",
   "remember": [
     "It runs the exact same collection you built in the Postman GUI.",
-    "Get it with `npm i -g newman`, then export your collection from Postman as a `.json` file.",
+    "Install it with `npm install -g newman`, then export your collection from Postman as a `.json` file.",
     "Run it with `newman run collection.json` — add `-e environment.json` to use an environment (base URL, tokens).",
     "It fits naturally into CI/CD — no graphical app needed on the build agent.",
     "It reports pass/fail per request and assertion, and exits with a non-zero status code if any test fails — that is what lets a pipeline fail the build automatically."

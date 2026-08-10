@@ -19,12 +19,13 @@ BANNED_PHRASES = (
     "exists to solve a practical problem",
     "open chatgpt",
     "open any ai",
-    "install ",
     "create an account",
     "use cursor",
-    "kubectl ",
     "company vpn",
 )
+# Note: real, verified commands (e.g. "npm install", "kubectl get pods") are
+# allowed — they are not banned outright. Reviewers should still check that
+# any command in a lesson is accurate, not hallucinated.
 
 # Remember bullets should be concepts, not product demos / story examples
 EXAMPLEISH = re.compile(

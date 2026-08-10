@@ -32,7 +32,7 @@
   "definition_en": "Kubernetes runs and manages containers across a group of machines. It places them, restarts them, scales them, and connects them on a network.",
   "remember": [
     "Desired state reconciliation restarts and reschedules workloads when reality drifts.",
-    "Inspect the cluster with the Kubernetes CLI — list pods, services, and nodes.",
+    "Inspect the cluster with `kubectl` — `kubectl get pods`, `kubectl get svc`, `kubectl get nodes`.",
     "It solves multi-host operation beyond one container on one server.",
     "Pods are the smallest deployable units; they land on nodes in the cluster."
   ],
