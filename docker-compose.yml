@@ -5,6 +5,8 @@ services:
     restart: unless-stopped
     ports:
       - "127.0.0.1:${IT_JOURNEY_PUBLIC_PORT:-5000}:5000"
+    environment:
+      - FEEDBACK_EMAIL=${FEEDBACK_EMAIL:-}
     read_only: true
     tmpfs:
       - /tmp
