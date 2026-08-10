@@ -1,0 +1,32 @@
+{
+  "id": "devops_nexus",
+  "title": "Nexus",
+  "category": "DevOps",
+  "difficulty": 2,
+  "estimated_minutes": 10,
+  "prerequisites": [
+    "devops_registry"
+  ],
+  "related_concepts": [
+    "Registry",
+    "Maven",
+    "npm",
+    "Docker"
+  ],
+  "related_topics": [
+    "devops_registry",
+    "devops_maven",
+    "devops_npm",
+    "devops_docker"
+  ],
+  "definition_ro": "Nexus (Sonatype Nexus Repository) este un manager de artefacte care poate găzdui în același loc mai multe tipuri de registry — Maven, npm, Docker, PyPI — cu proxy și caching pentru pachete externe.",
+  "what_is_it": "Nexus (Sonatype Nexus Repository) is an artifact manager that can host several registry types in one place — Maven, npm, Docker, PyPI — with proxying and caching for external packages.",
+  "definition_en": "Nexus (Sonatype Nexus Repository) is an artifact manager that can host several registry types in one place — Maven, npm, Docker, PyPI — with proxying and caching for external packages.",
+  "remember": [
+    "One Nexus instance can serve as the Maven, npm, and Docker registry for a team, instead of one tool per type.",
+    "A proxy repository caches packages pulled from a public source (like npmjs or Docker Hub), so rebuilds do not always hit the internet.",
+    "A hosted repository stores your own built artifacts — the ones your team publishes.",
+    "Cleanup and retention policies matter — artifact registries grow indefinitely without them."
+  ],
+  "interview_question": "What is the difference between a proxy repository and a hosted repository in Nexus?"
+}

@@ -10,12 +10,14 @@
   "related_concepts": [
     "Helm",
     "CI CD",
-    "Cloud"
+    "Cloud",
+    "Chef"
   ],
   "related_topics": [
     "devops_helm",
     "devops_ci_cd",
-    "cloud_cloud"
+    "cloud_cloud",
+    "devops_chef"
   ],
   "definition_ro": "Infrastructure as Code (IaC) înseamnă să definești servere, rețele și resurse cloud în fișiere (adesea în git), nu doar dând click-uri într-o consolă.",
   "what_is_it": "Infrastructure as Code (IaC) means defining servers, networks, and cloud resources in files (often in git) instead of only clicking in a console.",

@@ -1,0 +1,28 @@
+{
+  "id": "devops_cluster",
+  "title": "Cluster",
+  "category": "DevOps",
+  "difficulty": 1,
+  "estimated_minutes": 10,
+  "prerequisites": [
+    "hardware_server"
+  ],
+  "related_concepts": [
+    "Kubernetes",
+    "Worker Node"
+  ],
+  "related_topics": [
+    "devops_kubernetes",
+    "devops_worker_node"
+  ],
+  "definition_ro": "Un cluster este un grup de mașini (noduri) care lucrează împreună și sunt gestionate ca un singur sistem — ca o aplicație sau o sarcină să se poată întinde pe mai multe noduri, nu doar pe unul singur.",
+  "what_is_it": "A cluster is a group of machines (nodes) that work together and are managed as one system — so an app or workload can spread across many nodes instead of depending on a single one.",
+  "definition_en": "A cluster is a group of machines (nodes) that work together and are managed as one system — so an app or workload can spread across many nodes instead of depending on a single one.",
+  "remember": [
+    "Nodes in a cluster can fail individually without necessarily taking the whole system down.",
+    "A scheduler (like Kubernetes) decides which node runs which workload across the cluster.",
+    "Clusters usually have different node roles — e.g. control-plane nodes managing the cluster, worker nodes running the actual workloads.",
+    "More nodes add capacity and resilience, but also more networking and coordination complexity."
+  ],
+  "interview_question": "Why can a cluster tolerate a single node failing, when a single standalone server cannot tolerate itself failing?"
+}

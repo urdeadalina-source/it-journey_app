@@ -1,0 +1,30 @@
+{
+  "id": "programming_opensource",
+  "title": "Open Source",
+  "category": "Programming",
+  "difficulty": 1,
+  "estimated_minutes": 10,
+  "prerequisites": [
+    "programming_software"
+  ],
+  "related_concepts": [
+    "Software",
+    "Library",
+    "Git Basics"
+  ],
+  "related_topics": [
+    "programming_software",
+    "programming_library",
+    "git_basics"
+  ],
+  "definition_ro": "Open source înseamnă că codul sursă e public și publicat sub o licență care permite altora să îl citească, folosească, modifice și redistribuie, cu condiții diferite după licență.",
+  "what_is_it": "Open source means the source code is public and released under a license that lets others read, use, modify, and redistribute it, with different conditions depending on the license.",
+  "definition_en": "Open source means the source code is public and released under a license that lets others read, use, modify, and redistribute it, with different conditions depending on the license.",
+  "remember": [
+    "The license decides what you may do — permissive licenses (MIT, Apache 2.0) allow almost anything; copyleft licenses (GPL) require derived work to stay open too.",
+    "Open source is not the same as free of cost — commercial products can also be built on or around it.",
+    "Public source code does not mean no support — many open-source projects still have maintainers, paid support, or a foundation behind them.",
+    "Linux, Python, and most web browsers are common open-source projects you already rely on."
+  ],
+  "interview_question": "What is the practical difference between a permissive license (like MIT) and a copyleft license (like GPL)?"
+}

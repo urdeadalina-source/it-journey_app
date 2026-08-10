@@ -1,7 +1,7 @@
 {
-  "id": "web_javascript",
+  "id": "programming_javascript",
   "title": "JavaScript Basics",
-  "category": "Web",
+  "category": "Programming",
   "difficulty": 1,
   "estimated_minutes": 10,
   "prerequisites": [
@@ -16,7 +16,7 @@
     "REST API"
   ],
   "related_topics": [
-    "web_languages",
+    "programming_languages",
     "devops_npm",
     "web_react",
     "web_html",

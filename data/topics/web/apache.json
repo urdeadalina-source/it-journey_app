@@ -1,0 +1,30 @@
+{
+  "id": "web_apache",
+  "title": "Apache HTTP Server",
+  "category": "Web",
+  "difficulty": 2,
+  "estimated_minutes": 10,
+  "prerequisites": [
+    "networking_http"
+  ],
+  "related_concepts": [
+    "Reverse Proxy",
+    "HTTP",
+    "HTTPS"
+  ],
+  "related_topics": [
+    "web_reverse_proxy",
+    "networking_http",
+    "security_https"
+  ],
+  "definition_ro": "Apache HTTP Server (httpd) este unul dintre cele mai folosite servere web — primește cereri HTTP/HTTPS și răspunde cu fișiere statice sau le trimite mai departe către o aplicație.",
+  "what_is_it": "Apache HTTP Server (httpd) is one of the most widely used web servers — it receives HTTP/HTTPS requests and answers with static files or forwards them to an application.",
+  "definition_en": "Apache HTTP Server (httpd) is one of the most widely used web servers — it receives HTTP/HTTPS requests and answers with static files or forwards them to an application.",
+  "remember": [
+    "Virtual hosts let one server answer for multiple domains on the same IP.",
+    "It can act as a reverse proxy, forwarding requests to an app server behind it.",
+    "Configuration is mostly declarative — directives in config files, not code.",
+    "Modules (like `mod_ssl`, `mod_proxy`) add features such as TLS termination or proxying."
+  ],
+  "interview_question": "What is a virtual host in Apache, and why is it useful?"
+}

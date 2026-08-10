@@ -17,6 +17,7 @@
       "networking_ip_address",
       "networking_subnet_mask",
       "networking_tcp_udp",
+      "networking_bit_byte",
       "networking_dns",
       "web_dns",
       "networking_dhcp",
@@ -27,8 +28,11 @@
       "networking_vpn",
       "networking_bonding",
       "networking_protocols",
+      "networking_ldap",
+      "networking_socket",
       "networking_http",
       "networking_load_balancer",
+      "networking_proxy",
       "networking_checklist"
     ]
   },
@@ -86,8 +90,13 @@
       "linux_scp",
       "linux_cron",
       "linux_netstat",
+      "linux_tcpdump",
+      "networking_wireshark",
       "linux_routing_table",
-      "linux_traceroute"
+      "linux_traceroute",
+      "programming_cmd",
+      "programming_powershell",
+      "linux_wsl"
     ]
   },
   "ai_day": {
@@ -154,7 +163,7 @@
   "cloud_devops_chain": {
     "id": "cloud_devops_chain",
     "title": "Cloud → Docker → K8s chain",
-    "description": "Cloud, storage, Docker, Kubernetes, Helm, IaC, OpenStack, OpenSearch, logs, full API stack, microservices.",
+    "description": "Cloud, storage, Docker, Kubernetes, clusters, Helm, IaC, Chef, OpenStack, OpenSearch, logs, microservices, and reverse proxies.",
     "topic_ids": [
       "hardware_server",
       "cloud_virtual_machine",
@@ -167,24 +176,55 @@
       "cloud_openstack",
       "devops_containers",
       "devops_docker",
+      "devops_cluster",
+      "devops_worker_node",
+      "devops_edge_node",
       "devops_kubernetes",
+      "devops_ingress",
       "devops_helm",
       "devops_iac",
+      "devops_chef",
+      "devops_cookbook",
+      "devops_knife",
       "devops_skaffold",
       "monitoring_logs",
       "cloud_opensearch",
+      "devops_microservices",
+      "web_reverse_proxy",
+      "web_apache"
+    ]
+  },
+  "api_day": {
+    "id": "api_day",
+    "title": "API Day",
+    "description": "REST, SOAP, GraphQL, WebSocket, status codes, gateways, and the tools to explore and test APIs (curl, Postman, Newman, Swagger, OpenAPI).",
+    "topic_ids": [
       "api_rest",
       "api_json",
       "api_http_methods",
-      "api_curl",
       "api_status_codes",
-      "api_openapi",
       "api_soap",
       "api_graphql",
-      "api_postman",
-      "devops_microservices",
+      "api_websocket",
       "api_gateway",
-      "web_reverse_proxy"
+      "api_openapi",
+      "api_swagger",
+      "api_curl",
+      "api_postman",
+      "api_newman"
+    ]
+  },
+  "testing_tools": {
+    "id": "testing_tools",
+    "title": "Testing Tools",
+    "description": "Hands-on test automation tools — Selenium, Cypress, Robot Framework, Cucumber, pytest, and JMeter.",
+    "topic_ids": [
+      "qa_selenium",
+      "qa_cypress",
+      "qa_robot",
+      "qa_cucumber",
+      "qa_pytest",
+      "qa_jmeter"
     ]
   },
   "build_delivery_day": {
@@ -200,6 +240,7 @@
       "devops_build",
       "devops_pipeline",
       "devops_registry",
+      "devops_nexus",
       "devops_ci_cd",
       "devops_docker"
     ]
@@ -247,23 +288,22 @@
       "git_conflict",
       "web_html",
       "web_css",
-      "web_languages",
-      "web_javascript",
       "web_react",
-      "web_java",
-      "web_python",
       "qa_test_types",
       "qa_black_white_box",
+      "qa_manual_automated",
       "qa_unit_testing",
       "qa_integration_testing",
+      "qa_system_testing",
+      "qa_acceptance_testing",
+      "qa_uat",
       "qa_e2e_testing",
       "qa_functional_testing",
       "qa_smoke_sanity",
-      "qa_regression",
-      "qa_traceability_matrix",
       "qa_non_functional_testing",
       "qa_performance_testing",
-      "qa_uat",
+      "qa_regression",
+      "qa_traceability_matrix",
       "qa_troubleshooting",
       "qa_rca"
     ]
@@ -274,19 +314,27 @@
     "description": "Scripts, functions, classes, objects, core data structures, and Python web frameworks (Flask, Django, Streamlit).",
     "topic_ids": [
       "programming_software",
+      "programming_opensource",
       "programming_script",
+      "programming_cli",
       "programming_function",
       "programming_library",
+      "programming_framework",
       "programming_class",
       "programming_object",
       "programming_string",
+      "programming_ascii",
       "programming_list",
       "programming_tuple",
       "programming_dictionary",
-      "web_python",
-      "web_flask",
-      "web_django",
-      "web_streamlit"
+      "programming_languages",
+      "programming_java",
+      "programming_javascript",
+      "programming_rust",
+      "programming_python",
+      "programming_flask",
+      "programming_django",
+      "programming_streamlit"
     ]
   }
 }

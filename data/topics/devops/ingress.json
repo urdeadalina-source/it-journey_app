@@ -1,0 +1,28 @@
+{
+  "id": "devops_ingress",
+  "title": "Ingress",
+  "category": "DevOps",
+  "difficulty": 2,
+  "estimated_minutes": 10,
+  "prerequisites": [
+    "devops_kubernetes"
+  ],
+  "related_concepts": [
+    "Kubernetes",
+    "Reverse Proxy"
+  ],
+  "related_topics": [
+    "devops_kubernetes",
+    "web_reverse_proxy"
+  ],
+  "definition_ro": "În Kubernetes, un Ingress este o resursă care definește regulile de rutare HTTP(S) în cluster — care hostname/path merge la care serviciu — pusă în aplicare de un ingress controller, care face efectiv rutarea.",
+  "what_is_it": "In Kubernetes, an Ingress is a resource that defines HTTP(S) routing rules into the cluster — which hostname/path goes to which service — enforced by an ingress controller that actually does the routing.",
+  "definition_en": "In Kubernetes, an Ingress is a resource that defines HTTP(S) routing rules into the cluster — which hostname/path goes to which service — enforced by an ingress controller that actually does the routing.",
+  "remember": [
+    "The Ingress resource is just rules; an ingress controller (like an nginx-based one) is the running component that applies them.",
+    "One Ingress can route many hostnames/paths to different backend services, instead of one load balancer per service.",
+    "It typically also handles TLS termination for the domains it fronts.",
+    "Without a running ingress controller, an Ingress resource on its own does nothing."
+  ],
+  "interview_question": "What is the difference between the Ingress resource and an ingress controller?"
+}

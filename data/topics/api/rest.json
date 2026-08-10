@@ -29,7 +29,7 @@
   "remember": [
     "JSON is a common representation format.",
     "Stateless requests are a common REST constraint in practice.",
-    "Resource URLs should name nouns; verbs usually stay in the HTTP method.",
+    "Resource URLs should name nouns (`/orders/42`); verbs usually stay in the HTTP method (`GET`, `POST`).",
     "HTTP methods express the action on a resource."
   ],
   "interview_question": "What is a REST API in plain English?"

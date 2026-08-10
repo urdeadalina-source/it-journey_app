@@ -18,7 +18,7 @@
   "definition_en": "Hashing turns data into a fixed-size fingerprint. It is one-way — not meant to be reversed like encryption.",
   "remember": [
     "Password storage uses slow hashes plus salt.",
-    "A fixed input and salt yield the same hash; unique password salts make identical passwords differ.",
+    "A fixed input and salt yield the same hash — SHA-256 of `hello` is always `2cf24dba5fb0a...b9824`; unique password salts make identical passwords differ.",
     "Fast general-purpose hashes are the wrong tool for password storage.",
     "Hashing is one-way; encryption is designed to decrypt."
   ],

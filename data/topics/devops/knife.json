@@ -1,0 +1,28 @@
+{
+  "id": "devops_knife",
+  "title": "Knife",
+  "category": "DevOps",
+  "difficulty": 2,
+  "estimated_minutes": 10,
+  "prerequisites": [
+    "devops_cookbook"
+  ],
+  "related_concepts": [
+    "Chef",
+    "Cookbook"
+  ],
+  "related_topics": [
+    "devops_chef",
+    "devops_cookbook"
+  ],
+  "definition_ro": "Knife este unealta de linie de comandă a Chef pentru a vorbi cu un Chef server — încarcă cookbooks, înregistrează noduri și face bootstrap la mașini noi în management.",
+  "what_is_it": "Knife is Chef's command-line tool for talking to a Chef server — uploading cookbooks, registering nodes, and bootstrapping new machines into management.",
+  "definition_en": "Knife is Chef's command-line tool for talking to a Chef server — uploading cookbooks, registering nodes, and bootstrapping new machines into management.",
+  "remember": [
+    "`knife cookbook upload COOKBOOK_NAME` pushes a cookbook from your workstation to the Chef server.",
+    "`knife bootstrap ADDRESS -U USERNAME --sudo` installs the Chef client on a new node and registers it with the server.",
+    "It is the operator-facing CLI — the Chef client running on each node is what actually applies the configuration.",
+    "Most knife commands need valid credentials/keys for the target Chef server, similar to any remote admin tool."
+  ],
+  "interview_question": "What is the difference between what knife does and what the Chef client on a node does?"
+}

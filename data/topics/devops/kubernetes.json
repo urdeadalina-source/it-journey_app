@@ -12,14 +12,20 @@
     "Helm",
     "Skaffold",
     "Containers",
-    "Microservices"
+    "Microservices",
+    "Cluster",
+    "Worker Node",
+    "Ingress"
   ],
   "related_topics": [
     "devops_docker",
     "devops_helm",
     "devops_skaffold",
     "devops_containers",
-    "devops_microservices"
+    "devops_microservices",
+    "devops_cluster",
+    "devops_worker_node",
+    "devops_ingress"
   ],
   "definition_ro": "Kubernetes rulează și gestionează containere pe un grup de mașini. Le plasează, le repornește, le scalează și le leagă în rețea.",
   "what_is_it": "Kubernetes runs and manages containers across a group of machines. It places them, restarts them, scales them, and connects them on a network.",

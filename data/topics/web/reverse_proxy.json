@@ -10,12 +10,16 @@
   "related_concepts": [
     "API Gateway",
     "Load Balancer",
-    "HTTPS"
+    "HTTPS",
+    "Apache HTTP Server",
+    "Proxy"
   ],
   "related_topics": [
     "api_gateway",
     "networking_load_balancer",
-    "security_https"
+    "security_https",
+    "web_apache",
+    "networking_proxy"
   ],
   "definition_ro": "Un reverse proxy stă în fața serverelor web, acceptă cererile clienților și le înaintează către backend-uri — adesea adăugând TLS, rutare sau cache.",
   "what_is_it": "A reverse proxy sits in front of web servers, accepts client requests, and forwards them to backends — often adding TLS, routing, or caching.",

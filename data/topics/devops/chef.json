@@ -1,0 +1,30 @@
+{
+  "id": "devops_chef",
+  "title": "Chef",
+  "category": "DevOps",
+  "difficulty": 2,
+  "estimated_minutes": 10,
+  "prerequisites": [
+    "devops_iac"
+  ],
+  "related_concepts": [
+    "Infrastructure as Code",
+    "Cookbook",
+    "Knife"
+  ],
+  "related_topics": [
+    "devops_iac",
+    "devops_cookbook",
+    "devops_knife"
+  ],
+  "definition_ro": "Chef este o unealtă de configuration management — descrii starea dorită a unei mașini în rețete (recipes) bazate pe Ruby, iar un Chef client le aplică, ca mașina să convergă către acea stare.",
+  "what_is_it": "Chef is a configuration management tool — you describe a machine's desired state in Ruby-based recipes, and a Chef client applies them so the machine converges to that state.",
+  "definition_en": "Chef is a configuration management tool — you describe a machine's desired state in Ruby-based recipes, and a Chef client applies them so the machine converges to that state.",
+  "remember": [
+    "Recipes describe desired state (packages, files, services) rather than step-by-step imperative commands.",
+    "A Chef client runs on each managed node and periodically converges it toward the described state.",
+    "It is a peer to tools like Ansible and Puppet — same goal (config management), different language and architecture.",
+    "Recipes are grouped into cookbooks — Chef's packaging unit for reusable configuration."
+  ],
+  "interview_question": "What does it mean for a node to 'converge' in Chef?"
+}

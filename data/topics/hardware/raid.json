@@ -22,8 +22,8 @@
   "definition_en": "RAID combines several disks into one logical unit for redundancy, speed, or both. Common levels: RAID 0 stripes for speed with no redundancy, RAID 1 mirrors for redundancy, RAID 5/6 stripe with parity for a balance of both.",
   "remember": [
     "RAID 0 has no redundancy — losing one disk loses all data.",
-    "RAID 1 mirrors data, so it tolerates a full disk failure at half usable capacity.",
-    "RAID 5/6 use parity to survive one (or two) disk failures with less capacity overhead than mirroring.",
+    "RAID 1 mirrors data, so it tolerates a full disk failure at half usable capacity — two 1TB disks give 1TB usable.",
+    "RAID 5/6 use parity to survive one (or two) disk failures with less capacity overhead than mirroring — four 1TB disks in RAID 5 give about 3TB usable.",
     "RAID protects against disk failure, not against deletion, corruption, or a whole-server disaster — that still needs backups."
   ],
   "interview_question": "Does RAID replace the need for backups? Why or why not?"

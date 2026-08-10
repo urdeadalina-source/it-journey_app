@@ -23,7 +23,7 @@
   "what_is_it": "DHCP automatically gives a device IP settings: address, mask, gateway, and DNS, for a lease time.",
   "definition_en": "DHCP automatically gives a device IP settings: address, mask, gateway, and DNS, for a lease time.",
   "remember": [
-    "The lease binds an IP to a client for a limited time.",
+    "The lease binds an IP to a client for a limited time (commonly 24 hours), then it must renew.",
     "Options commonly also provide mask, gateway, and DNS servers.",
     "Without DHCP, hosts need static IP settings.",
     "A DHCP failure often looks like 'no network' even when the link is up."

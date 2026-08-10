@@ -1,0 +1,28 @@
+{
+  "id": "qa_cucumber",
+  "title": "Cucumber",
+  "category": "QA",
+  "difficulty": 2,
+  "estimated_minutes": 10,
+  "prerequisites": [
+    "qa_functional_testing"
+  ],
+  "related_concepts": [
+    "Functional Testing",
+    "Robot Framework"
+  ],
+  "related_topics": [
+    "qa_functional_testing",
+    "qa_robot"
+  ],
+  "definition_ro": "Cucumber este o unealtă BDD (behavior-driven development) care rulează teste scrise în Gherkin — pași Given/When/Then în limbaj aproape natural, ca oamenii de business și cei tehnici să citească același scenariu.",
+  "what_is_it": "Cucumber is a BDD (behavior-driven development) tool that runs tests written in Gherkin — plain-language Given/When/Then steps — so business and technical people can read the same scenario.",
+  "definition_en": "Cucumber is a BDD (behavior-driven development) tool that runs tests written in Gherkin — plain-language Given/When/Then steps — so business and technical people can read the same scenario.",
+  "remember": [
+    "Gherkin scenarios follow a `Given / When / Then` structure written in near-plain English.",
+    "Step definitions are the real code behind each Gherkin line — Cucumber matches text to code.",
+    "It aims to make acceptance criteria and automated tests the same readable document.",
+    "Poorly written steps can still hide complexity — Gherkin readability does not guarantee good test design."
+  ],
+  "interview_question": "What is the purpose of the Given/When/Then structure in a Cucumber scenario?"
+}

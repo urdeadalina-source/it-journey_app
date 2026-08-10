@@ -1,0 +1,30 @@
+{
+  "id": "qa_system_testing",
+  "title": "System Testing",
+  "category": "QA",
+  "difficulty": 1,
+  "estimated_minutes": 10,
+  "prerequisites": [
+    "qa_integration_testing"
+  ],
+  "related_concepts": [
+    "Integration Testing",
+    "End to End Testing",
+    "Acceptance Testing"
+  ],
+  "related_topics": [
+    "qa_integration_testing",
+    "qa_e2e_testing",
+    "qa_acceptance_testing"
+  ],
+  "definition_ro": "Testarea de sistem verifică toată aplicația integrată, ca produs finit, față de cerințele generale — nu un singur modul sau o singură legătură între două părți.",
+  "what_is_it": "System testing checks the whole integrated application together, as a finished product, against its overall requirements — not one module or one connection between two parts.",
+  "definition_en": "System testing checks the whole integrated application together, as a finished product, against its overall requirements — not one module or one connection between two parts.",
+  "remember": [
+    "It sits after integration testing in the classic test-level pyramid: unit → integration → system → acceptance.",
+    "It runs in an environment close to production, checking real user flows and both functional and non-functional requirements.",
+    "End-to-end (e2e) tests are a common automated technique for exercising this level, but system testing can also include manual and non-functional checks (performance, security).",
+    "A failure here can trace back to any lower layer — it does not pinpoint the broken module the way a unit test does."
+  ],
+  "interview_question": "Where does system testing sit between integration testing and acceptance testing, and what does it check that integration testing does not?"
+}

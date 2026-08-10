@@ -11,20 +11,22 @@
     "HTTP",
     "REST API",
     "Status Codes",
-    "curl"
+    "curl",
+    "WebSocket"
   ],
   "related_topics": [
     "networking_http",
     "api_rest",
     "api_status_codes",
-    "api_curl"
+    "api_curl",
+    "api_websocket"
   ],
   "definition_ro": "Metodele HTTP sunt verbele unei cereri: GET citește, POST de obicei creează sau trimite o acțiune, PUT de obicei înlocuiește o resursă, PATCH de obicei actualizează parțial, DELETE șterge — după convenția REST obișnuită.",
   "what_is_it": "HTTP methods are the verbs on a request: GET reads, POST usually creates or submits an action, PUT usually replaces a resource, PATCH usually updates partly, DELETE removes — by common REST convention.",
   "definition_en": "HTTP methods are the verbs on a request: GET reads, POST usually creates or submits an action, PUT usually replaces a resource, PATCH usually updates partly, DELETE removes — by common REST convention.",
   "remember": [
-    "GET should be safe/read-oriented in common practice.",
-    "PUT ≈ full replace; PATCH ≈ partial update (common convention).",
+    "GET should be safe/read-oriented in common practice (`GET /users/5` reads user 5).",
+    "PUT ≈ full replace; PATCH ≈ partial update (`PUT /users/5` replaces it, `PATCH /users/5` updates part of it).",
     "POST/PUT/PATCH/DELETE change server state by convention.",
     "Idempotency differs across methods and matters for retries."
   ],

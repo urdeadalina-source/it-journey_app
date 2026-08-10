@@ -9,11 +9,13 @@
   ],
   "related_concepts": [
     "Unit Testing",
+    "System Testing",
     "End to End Testing",
     "REST API"
   ],
   "related_topics": [
     "qa_unit_testing",
+    "qa_system_testing",
     "qa_e2e_testing",
     "api_rest"
   ],

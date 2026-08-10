@@ -1,0 +1,28 @@
+{
+  "id": "devops_cookbook",
+  "title": "Cookbook",
+  "category": "DevOps",
+  "difficulty": 2,
+  "estimated_minutes": 10,
+  "prerequisites": [
+    "devops_chef"
+  ],
+  "related_concepts": [
+    "Chef",
+    "Knife"
+  ],
+  "related_topics": [
+    "devops_chef",
+    "devops_knife"
+  ],
+  "definition_ro": "Un cookbook este unitatea de împachetare a Chef — un folder de recipes, template-uri și fișiere grupate ca să configureze o funcționalitate coerentă (de exemplu instalarea și configurarea unui server web).",
+  "what_is_it": "A cookbook is Chef's packaging unit — a folder of recipes, templates, and files bundled together to configure one coherent piece of functionality (like installing and configuring a web server).",
+  "definition_en": "A cookbook is Chef's packaging unit — a folder of recipes, templates, and files bundled together to configure one coherent piece of functionality (like installing and configuring a web server).",
+  "remember": [
+    "A cookbook usually targets one coherent piece of functionality, not the whole machine's entire configuration.",
+    "Recipes inside a cookbook are the actual steps; the cookbook is just the container that packages and versions them.",
+    "Cookbooks can depend on other cookbooks, similar to how a library depends on other libraries.",
+    "A Chef server (or local mode) stores and serves cookbook versions to the nodes that need them."
+  ],
+  "interview_question": "What is the relationship between a cookbook and a recipe in Chef?"
+}

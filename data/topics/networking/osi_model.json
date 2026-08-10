@@ -31,7 +31,7 @@
   "remember": [
     "All seven layers: Physical, Data Link, Network, Transport, Session, Presentation, Application.",
     "Layers 1–4 move and deliver data; 5–7 are closer to application conversations.",
-    "Real TCP/IP stacks map roughly to OSI — useful map, not a rigid law.",
+    "Real TCP/IP stacks map roughly to OSI — useful map, not a rigid law (IP ≈ layer 3, TCP ≈ layer 4, HTTP ≈ layer 7).",
     "Name the layer to narrow troubleshooting before changing random settings."
   ],
   "interview_question": "List the seven OSI layers in order from Layer 1 to Layer 7."

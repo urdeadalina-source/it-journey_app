@@ -21,7 +21,7 @@
   "what_is_it": "Prometheus is an open-source monitoring system that scrapes metrics, stores them as time series, and evaluates alert rules.",
   "definition_en": "Prometheus is an open-source monitoring system that scrapes metrics, stores them as time series, and evaluates alert rules.",
   "remember": [
-    "PromQL queries those time series.",
+    "PromQL queries those time series — `rate(http_requests_total[5m])` gives a per-second request rate.",
     "Alert rules evaluate conditions on the metrics.",
     "Pull-based scrape of targets is the common model.",
     "Exporters expose metrics from systems that do not speak Prometheus natively."

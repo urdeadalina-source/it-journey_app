@@ -1,0 +1,28 @@
+{
+  "id": "api_swagger",
+  "title": "Swagger",
+  "category": "APIs",
+  "difficulty": 1,
+  "estimated_minutes": 10,
+  "prerequisites": [
+    "api_openapi"
+  ],
+  "related_concepts": [
+    "OpenAPI",
+    "REST API"
+  ],
+  "related_topics": [
+    "api_openapi",
+    "api_rest"
+  ],
+  "definition_ro": "Swagger este setul de unelte (Swagger UI, Swagger Editor) construit în jurul specificației OpenAPI — Swagger UI transformă documentul OpenAPI într-o pagină web interactivă unde poți vedea și testa fiecare endpoint.",
+  "what_is_it": "Swagger is the tooling built around the OpenAPI specification — Swagger UI turns an OpenAPI document into an interactive web page where you can see and try each endpoint.",
+  "definition_en": "Swagger is the tooling built around the OpenAPI specification — Swagger UI turns an OpenAPI document into an interactive web page where you can see and try each endpoint.",
+  "remember": [
+    "OpenAPI is the specification (the document format); Swagger is the tooling built on top of it.",
+    "Swagger UI renders the spec as a browsable, clickable API page — no separate client needed to try a call.",
+    "The name predates OpenAPI — the Swagger Specification was donated and renamed OpenAPI in 2015.",
+    "Swagger Editor validates and previews an OpenAPI document while you write it."
+  ],
+  "interview_question": "What is the difference between OpenAPI and Swagger?"
+}

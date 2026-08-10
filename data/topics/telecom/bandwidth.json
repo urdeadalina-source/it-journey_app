@@ -11,13 +11,15 @@
     "Latency",
     "Network",
     "5G",
-    "Fiber"
+    "Fiber",
+    "Bits and Bytes"
   ],
   "related_topics": [
     "telecom_latency",
     "networking_network",
     "telecom_5g",
-    "telecom_fiber"
+    "telecom_fiber",
+    "networking_bit_byte"
   ],
   "definition_ro": "Bandwidth (lățimea de bandă) este cât de multe date poți transfera pe unitate de timp — capacitatea conductei, nu cât de repede răspunde legătura.",
   "what_is_it": "Bandwidth is how much data you can transfer per unit of time — the capacity of the pipe, not how quickly the link answers.",

@@ -1,0 +1,30 @@
+{
+  "id": "api_websocket",
+  "title": "WebSocket",
+  "category": "APIs",
+  "difficulty": 2,
+  "estimated_minutes": 10,
+  "prerequisites": [
+    "api_http_methods"
+  ],
+  "related_concepts": [
+    "HTTP Methods",
+    "REST API",
+    "TCP and UDP"
+  ],
+  "related_topics": [
+    "api_http_methods",
+    "api_rest",
+    "networking_tcp_udp"
+  ],
+  "definition_ro": "WebSocket este un protocol care deschide o conexiune persistentă, full-duplex, pornind de la o cerere HTTP obișnuită (un „upgrade”) — apoi ambele părți pot trimite mesaje oricând, fără o cerere nouă pentru fiecare.",
+  "what_is_it": "WebSocket is a protocol that opens a persistent, full-duplex connection starting from a normal HTTP request (an 'upgrade') — after that, either side can send messages anytime, without a new request for each one.",
+  "definition_en": "WebSocket is a protocol that opens a persistent, full-duplex connection starting from a normal HTTP request (an 'upgrade') — after that, either side can send messages anytime, without a new request for each one.",
+  "remember": [
+    "The connection starts as HTTP, then upgrades — `ws://` or `wss://` (encrypted) after that.",
+    "Full-duplex means both client and server can send messages at any time, not just request-then-response.",
+    "It fits real-time use cases (chat, live updates) where polling REST endpoints repeatedly would be wasteful.",
+    "Unlike a plain REST call, the connection stays open until either side closes it."
+  ],
+  "interview_question": "How does a WebSocket connection differ from a normal REST request/response?"
+}

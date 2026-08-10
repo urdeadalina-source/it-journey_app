@@ -1,0 +1,28 @@
+{
+  "id": "qa_robot",
+  "title": "Robot Framework",
+  "category": "QA",
+  "difficulty": 2,
+  "estimated_minutes": 10,
+  "prerequisites": [
+    "qa_test_types"
+  ],
+  "related_concepts": [
+    "Selenium",
+    "Cucumber"
+  ],
+  "related_topics": [
+    "qa_selenium",
+    "qa_cucumber"
+  ],
+  "definition_ro": "Robot Framework este un framework open-source de test automation bazat pe cuvinte-cheie (keywords) — testele se scriu ca cuvinte-cheie ușor de citit, adesea în tabele, în loc de cod complet, iar librării (ca SeleniumLibrary) le conectează la browsere, API-uri sau alte ținte.",
+  "what_is_it": "Robot Framework is an open-source, keyword-driven test automation framework — tests are written as readable keywords (often in tables) instead of full code, and libraries (like SeleniumLibrary) plug in to drive browsers, APIs, or other targets.",
+  "definition_en": "Robot Framework is an open-source, keyword-driven test automation framework — tests are written as readable keywords (often in tables) instead of full code, and libraries (like SeleniumLibrary) plug in to drive browsers, APIs, or other targets.",
+  "remember": [
+    "Tests are written as keywords in a mostly plain-text/table format, not full programming syntax.",
+    "Libraries extend it for specific targets — SeleniumLibrary for browsers, RequestsLibrary for APIs.",
+    "It aims to be readable by non-programmers on the team, similar in spirit to Cucumber's Gherkin.",
+    "Custom keywords can wrap Python or Java code for anything the built-in libraries do not cover."
+  ],
+  "interview_question": "What makes Robot Framework tests more approachable to non-programmers than a typical Selenium script?"
+}

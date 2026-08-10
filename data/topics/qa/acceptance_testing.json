@@ -1,0 +1,30 @@
+{
+  "id": "qa_acceptance_testing",
+  "title": "Acceptance Testing",
+  "category": "QA",
+  "difficulty": 1,
+  "estimated_minutes": 10,
+  "prerequisites": [
+    "qa_system_testing"
+  ],
+  "related_concepts": [
+    "System Testing",
+    "UAT",
+    "Traceability Matrix"
+  ],
+  "related_topics": [
+    "qa_system_testing",
+    "qa_uat",
+    "qa_traceability_matrix"
+  ],
+  "definition_ro": "Testarea de acceptare este ultimul nivel de test — verifică dacă sistemul finit răspunde suficient de bine cerințelor inițiale de business ca să fie acceptat și lansat. UAT (testarea de acceptare a utilizatorului), făcută de utilizatori reali, este forma ei cea mai frecventă.",
+  "what_is_it": "Acceptance testing is the last test level — it checks whether the finished system meets the original business requirements well enough to be accepted and released. User Acceptance Testing (UAT), done by real end users, is its most common form.",
+  "definition_en": "Acceptance testing is the last test level — it checks whether the finished system meets the original business requirements well enough to be accepted and released. User Acceptance Testing (UAT), done by real end users, is its most common form.",
+  "remember": [
+    "It is the top level of the classic pyramid: unit → integration → system → acceptance.",
+    "It checks against the original business requirements, not the code — 'is this what we asked for?'",
+    "UAT is its most common form, but acceptance criteria can also come from a contract, a regulation, or an internal sign-off process.",
+    "Every earlier test level exists partly so acceptance testing does not surface expensive surprises this late."
+  ],
+  "interview_question": "What question does acceptance testing answer that system testing does not?"
+}

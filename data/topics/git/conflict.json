@@ -19,7 +19,7 @@
   "what_is_it": "A merge conflict happens when git cannot automatically combine two edits to the same place and needs a human decision.",
   "definition_en": "A merge conflict happens when git cannot automatically combine two edits to the same place and needs a human decision.",
   "remember": [
-    "Humans choose the correct combined result.",
+    "Humans choose the correct combined result — git marks the spot with `<<<<<<<`, `=======`, `>>>>>>>`.",
     "Conflicts are about competing edits, not a broken git install.",
     "Smaller commits and frequent integration reduce conflict pain.",
     "Resolve in the working tree, then stage and complete the merge/rebase."

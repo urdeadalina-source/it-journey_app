@@ -5,15 +5,15 @@
   "difficulty": 2,
   "estimated_minutes": 10,
   "prerequisites": [
-    "qa_test_types"
+    "qa_acceptance_testing"
   ],
   "related_concepts": [
-    "Test Types",
+    "Acceptance Testing",
     "Functional Testing",
     "Traceability Matrix"
   ],
   "related_topics": [
-    "qa_test_types",
+    "qa_acceptance_testing",
     "qa_functional_testing",
     "qa_traceability_matrix"
   ],

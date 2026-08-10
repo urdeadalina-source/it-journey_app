@@ -11,13 +11,15 @@
     "Test Types",
     "Regression Testing",
     "End to End Testing",
-    "Smoke and Sanity"
+    "Smoke and Sanity",
+    "Cucumber"
   ],
   "related_topics": [
     "qa_test_types",
     "qa_regression",
     "qa_e2e_testing",
-    "qa_smoke_sanity"
+    "qa_smoke_sanity",
+    "qa_cucumber"
   ],
   "what_is_it": "Functional testing checks that the product does the right thing for a user or API — features behave as specified. Common flavors include smoke, sanity, and broader functional suites.",
   "definition_en": "Functional testing checks that the product does the right thing for a user or API — features behave as specified. Common flavors include smoke, sanity, and broader functional suites.",

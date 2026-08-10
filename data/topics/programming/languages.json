@@ -1,7 +1,7 @@
 {
-  "id": "web_languages",
+  "id": "programming_languages",
   "title": "Programming Languages",
-  "category": "Web",
+  "category": "Programming",
   "difficulty": 1,
   "estimated_minutes": 10,
   "prerequisites": [],
@@ -9,13 +9,15 @@
     "Java",
     "JavaScript Basics",
     "Python",
-    "React"
+    "React",
+    "Rust"
   ],
   "related_topics": [
-    "web_java",
-    "web_javascript",
-    "web_python",
-    "web_react"
+    "programming_java",
+    "programming_javascript",
+    "programming_python",
+    "web_react",
+    "programming_rust"
   ],
   "definition_ro": "Limbajele de programare sunt moduri de a scrie instrucțiuni pe care le execută un computer. Trei limbaje importante aici: Java, JavaScript și Python — plus React, o bibliotecă UI pe JavaScript (nu un limbaj separat).",
   "what_is_it": "Programming languages are ways to write instructions a computer can run. Three languages to know here: Java, JavaScript, and Python — plus React, a UI library on JavaScript (not a separate language).",

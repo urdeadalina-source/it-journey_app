@@ -1,0 +1,28 @@
+{
+  "id": "qa_pytest",
+  "title": "pytest",
+  "category": "QA",
+  "difficulty": 1,
+  "estimated_minutes": 10,
+  "prerequisites": [
+    "qa_unit_testing"
+  ],
+  "related_concepts": [
+    "Unit Testing",
+    "Python"
+  ],
+  "related_topics": [
+    "qa_unit_testing",
+    "programming_python"
+  ],
+  "definition_ro": "pytest este un framework de testare pentru Python — scrii instrucțiuni `assert` simple în funcții numite `test_...`, iar pytest le descoperă și le rulează, raportând exact care assert a picat.",
+  "what_is_it": "pytest is a Python testing framework — you write plain `assert` statements in functions named `test_...`, and pytest discovers and runs them, reporting exactly which assertion failed.",
+  "definition_en": "pytest is a Python testing framework — you write plain `assert` statements in functions named `test_...`, and pytest discovers and runs them, reporting exactly which assertion failed.",
+  "remember": [
+    "Test functions are named `test_...`; pytest discovers them automatically, no registration needed.",
+    "Plain `assert` statements are enough — no special assertion methods to memorize.",
+    "Fixtures set up (and clean up) shared test data or state without repeating code in every test.",
+    "Parametrizing a test runs the same logic against many input/output pairs with less duplication."
+  ],
+  "interview_question": "How does pytest decide which functions are tests, and what do you write to check a result?"
+}

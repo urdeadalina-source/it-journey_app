@@ -19,7 +19,7 @@
   "what_is_it": "HTTP status codes are short numbers that say how the request went — 200 OK, 404 not found, 500 server error, and friends.",
   "definition_en": "HTTP status codes are short numbers that say how the request went — 200 OK, 404 not found, 500 server error, and friends.",
   "remember": [
-    "2xx means success; 4xx client problem; 5xx server problem.",
+    "2xx means success (`200`); 4xx is a client problem (`404` not found); 5xx is a server problem (`500`).",
     "Codes guide client retry and error handling.",
     "Body detail should match the status class.",
     "Misusing 200-with-error-body hides failures from clients and monitors."

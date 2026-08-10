@@ -18,8 +18,8 @@
     "networking_ip_address"
   ],
   "definition_ro": "Pe web, DNS rămâne sistemul de nume: browserele caută example.com ca să afle adrese IP înainte să deschidă o conexiune.",
-  "what_is_it": "On the web, DNS is still the name system: browsers look up example.com to find IP addresses before opening a connection.",
-  "definition_en": "On the web, DNS is still the name system: browsers look up example.com to find IP addresses before opening a connection.",
+  "what_is_it": "On the web, DNS is still the name system: browsers look up `example.com` to find IP addresses before opening a connection.",
+  "definition_en": "On the web, DNS is still the name system: browsers look up `example.com` to find IP addresses before opening a connection.",
   "remember": [
     "Wrong DNS breaks site reachability by name.",
     "TTL/caching affects how fast DNS changes propagate.",

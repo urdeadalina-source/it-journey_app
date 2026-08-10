@@ -1,0 +1,30 @@
+{
+  "id": "devops_worker_node",
+  "title": "Worker Node",
+  "category": "DevOps",
+  "difficulty": 2,
+  "estimated_minutes": 10,
+  "prerequisites": [
+    "devops_cluster"
+  ],
+  "related_concepts": [
+    "Cluster",
+    "Kubernetes",
+    "Edge Node"
+  ],
+  "related_topics": [
+    "devops_cluster",
+    "devops_kubernetes",
+    "devops_edge_node"
+  ],
+  "definition_ro": "Un worker node este o mașină dintr-un cluster a cărei treabă este să ruleze sarcinile efective (de exemplu pods) — spre diferență de un control-plane node, care gestionează și planifică clusterul.",
+  "what_is_it": "A worker node is a machine in a cluster whose job is to run actual workloads (like pods) — as opposed to a control-plane node, which manages and schedules the cluster itself.",
+  "definition_en": "A worker node is a machine in a cluster whose job is to run actual workloads (like pods) — as opposed to a control-plane node, which manages and schedules the cluster itself.",
+  "remember": [
+    "In Kubernetes, the control plane decides where a pod should run; the worker node is where it actually runs.",
+    "A worker node runs an agent (like `kubelet` in Kubernetes) that starts, stops, and reports on workloads for the control plane.",
+    "Losing a worker node moves its workloads elsewhere (if the cluster has capacity) — it does not take down cluster management.",
+    "More worker nodes mean more capacity for running workloads, not more control-plane decision-making power."
+  ],
+  "interview_question": "What is the difference between a worker node and a control-plane node?"
+}

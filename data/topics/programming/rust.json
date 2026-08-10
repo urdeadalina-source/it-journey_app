@@ -1,0 +1,30 @@
+{
+  "id": "programming_rust",
+  "title": "Rust",
+  "category": "Programming",
+  "difficulty": 2,
+  "estimated_minutes": 10,
+  "prerequisites": [
+    "programming_languages"
+  ],
+  "related_concepts": [
+    "Programming Languages",
+    "Function",
+    "Software"
+  ],
+  "related_topics": [
+    "programming_languages",
+    "programming_function",
+    "programming_software"
+  ],
+  "definition_ro": "Rust este un limbaj compilat, orientat spre performanță și siguranță a memoriei — verifică regulile de ownership la compilare, ca să evite multe erori de memorie fără un garbage collector.",
+  "what_is_it": "Rust is a compiled language focused on performance and memory safety — it checks ownership rules at compile time to avoid many memory bugs without a garbage collector.",
+  "definition_en": "Rust is a compiled language focused on performance and memory safety — it checks ownership rules at compile time to avoid many memory bugs without a garbage collector.",
+  "remember": [
+    "Ownership and borrowing rules are checked at compile time, not at runtime.",
+    "There is no garbage collector — memory is freed deterministically when its owner goes out of scope.",
+    "The compiler rejects code with certain memory bugs, like use-after-free, before it ever runs.",
+    "It compiles to native code, in the same performance class as C/C++."
+  ],
+  "interview_question": "What problem does Rust's ownership system solve, and how does it solve it without a garbage collector?"
+}

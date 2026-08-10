@@ -1,0 +1,28 @@
+{
+  "id": "networking_socket",
+  "title": "Socket",
+  "category": "Networking",
+  "difficulty": 2,
+  "estimated_minutes": 10,
+  "prerequisites": [
+    "networking_tcp_udp"
+  ],
+  "related_concepts": [
+    "TCP and UDP",
+    "IP Address"
+  ],
+  "related_topics": [
+    "networking_tcp_udp",
+    "networking_ip_address"
+  ],
+  "definition_ro": "Un socket este punctul final al unei comunicații de rețea — o combinație de adresă IP și port, pe care un program o folosește ca să trimită și să primească date prin TCP sau UDP.",
+  "what_is_it": "A socket is the endpoint of a network communication — an IP address plus a port, which a program uses to send and receive data over TCP or UDP.",
+  "definition_en": "A socket is the endpoint of a network communication — an IP address plus a port, which a program uses to send and receive data over TCP or UDP.",
+  "remember": [
+    "A socket is identified by IP address + port + protocol (TCP or UDP).",
+    "A server socket listens on a port; a client socket connects out to it.",
+    "One process can hold many sockets open at once — typically one per connection.",
+    "Closing a socket ends that specific communication channel, not the whole application."
+  ],
+  "interview_question": "What three things identify a socket?"
+}

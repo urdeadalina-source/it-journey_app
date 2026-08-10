@@ -11,13 +11,15 @@
     "Bandwidth",
     "Network",
     "5G",
-    "TCP and UDP"
+    "TCP and UDP",
+    "Edge Node"
   ],
   "related_topics": [
     "telecom_bandwidth",
     "networking_network",
     "telecom_5g",
-    "networking_tcp_udp"
+    "networking_tcp_udp",
+    "devops_edge_node"
   ],
   "definition_ro": "Latența este cât durează ca datele să călătorească — întârzierea pe cale. Gândește-te la delay — nu la cât de multe date poți împinge.",
   "what_is_it": "Latency is how long data takes to travel — delay on the path. Think delay — not how much data you can push.",

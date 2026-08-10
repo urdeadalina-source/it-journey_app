@@ -12,13 +12,15 @@
     "Virtual Machine",
     "CPU",
     "RAM",
-    "NIC"
+    "NIC",
+    "Cluster"
   ],
   "related_topics": [
     "cloud_virtual_machine",
     "hardware_cpu",
     "hardware_ram",
-    "hardware_nic"
+    "hardware_nic",
+    "devops_cluster"
   ],
   "definition_ro": "Un server este un calculator (sau o VM) gândit să ofere servicii altor sisteme — adesea cu mai multă fiabilitate, management la distanță și capacitate decât un desktop obișnuit.",
   "what_is_it": "A server is a computer (or VM) designed to provide services to other systems — often with more reliability, remote management, and capacity than a typical desktop.",

@@ -9,11 +9,13 @@
   ],
   "related_concepts": [
     "Test Types",
-    "Integration Testing"
+    "Integration Testing",
+    "pytest"
   ],
   "related_topics": [
     "qa_test_types",
-    "qa_integration_testing"
+    "qa_integration_testing",
+    "qa_pytest"
   ],
   "definition_ro": "Testele unitare verifică o bucată mică de cod în izolare — rapid și concentrat.",
   "what_is_it": "Unit tests verify a small piece of code in isolation — fast and focused.",

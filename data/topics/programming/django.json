@@ -1,11 +1,11 @@
 {
-  "id": "web_django",
+  "id": "programming_django",
   "title": "Django",
-  "category": "Web",
+  "category": "Programming",
   "difficulty": 2,
   "estimated_minutes": 10,
   "prerequisites": [
-    "web_flask"
+    "programming_flask"
   ],
   "related_concepts": [
     "Flask",
@@ -13,8 +13,8 @@
     "Databases"
   ],
   "related_topics": [
-    "web_flask",
-    "web_python",
+    "programming_flask",
+    "programming_python",
     "databases_overview"
   ],
   "definition_ro": "Django este un framework web Python complet: include routing, un ORM (object-relational mapper) pentru baza de date, un panou de administrare și autentificare, deci scrii mai puțin cod repetitiv decât cu un microframework.",

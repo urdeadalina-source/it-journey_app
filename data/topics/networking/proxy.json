@@ -1,0 +1,28 @@
+{
+  "id": "networking_proxy",
+  "title": "Proxy",
+  "category": "Networking",
+  "difficulty": 2,
+  "estimated_minutes": 10,
+  "prerequisites": [
+    "networking_network"
+  ],
+  "related_concepts": [
+    "Reverse Proxy",
+    "VPN"
+  ],
+  "related_topics": [
+    "web_reverse_proxy",
+    "networking_vpn"
+  ],
+  "definition_ro": "Un proxy (forward proxy) stă în fața clienților, nu a serverelor — trimite mai departe cererile lor către internet, adesea adăugând filtrare, cache sau ascunderea identității clientului față de destinație.",
+  "what_is_it": "A (forward) proxy sits in front of clients, not servers — it forwards their outgoing requests to the internet, often adding filtering, caching, or hiding the client's identity from the destination.",
+  "definition_en": "A (forward) proxy sits in front of clients, not servers — it forwards their outgoing requests to the internet, often adding filtering, caching, or hiding the client's identity from the destination.",
+  "remember": [
+    "A forward proxy serves clients going out; a reverse proxy serves servers being reached from outside.",
+    "It can cache common responses, filter or block destinations, or log outgoing traffic for a whole network.",
+    "The destination server sees the proxy's address, not necessarily the original client's — useful for privacy or access control.",
+    "A misconfigured proxy is a common reason 'the internet works for some sites but not others' on a corporate network."
+  ],
+  "interview_question": "What is the difference between a forward proxy and a reverse proxy?"
+}

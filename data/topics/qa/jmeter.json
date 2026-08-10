@@ -1,0 +1,30 @@
+{
+  "id": "qa_jmeter",
+  "title": "JMeter",
+  "category": "QA",
+  "difficulty": 2,
+  "estimated_minutes": 10,
+  "prerequisites": [
+    "qa_performance_testing"
+  ],
+  "related_concepts": [
+    "Performance Testing",
+    "REST API",
+    "HTTP Methods"
+  ],
+  "related_topics": [
+    "qa_performance_testing",
+    "api_rest",
+    "api_http_methods"
+  ],
+  "definition_ro": "Apache JMeter este o unealtă open-source pentru testare de sarcină și performanță — trimite un volum mare de cereri simulate (HTTP și alte protocoale), ca să vezi cum se comportă un sistem sub trafic.",
+  "what_is_it": "Apache JMeter is an open-source load/performance testing tool — it sends a large volume of simulated requests (HTTP and other protocols) so you can see how a system behaves under traffic.",
+  "definition_en": "Apache JMeter is an open-source load/performance testing tool — it sends a large volume of simulated requests (HTTP and other protocols) so you can see how a system behaves under traffic.",
+  "remember": [
+    "A test plan is built from samplers (requests), thread groups (virtual users), and listeners (results).",
+    "Thread groups control how many virtual users run and how fast they ramp up.",
+    "It reports response time, throughput, and error rate under load — not just pass/fail like a functional test.",
+    "It is protocol-flexible — HTTP is common, but JDBC, SOAP, and others are supported too."
+  ],
+  "interview_question": "What does a JMeter thread group control?"
+}

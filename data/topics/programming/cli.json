@@ -1,0 +1,30 @@
+{
+  "id": "programming_cli",
+  "title": "CLI",
+  "category": "Programming",
+  "difficulty": 1,
+  "estimated_minutes": 10,
+  "prerequisites": [
+    "linux_shell"
+  ],
+  "related_concepts": [
+    "Shell",
+    "Script",
+    "Command Prompt (cmd)"
+  ],
+  "related_topics": [
+    "linux_shell",
+    "programming_script",
+    "programming_cmd"
+  ],
+  "definition_ro": "CLI (Command Line Interface) este un stil de interfață în care dai comenzi text în loc să apeși pe butoane — git, docker și npm au fiecare propriul CLI, rulat de obicei într-un shell.",
+  "what_is_it": "CLI (Command Line Interface) is an interface style where you type text commands instead of clicking buttons — git, docker, and npm each have their own CLI, usually run inside a shell.",
+  "definition_en": "CLI (Command Line Interface) is an interface style where you type text commands instead of clicking buttons — git, docker, and npm each have their own CLI, usually run inside a shell.",
+  "remember": [
+    "A CLI is the command-style interface a tool offers; the shell (bash, zsh, ...) is the program that reads and runs those commands.",
+    "Most CLI tools follow a `command subcommand --flag` pattern, like `git commit -m \"message\"`.",
+    "`--help` on most CLI tools lists its subcommands and flags without needing external docs.",
+    "CLIs script and automate more easily than GUIs — the same command runs the same way every time."
+  ],
+  "interview_question": "What is the difference between a CLI and a shell?"
+}

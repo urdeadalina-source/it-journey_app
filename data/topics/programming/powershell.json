@@ -1,0 +1,30 @@
+{
+  "id": "programming_powershell",
+  "title": "PowerShell",
+  "category": "Programming",
+  "difficulty": 2,
+  "estimated_minutes": 10,
+  "prerequisites": [
+    "programming_cmd"
+  ],
+  "related_concepts": [
+    "Command Prompt (cmd)",
+    "Shell",
+    "WSL"
+  ],
+  "related_topics": [
+    "programming_cmd",
+    "linux_shell",
+    "linux_wsl"
+  ],
+  "definition_ro": "PowerShell este shell-ul și limbajul de scripting al Microsoft — diferit de majoritatea shell-urilor, comenzile (cmdlets) își trimit între ele obiecte structurate, nu doar text simplu.",
+  "what_is_it": "PowerShell is Microsoft's shell and scripting language — unlike most shells, commands (cmdlets) pass structured objects to each other, not just plain text.",
+  "definition_en": "PowerShell is Microsoft's shell and scripting language — unlike most shells, commands (cmdlets) pass structured objects to each other, not just plain text.",
+  "remember": [
+    "Cmdlets follow a `Verb-Noun` naming pattern, like `Get-Process` or `Set-Item`.",
+    "Output is objects with properties, not just text — you can pipe and filter by property, not just grep text.",
+    "It runs on Windows, Linux, and macOS (PowerShell Core), not only Windows anymore.",
+    "It is commonly used to script Windows administration tasks that cmd's batch files could not handle well."
+  ],
+  "interview_question": "What is the key structural difference between PowerShell's pipeline and a traditional Linux shell pipeline?"
+}

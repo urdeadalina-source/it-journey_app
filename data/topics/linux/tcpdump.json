@@ -1,0 +1,30 @@
+{
+  "id": "linux_tcpdump",
+  "title": "tcpdump",
+  "category": "Linux",
+  "difficulty": 2,
+  "estimated_minutes": 10,
+  "prerequisites": [
+    "linux_netstat"
+  ],
+  "related_concepts": [
+    "netstat",
+    "TCP and UDP",
+    "Wireshark"
+  ],
+  "related_topics": [
+    "linux_netstat",
+    "networking_tcp_udp",
+    "networking_wireshark"
+  ],
+  "definition_ro": "`tcpdump` este o unealtă de linie de comandă care captează pachete de rețea direct de pe o interfață, ca să vezi exact ce trafic trece.",
+  "what_is_it": "`tcpdump` is a command-line tool that captures network packets straight off an interface, so you can see exactly what traffic passes through.",
+  "definition_en": "`tcpdump` is a command-line tool that captures network packets straight off an interface, so you can see exactly what traffic passes through.",
+  "remember": [
+    "It captures live traffic on an interface — a different job from `netstat`, which shows connection state, not packet contents.",
+    "Filters like `port 443` or `host 10.0.0.5` narrow the capture to what matters.",
+    "Captures can be saved to a `.pcap` file and opened later in Wireshark for deeper analysis.",
+    "Capturing on a busy interface without a filter produces a lot of noise fast."
+  ],
+  "interview_question": "How is tcpdump different from netstat?"
+}

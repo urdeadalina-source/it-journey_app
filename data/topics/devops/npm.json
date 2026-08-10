@@ -5,7 +5,7 @@
   "difficulty": 1,
   "estimated_minutes": 10,
   "prerequisites": [
-    "web_javascript"
+    "programming_javascript"
   ],
   "related_concepts": [
     "Build and Delivery",
@@ -17,7 +17,7 @@
   "related_topics": [
     "devops_build_chain",
     "devops_dependencies",
-    "web_javascript",
+    "programming_javascript",
     "devops_maven",
     "devops_registry"
   ],

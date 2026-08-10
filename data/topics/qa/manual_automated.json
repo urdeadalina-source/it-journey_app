@@ -1,0 +1,30 @@
+{
+  "id": "qa_manual_automated",
+  "title": "Manual and Automated Testing",
+  "category": "QA",
+  "difficulty": 1,
+  "estimated_minutes": 10,
+  "prerequisites": [
+    "qa_test_types"
+  ],
+  "related_concepts": [
+    "Test Types",
+    "Black Box and White Box",
+    "Regression Testing"
+  ],
+  "related_topics": [
+    "qa_test_types",
+    "qa_black_white_box",
+    "qa_regression"
+  ],
+  "definition_ro": "Testarea manuală înseamnă că o persoană execută pașii de test cu mâna și judecă rezultatul; testarea automată înseamnă că un script sau o unealtă (cum ar fi Selenium sau pytest) rulează aceiași pași și verifică rezultatul de fiecare dată, fără să mai fie nevoie de un om care să repete.",
+  "what_is_it": "Manual testing means a person executes test steps by hand and judges the result; automated testing means a script or tool (like Selenium or pytest) runs the same steps and checks the result every time, with no human needed to repeat it.",
+  "definition_en": "Manual testing means a person executes test steps by hand and judges the result; automated testing means a script or tool (like Selenium or pytest) runs the same steps and checks the result every time, with no human needed to repeat it.",
+  "remember": [
+    "Manual testing is flexible and good for exploring new or unclear behavior a script was not written for.",
+    "Automated testing is repeatable and cheap to re-run, which is why regression suites are usually automated.",
+    "Writing and maintaining automation has an upfront cost — not every test is worth automating.",
+    "Most real QA strategies mix both: automation for repeated checks, manual for exploration and edge cases."
+  ],
+  "interview_question": "Why would a team still do manual testing when automated testing is repeatable and faster to re-run?"
+}

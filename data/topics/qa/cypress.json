@@ -1,0 +1,28 @@
+{
+  "id": "qa_cypress",
+  "title": "Cypress",
+  "category": "QA",
+  "difficulty": 2,
+  "estimated_minutes": 10,
+  "prerequisites": [
+    "qa_e2e_testing"
+  ],
+  "related_concepts": [
+    "Selenium",
+    "End to End Testing"
+  ],
+  "related_topics": [
+    "qa_selenium",
+    "qa_e2e_testing"
+  ],
+  "definition_ro": "Cypress este o unealtă de testare end-to-end în JavaScript pentru aplicații web — rulează în același browser cu aplicația testată, ceea ce o face rapidă și îi dă acces direct la ce face pagina.",
+  "what_is_it": "Cypress is a JavaScript end-to-end testing tool for web apps — it runs inside the same browser as the app under test, which makes it fast and gives it direct access to what the page is doing.",
+  "definition_en": "Cypress is a JavaScript end-to-end testing tool for web apps — it runs inside the same browser as the app under test, which makes it fast and gives it direct access to what the page is doing.",
+  "remember": [
+    "It runs in-browser, alongside the app — unlike Selenium, which drives the browser from the outside over a protocol.",
+    "Automatic waiting for elements reduces the flaky timing issues common in Selenium scripts.",
+    "It is JavaScript/TypeScript only and browser-focused — no multi-language bindings like Selenium's.",
+    "Time-travel debugging lets you inspect the app's state at each step after a test run."
+  ],
+  "interview_question": "How does Cypress's in-browser architecture differ from Selenium's approach?"
+}

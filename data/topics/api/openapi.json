@@ -9,11 +9,13 @@
   ],
   "related_concepts": [
     "REST API",
-    "HTTP Methods"
+    "HTTP Methods",
+    "Swagger"
   ],
   "related_topics": [
     "api_rest",
-    "api_http_methods"
+    "api_http_methods",
+    "api_swagger"
   ],
   "definition_ro": "OpenAPI este o descriere standard, citibilă de mașină, a unui API REST — căi, metode, parametri și scheme.",
   "what_is_it": "OpenAPI is a standard machine-readable description of a REST API — paths, methods, parameters, and schemas.",

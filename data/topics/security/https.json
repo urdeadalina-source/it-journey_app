@@ -27,7 +27,7 @@
   "what_is_it": "HTTPS is HTTP over TLS — normal web requests inside encrypted transport with server authentication and optional client authentication.",
   "definition_en": "HTTPS is HTTP over TLS — normal web requests inside encrypted transport with server authentication and optional client authentication.",
   "remember": [
-    "It protects confidentiality and integrity of HTTP messages in transit.",
+    "It protects confidentiality and integrity of HTTP messages in transit (`https://` instead of `http://`).",
     "Certificate validation is part of trusting the site.",
     "HTTPS does not by itself fix XSS or bad auth logic.",
     "Mixed content (HTTPS page loading HTTP assets) weakens the protection."

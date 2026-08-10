@@ -10,12 +10,14 @@
   "related_concepts": [
     "REST API",
     "curl",
-    "JSON"
+    "JSON",
+    "Newman"
   ],
   "related_topics": [
     "api_rest",
     "api_curl",
-    "api_json"
+    "api_json",
+    "api_newman"
   ],
   "definition_ro": "Postman este o unealtă cu interfață grafică pentru construirea, trimiterea și salvarea cererilor API — o alternativă la scrierea manuală a comenzilor curl, cu collections, environments și istoric salvat.",
   "what_is_it": "Postman is a GUI tool for building, sending, and saving API requests — an alternative to typing curl commands by hand, with collections, environments, and saved history.",

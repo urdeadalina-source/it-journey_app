@@ -1,11 +1,11 @@
 {
-  "id": "web_flask",
+  "id": "programming_flask",
   "title": "Flask",
-  "category": "Web",
+  "category": "Programming",
   "difficulty": 2,
   "estimated_minutes": 10,
   "prerequisites": [
-    "web_python"
+    "programming_python"
   ],
   "related_concepts": [
     "Python",
@@ -13,8 +13,8 @@
     "REST API"
   ],
   "related_topics": [
-    "web_python",
-    "web_django",
+    "programming_python",
+    "programming_django",
     "api_rest"
   ],
   "definition_ro": "Flask este un framework web Python ușor: oferă routing (maparea unui URL la o funcție) și gestionarea cererilor/răspunsurilor, dar lasă restul deciziilor (bază de date, structură) în mâinile dezvoltatorului.",

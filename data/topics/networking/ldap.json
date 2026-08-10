@@ -1,0 +1,30 @@
+{
+  "id": "networking_ldap",
+  "title": "LDAP",
+  "category": "Networking",
+  "difficulty": 2,
+  "estimated_minutes": 10,
+  "prerequisites": [
+    "networking_protocols"
+  ],
+  "related_concepts": [
+    "Network Protocols",
+    "Authentication",
+    "TLS"
+  ],
+  "related_topics": [
+    "networking_protocols",
+    "security_auth",
+    "security_tls"
+  ],
+  "definition_ro": "LDAP (Lightweight Directory Access Protocol) este un protocol pentru a citi și căuta date organizate hierarhic într-un director — de exemplu utilizatori sau abonați — identificate prin distinguished names (DN).",
+  "what_is_it": "LDAP (Lightweight Directory Access Protocol) is a protocol for reading and searching hierarchical directory data — like users or subscriber records — identified by distinguished names (DNs).",
+  "definition_en": "LDAP (Lightweight Directory Access Protocol) is a protocol for reading and searching hierarchical directory data — like users or subscriber records — identified by distinguished names (DNs).",
+  "remember": [
+    "A directory entry is identified by a DN, e.g. `uid=alice,ou=users,dc=example,dc=com`.",
+    "Bind (authenticate) and Search (query by filter) are separate, distinct operations.",
+    "LDAP directories are optimized for fast reads; they are not meant for frequent writes like a transactional database.",
+    "LDAPS (LDAP over TLS) encrypts the connection; plain LDAP does not."
+  ],
+  "interview_question": "What is a DN in LDAP, and how does a bind operation differ from a search operation?"
+}

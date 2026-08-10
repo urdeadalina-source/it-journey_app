@@ -10,12 +10,14 @@
   "related_concepts": [
     "Test Types",
     "End to End Testing",
-    "Traceability Matrix"
+    "Traceability Matrix",
+    "Manual and Automated Testing"
   ],
   "related_topics": [
     "qa_test_types",
     "qa_e2e_testing",
-    "qa_traceability_matrix"
+    "qa_traceability_matrix",
+    "qa_manual_automated"
   ],
   "definition_ro": "Testarea de regresie reverifică faptul că comportamentul vechi încă funcționează după o schimbare — ca să nu „repari X și strici Y”.",
   "what_is_it": "Regression testing re-checks that old behavior still works after a change — guarding against 'we fixed X and broke Y.'",

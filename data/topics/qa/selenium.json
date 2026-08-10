@@ -1,0 +1,32 @@
+{
+  "id": "qa_selenium",
+  "title": "Selenium",
+  "category": "QA",
+  "difficulty": 2,
+  "estimated_minutes": 10,
+  "prerequisites": [
+    "qa_e2e_testing"
+  ],
+  "related_concepts": [
+    "End to End Testing",
+    "Functional Testing",
+    "Robot Framework",
+    "Cypress"
+  ],
+  "related_topics": [
+    "qa_e2e_testing",
+    "qa_functional_testing",
+    "qa_robot",
+    "qa_cypress"
+  ],
+  "definition_ro": "Selenium este o unealtă open-source care automatizează un browser real — click, tastare, navigare — ca să ruleze teste end-to-end pe o aplicație web, la fel cum ar interacționa un utilizator.",
+  "what_is_it": "Selenium is an open-source tool that automates a real browser — clicking, typing, navigating — to run end-to-end tests on a web app the way a user would interact with it.",
+  "definition_en": "Selenium is an open-source tool that automates a real browser — clicking, typing, navigating — to run end-to-end tests on a web app the way a user would interact with it.",
+  "remember": [
+    "It drives an actual browser (Chrome, Firefox, ...) rather than simulating one.",
+    "Locators (by id, CSS selector, or text) find the elements a test needs to click or read.",
+    "Tests are usually slower and more brittle than unit tests — they depend on real page load and rendering.",
+    "It is commonly paired with a test framework (pytest, JUnit, ...) that provides assertions and reporting."
+  ],
+  "interview_question": "Why are Selenium tests usually slower and more fragile than unit tests?"
+}

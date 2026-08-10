@@ -9,11 +9,17 @@
   ],
   "related_concepts": [
     "Test Types",
-    "Regression Testing"
+    "System Testing",
+    "Regression Testing",
+    "Selenium",
+    "Cypress"
   ],
   "related_topics": [
     "qa_test_types",
-    "qa_regression"
+    "qa_system_testing",
+    "qa_regression",
+    "qa_selenium",
+    "qa_cypress"
   ],
   "definition_ro": "Testele end-to-end (e2e) parcurg un drum complet de utilizator prin sistem — UI sau flux API întreg — ca o călătorie reală a clientului.",
   "what_is_it": "End-to-end (e2e) tests drive a full user path through the system — UI or full API flow — like a real customer journey.",

@@ -1,0 +1,28 @@
+{
+  "id": "devops_edge_node",
+  "title": "Edge Node",
+  "category": "DevOps",
+  "difficulty": 2,
+  "estimated_minutes": 10,
+  "prerequisites": [
+    "devops_worker_node"
+  ],
+  "related_concepts": [
+    "Worker Node",
+    "Latency"
+  ],
+  "related_topics": [
+    "devops_worker_node",
+    "telecom_latency"
+  ],
+  "definition_ro": "Un edge node este un nod plasat fizic sau logic apropiat de utilizatori sau de o locație anume — în loc de un centru de date central — ca să reduci latența și să păstrezi traficul local. Este un rol/plasare, nu un produs diferit.",
+  "what_is_it": "An edge node is a node placed physically or logically close to end users or a specific site — rather than in a central/core location — to cut latency and keep local traffic local. It is a placement/role, not a distinct product.",
+  "definition_en": "An edge node is a node placed physically or logically close to end users or a specific site — rather than in a central/core location — to cut latency and keep local traffic local. It is a placement/role, not a distinct product.",
+  "remember": [
+    "The 'edge' is about location relative to users, not a different kind of hardware or software.",
+    "It trades centralized simplicity for lower latency and reduced backhaul traffic to a core data center.",
+    "Telecom's Multi-access Edge Computing (MEC) is a well-known example — compute placed near cell sites for latency-sensitive apps.",
+    "An edge node still needs the same operational care (patching, monitoring) as any other node — just harder because it is remote and distributed."
+  ],
+  "interview_question": "What problem does placing a node at the 'edge' solve that a central data center node does not?"
+}

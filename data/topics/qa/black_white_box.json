@@ -9,11 +9,13 @@
   ],
   "related_concepts": [
     "Test Types",
+    "Manual and Automated Testing",
     "Unit Testing",
     "End to End Testing"
   ],
   "related_topics": [
     "qa_test_types",
+    "qa_manual_automated",
     "qa_unit_testing",
     "qa_e2e_testing"
   ],

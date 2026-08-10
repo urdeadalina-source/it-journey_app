@@ -13,13 +13,13 @@
   ],
   "related_topics": [
     "web_html",
-    "web_javascript"
+    "programming_javascript"
   ],
   "definition_ro": "CSS este limbajul care stilizează paginile web — layout, culori, fonturi, spațieri — separând aspectul de structura HTML.",
   "what_is_it": "CSS is the language that styles web pages — layout, colors, fonts, spacing — separating look from HTML structure.",
   "definition_en": "CSS is the language that styles web pages — layout, colors, fonts, spacing — separating look from HTML structure.",
   "remember": [
-    "Selectors target HTML elements to style.",
+    "Selectors target HTML elements to style (`.button { color: red; }`).",
     "Cascade and specificity decide which rules win.",
     "Layout tools (flex/grid) control structure without changing HTML meaning.",
     "Separation of structure (HTML) and style (CSS) is the core idea."

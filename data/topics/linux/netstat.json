@@ -10,12 +10,14 @@
   "related_concepts": [
     "TCP and UDP",
     "Routing Table",
-    "Firewall"
+    "Firewall",
+    "tcpdump"
   ],
   "related_topics": [
     "networking_tcp_udp",
     "linux_routing_table",
-    "networking_firewall"
+    "networking_firewall",
+    "linux_tcpdump"
   ],
   "definition_ro": "`netstat` listează conexiunile de rețea, porturile pe care se ascultă și, cu un flag, tabela de rutare a unui host. Distribuțiile mai noi preferă adesea `ss` (sockets) și `ip` pentru aceleași informații.",
   "what_is_it": "`netstat` lists network connections, listening ports, and (with a flag) the routing table on a host. Newer distros often prefer `ss` (sockets) and `ip` for the same information.",

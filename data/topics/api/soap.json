@@ -20,7 +20,7 @@
     "It is still common in enterprise and telecom-style integrations.",
     "Contracts and tooling differ from typical REST+JSON APIs.",
     "Transport is often HTTP, but SOAP is the message protocol.",
-    "WSDL describes operations and message shapes for tooling."
+    "WSDL describes operations and message shapes for tooling; messages travel wrapped in a `<soap:Envelope>`."
   ],
   "interview_question": "When might you still see SOAP?"
 }

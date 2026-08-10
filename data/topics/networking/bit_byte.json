@@ -1,0 +1,26 @@
+{
+  "id": "networking_bit_byte",
+  "title": "Bits and Bytes",
+  "category": "Networking",
+  "difficulty": 1,
+  "estimated_minutes": 10,
+  "prerequisites": [
+    "networking_network"
+  ],
+  "related_concepts": [
+    "Bandwidth"
+  ],
+  "related_topics": [
+    "telecom_bandwidth"
+  ],
+  "definition_ro": "Un bit este un singur 0 sau 1; un byte are 8 biți. Vitezele de rețea se dau de obicei în biți pe secundă (Mbps, Gbps); mărimile de fișiere și stocare se dau de obicei în octeți (MB, GB) — confuzia dintre cele două este frecventă.",
+  "what_is_it": "A bit is a single 0 or 1; a byte is 8 bits. Network speeds are usually quoted in bits per second (Mbps, Gbps); file and storage sizes are usually quoted in bytes (MB, GB) — mixing the two is a common source of confusion.",
+  "definition_en": "A bit is a single 0 or 1; a byte is 8 bits. Network speeds are usually quoted in bits per second (Mbps, Gbps); file and storage sizes are usually quoted in bytes (MB, GB) — mixing the two is a common source of confusion.",
+  "remember": [
+    "1 byte = 8 bits, so a 100 Mbps link tops out around 12.5 MB/s, not 100 MB/s.",
+    "kilo/mega/giga/tera each add 3 more decimal zeros (10^3, 10^6, 10^9, 10^12) in networking and marketing contexts.",
+    "Some contexts (like an OS reporting RAM or disk size) use binary units (1024-based) under the same-looking names — the exact meaning depends on context.",
+    "When a download feels slower than your quoted internet speed, check whether you are comparing Mbps to MB/s."
+  ],
+  "interview_question": "Why does a '100 Mbps' internet plan not give you 100 MB/s downloads?"
+}

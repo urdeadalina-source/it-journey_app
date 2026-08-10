@@ -12,13 +12,15 @@
     "Firewall",
     "TLS",
     "Encryption",
-    "Default Gateway"
+    "Default Gateway",
+    "Proxy"
   ],
   "related_topics": [
     "networking_firewall",
     "security_tls",
     "security_encryption",
-    "networking_gateway"
+    "networking_gateway",
+    "networking_proxy"
   ],
   "definition_ro": "Un VPN creează un tunel criptat peste o rețea publică, astfel încât traficul să călătorească în mod privat și să ajungă la rețele care nu sunt deschise întregului internet.",
   "what_is_it": "A VPN creates an encrypted tunnel over a public network so traffic can travel privately and reach networks that are not open to the whole internet.",

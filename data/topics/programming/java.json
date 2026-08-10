@@ -1,11 +1,11 @@
 {
-  "id": "web_java",
+  "id": "programming_java",
   "title": "Java",
-  "category": "Web",
+  "category": "Programming",
   "difficulty": 1,
   "estimated_minutes": 10,
   "prerequisites": [
-    "web_languages"
+    "programming_languages"
   ],
   "related_concepts": [
     "Programming Languages",
@@ -14,10 +14,10 @@
     "JavaScript Basics"
   ],
   "related_topics": [
-    "web_languages",
+    "programming_languages",
     "devops_maven",
-    "web_python",
-    "web_javascript"
+    "programming_python",
+    "programming_javascript"
   ],
   "definition_ro": "Java este un limbaj de programare general, tipizat static, folosit des pentru backend, aplicații enterprise și unelte. Codul se compilează în bytecode și rulează pe JVM.",
   "what_is_it": "Java is a general-purpose, statically typed language often used for backends, enterprise apps, and tools. Code compiles to bytecode and runs on the JVM.",

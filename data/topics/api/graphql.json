@@ -19,7 +19,7 @@
   "what_is_it": "GraphQL is an API style where the client asks for exactly the fields it needs in one query, instead of many fixed REST endpoints.",
   "definition_en": "GraphQL is an API style where the client asks for exactly the fields it needs in one query, instead of many fixed REST endpoints.",
   "remember": [
-    "One endpoint often serves many shaped responses.",
+    "One endpoint (often `/graphql`) often serves many shaped responses.",
     "Over-fetching and under-fetching can be reduced versus fixed REST resources.",
     "Schema and types define what can be queried.",
     "Clients can request too much — query cost controls still matter."

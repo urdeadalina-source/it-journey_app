@@ -5,7 +5,7 @@
   "difficulty": 1,
   "estimated_minutes": 10,
   "prerequisites": [
-    "web_java"
+    "programming_java"
   ],
   "related_concepts": [
     "Build and Delivery",
@@ -18,7 +18,7 @@
   "related_topics": [
     "devops_build_chain",
     "devops_dependencies",
-    "web_java",
+    "programming_java",
     "devops_npm",
     "devops_build",
     "devops_registry"

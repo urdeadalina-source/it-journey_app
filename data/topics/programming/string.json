@@ -10,12 +10,14 @@
   "related_concepts": [
     "List",
     "Dictionary",
-    "JSON"
+    "JSON",
+    "ASCII"
   ],
   "related_topics": [
     "programming_list",
     "programming_dictionary",
-    "api_json"
+    "api_json",
+    "programming_ascii"
   ],
   "definition_ro": "Un string este text — o secvență de caractere. Majoritatea limbajelor tratează stringurile ca imutabile (fiecare modificare creează un string nou) și oferă metode pentru căutare, împărțire și formatare.",
   "what_is_it": "A string is text data — a sequence of characters. Most languages treat strings as immutable (each change makes a new string) and provide methods to search, split, and format them.",

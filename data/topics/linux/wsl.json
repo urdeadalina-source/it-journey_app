@@ -1,0 +1,30 @@
+{
+  "id": "linux_wsl",
+  "title": "WSL",
+  "category": "Linux",
+  "difficulty": 2,
+  "estimated_minutes": 10,
+  "prerequisites": [
+    "linux_shell"
+  ],
+  "related_concepts": [
+    "Shell",
+    "PowerShell",
+    "Command Prompt (cmd)"
+  ],
+  "related_topics": [
+    "linux_shell",
+    "programming_powershell",
+    "programming_cmd"
+  ],
+  "definition_ro": "WSL (Windows Subsystem for Linux) îți permite să rulezi un mediu Linux real și un shell direct pe Windows, fără o mașină virtuală separată sau dual boot.",
+  "what_is_it": "WSL (Windows Subsystem for Linux) lets you run a real Linux environment and shell directly on Windows, without a separate virtual machine or dual boot.",
+  "definition_en": "WSL (Windows Subsystem for Linux) lets you run a real Linux environment and shell directly on Windows, without a separate virtual machine or dual boot.",
+  "remember": [
+    "It runs actual Linux binaries/distros (Ubuntu, Debian, ...) — not just a Linux-like emulation layer.",
+    "WSL2 runs a real lightweight Linux kernel inside a lightweight VM, improving compatibility and performance over WSL1.",
+    "Files are accessible from both Windows and the Linux side, though crossing that boundary can be slower.",
+    "It is popular for using Linux command-line tools and dev workflows without leaving a Windows machine."
+  ],
+  "interview_question": "What changed between WSL1 and WSL2?"
+}

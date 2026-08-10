@@ -5,7 +5,7 @@
   "difficulty": 2,
   "estimated_minutes": 10,
   "prerequisites": [
-    "web_javascript"
+    "programming_javascript"
   ],
   "related_concepts": [
     "Programming Languages",
@@ -14,8 +14,8 @@
     "CSS"
   ],
   "related_topics": [
-    "web_languages",
-    "web_javascript",
+    "programming_languages",
+    "programming_javascript",
     "web_html",
     "web_css"
   ],

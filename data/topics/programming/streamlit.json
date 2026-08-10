@@ -1,19 +1,19 @@
 {
-  "id": "web_streamlit",
+  "id": "programming_streamlit",
   "title": "Streamlit",
-  "category": "Web",
+  "category": "Programming",
   "difficulty": 1,
   "estimated_minutes": 10,
   "prerequisites": [
-    "web_python"
+    "programming_python"
   ],
   "related_concepts": [
     "Python",
     "Flask"
   ],
   "related_topics": [
-    "web_python",
-    "web_flask"
+    "programming_python",
+    "programming_flask"
   ],
   "definition_ro": "Streamlit este o bibliotecă Python care transformă un script simplu într-o aplicație web interactivă — widget-uri, grafice și layout — fără a scrie HTML, CSS sau JavaScript.",
   "what_is_it": "Streamlit is a Python library that turns a plain script into an interactive web app — widgets, charts, and layout — without writing HTML, CSS, or JavaScript.",

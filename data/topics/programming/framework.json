@@ -1,0 +1,30 @@
+{
+  "id": "programming_framework",
+  "title": "Framework",
+  "category": "Programming",
+  "difficulty": 2,
+  "estimated_minutes": 10,
+  "prerequisites": [
+    "programming_library"
+  ],
+  "related_concepts": [
+    "Library",
+    "Flask",
+    "Django"
+  ],
+  "related_topics": [
+    "programming_library",
+    "programming_flask",
+    "programming_django"
+  ],
+  "definition_ro": "Un framework este o piesă de software care definește structura generală a aplicației și îți apelează codul la momentele potrivite (inversion of control) — diferit de o bibliotecă, pe care codul tău o apelează atunci când are nevoie de ceva.",
+  "what_is_it": "A framework is a piece of software that defines the overall structure of an app and calls your code at the right moments (inversion of control) — unlike a library, which your code calls when it needs something.",
+  "definition_en": "A framework is a piece of software that defines the overall structure of an app and calls your code at the right moments (inversion of control) — unlike a library, which your code calls when it needs something.",
+  "remember": [
+    "Inversion of control is the key difference — a library waits to be called; a framework calls your code (e.g. a route handler).",
+    "Django dictates project layout and lifecycle, so it is a framework; a plain HTTP library only responds when your code calls it.",
+    "Frameworks are faster to start with but harder to bend when your app does not fit their structure.",
+    "Mixing two frameworks for the same layer usually causes conflict; libraries mostly compose freely with each other."
+  ],
+  "interview_question": "What is 'inversion of control', and how does it distinguish a framework from a library?"
+}

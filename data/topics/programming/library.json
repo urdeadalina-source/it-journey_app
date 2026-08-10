@@ -10,12 +10,14 @@
   "related_concepts": [
     "Function",
     "Class",
-    "Package Managers"
+    "Package Managers",
+    "Framework"
   ],
   "related_topics": [
     "programming_function",
     "programming_class",
-    "linux_package_managers"
+    "linux_package_managers",
+    "programming_framework"
   ],
   "definition_ro": "O bibliotecă (library) este cod reutilizabil — funcții și clase — împachetat astfel încât alte programe să îl poată folosi fără a rescrie acea logică. Un framework (precum Flask sau Django) este un tip special de bibliotecă care controlează și structura generală a aplicației tale.",
   "what_is_it": "A library is reusable code — functions and classes — packaged so other programs can call it without rewriting that logic. A framework (like Flask or Django) is a special kind of library that also controls the overall structure of your app.",

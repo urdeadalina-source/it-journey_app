@@ -19,7 +19,7 @@
   "what_is_it": "A primary key is a column (or set of columns) that uniquely identifies each row in a table — no duplicates, no nulls in that key.",
   "definition_en": "A primary key is a column (or set of columns) that uniquely identifies each row in a table — no duplicates, no nulls in that key.",
   "remember": [
-    "Primary key values must be unique and not null.",
+    "Primary key values must be unique and not null — an `id` column like `1, 2, 3` works well.",
     "Other tables often reference it, or another unique key, via foreign keys.",
     "Good keys are stable identifiers for rows.",
     "Surrogate keys (IDs) often beat natural keys that can change."

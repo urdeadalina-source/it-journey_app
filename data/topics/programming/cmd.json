@@ -1,0 +1,30 @@
+{
+  "id": "programming_cmd",
+  "title": "Command Prompt (cmd)",
+  "category": "Programming",
+  "difficulty": 1,
+  "estimated_minutes": 10,
+  "prerequisites": [
+    "programming_cli"
+  ],
+  "related_concepts": [
+    "CLI",
+    "PowerShell",
+    "WSL"
+  ],
+  "related_topics": [
+    "programming_cli",
+    "programming_powershell",
+    "linux_wsl"
+  ],
+  "definition_ro": "cmd (Command Prompt) este interpretorul clasic de linie de comandă din Windows — rulează scripturi batch (`.bat`) și comenzi de bază, cu un rol similar unui shell Linux, dar cu sintaxă și set de comenzi diferite.",
+  "what_is_it": "cmd (Command Prompt) is the classic Windows command-line interpreter — it runs batch scripts (`.bat`) and basic commands, similar in role to a Linux shell but with different syntax and a smaller command set.",
+  "definition_en": "cmd (Command Prompt) is the classic Windows command-line interpreter — it runs batch scripts (`.bat`) and basic commands, similar in role to a Linux shell but with different syntax and a smaller command set.",
+  "remember": [
+    "It predates PowerShell and has a much smaller, older command set and scripting language (`.bat` files).",
+    "Commands and paths use Windows conventions (`dir`, `cd`, `C:\\Users\\...`), not Linux-style ones.",
+    "PowerShell is Microsoft's newer, more capable shell — cmd is kept mainly for legacy compatibility.",
+    "Piping and redirection exist (`|`, `>`) but with fewer built-in text-processing tools than a Linux shell has."
+  ],
+  "interview_question": "Why has PowerShell largely replaced cmd for serious Windows scripting?"
+}

@@ -13,7 +13,8 @@
     "Docker",
     "npm",
     "Maven",
-    "Pipeline"
+    "Pipeline",
+    "Nexus"
   ],
   "related_topics": [
     "devops_build_chain",
@@ -21,7 +22,8 @@
     "devops_docker",
     "devops_npm",
     "devops_maven",
-    "devops_pipeline"
+    "devops_pipeline",
+    "devops_nexus"
   ],
   "definition_ro": "Un registry stochează artefacte versionate — pachete npm, artefacte Maven, imagini Docker — ca build-urile și deploy-urile să le poată trage la nevoie.",
   "what_is_it": "A registry stores versioned artifacts — npm packages, Maven artifacts, Docker images — so builds and deploys can pull them when needed.",

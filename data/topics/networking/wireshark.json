@@ -1,0 +1,30 @@
+{
+  "id": "networking_wireshark",
+  "title": "Wireshark",
+  "category": "Networking",
+  "difficulty": 2,
+  "estimated_minutes": 10,
+  "prerequisites": [
+    "linux_tcpdump"
+  ],
+  "related_concepts": [
+    "tcpdump",
+    "TCP and UDP",
+    "OSI Model"
+  ],
+  "related_topics": [
+    "linux_tcpdump",
+    "networking_tcp_udp",
+    "networking_osi_model"
+  ],
+  "definition_ro": "Wireshark este o unealtă grafică pentru captură și analiză de pachete — arată fiecare pachet, câmp cu câmp, pe straturile OSI, și poate deschide fișiere `.pcap` capturate cu tcpdump.",
+  "what_is_it": "Wireshark is a graphical packet capture and analysis tool — it shows every packet, field by field, across the OSI layers, and can open `.pcap` files captured with tcpdump.",
+  "definition_en": "Wireshark is a graphical packet capture and analysis tool — it shows every packet, field by field, across the OSI layers, and can open `.pcap` files captured with tcpdump.",
+  "remember": [
+    "It decodes protocols field by field — you can inspect TCP flags, HTTP headers, or DNS queries inside one packet.",
+    "Display filters like `tcp.port == 443` narrow a large capture down to what you need to inspect.",
+    "Following a TCP stream reconstructs one conversation instead of scattered individual packets.",
+    "It reads capture files from tcpdump and other tools, not just its own live captures."
+  ],
+  "interview_question": "What can Wireshark show you that a simple tcpdump summary line cannot?"
+}

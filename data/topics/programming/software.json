@@ -8,12 +8,14 @@
   "related_concepts": [
     "Script",
     "Function",
-    "Class"
+    "Class",
+    "Open Source"
   ],
   "related_topics": [
     "programming_script",
     "programming_function",
-    "programming_class"
+    "programming_class",
+    "programming_opensource"
   ],
   "definition_ro": "Software-ul este un set de instrucțiuni pe care le urmează un calculator — cod scris de o persoană, apoi rulat direct (interpretat) sau transformat în cod de mașină (compilat) înainte de rulare.",
   "what_is_it": "Software is instructions a computer follows — source code written by a person, then run directly (interpreted) or turned into machine code (compiled) before running. It ranges from a ten-line script to a full application.",

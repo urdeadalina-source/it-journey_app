@@ -9,13 +9,19 @@
     "SSH",
     "Processes",
     "File Permissions",
-    "Shell Scripting"
+    "Shell Scripting",
+    "CLI",
+    "PowerShell",
+    "WSL"
   ],
   "related_topics": [
     "linux_ssh",
     "linux_processes",
     "linux_permissions",
-    "linux_shell_scripting"
+    "linux_shell_scripting",
+    "programming_cli",
+    "programming_powershell",
+    "linux_wsl"
   ],
   "definition_ro": "Un shell este un program care citește comenzi și le rulează — interfața text către sistemul de operare (`bash`, `zsh` și altele).",
   "what_is_it": "A shell is a program that reads commands and runs them — the text interface to the operating system (`bash`, `zsh`, and others).",

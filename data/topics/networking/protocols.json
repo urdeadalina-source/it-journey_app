@@ -15,7 +15,8 @@
     "DNS",
     "DHCP",
     "SSH",
-    "SCP"
+    "SCP",
+    "LDAP"
   ],
   "related_topics": [
     "networking_tcp_udp",
@@ -25,7 +26,8 @@
     "networking_dns",
     "networking_dhcp",
     "linux_ssh",
-    "linux_scp"
+    "linux_scp",
+    "networking_ldap"
   ],
   "definition_ro": "Protocoalele de rețea sunt reguli și formate de mesaje convenite, ca sistemele să poată comunica. TCP, UDP, HTTP, TLS, DNS, DHCP și SSH au roluri diferite; unele se construiesc peste altele, de exemplu HTTPS este HTTP peste TLS, iar SCP copiază fișiere peste SSH.",
   "what_is_it": "Network protocols are agreed message formats and rules so systems can talk. TCP, UDP, HTTP, TLS, DNS, DHCP, and SSH have different roles; some build on others: HTTPS is HTTP over TLS, and SCP copies files over SSH.",
