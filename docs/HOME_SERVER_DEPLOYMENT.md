@@ -25,14 +25,19 @@ Confirm all of the following before making the app public:
 
 Do not forward router ports or publish the app's own port directly.
 
+For a small public deployment, the default `.env.example` uses 4 Gunicorn
+workers and 4 threads per worker. If the server has limited RAM, lower
+`GUNICORN_WORKERS`; if CPU and RAM are available, raise it gradually and watch
+`docker stats` and response times.
+
 ## Build and local network test
 
 ```bash
 docker compose build
-IT_JOURNEY_PUBLIC_PORT=8503 docker compose up -d
+IT_JOURNEY_PUBLIC_PORT=8004 docker compose up -d
 ```
 
-Open `http://<server-local-ip>:8503` from a device on the home network. Then
+Open `http://<server-local-ip>:8004` from a device on the home network. Then
 stop the test container:
 
 ```bash
@@ -45,7 +50,7 @@ Use a reverse proxy such as Caddy with HTTPS. Copy
 `deploy/Caddyfile.example` to the server only after choosing a domain, replace
 `IT_JOURNEY_DOMAIN`, and set that domain as an environment variable for Caddy.
 
-The Docker Compose file publishes gunicorn only to `127.0.0.1:5000`. Caddy is
+The Docker Compose file publishes gunicorn only to `127.0.0.1:8004`. Caddy is
 the only service that may accept public HTTPS traffic.
 
 Never expose these paths or services:
@@ -53,7 +58,7 @@ Never expose these paths or services:
 - Docker socket or Docker API
 - SSH to the internet without key-only access and firewall rules
 - `.git/`, `.venv/`, `.env`, backups, logs, or `data/`
-- The app's own port 5000, bypassing the reverse proxy
+- The app's own port 8004, bypassing the reverse proxy
 
 ## Operation and rollback
 

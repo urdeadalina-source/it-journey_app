@@ -3,8 +3,12 @@ services:
     build: .
     image: it-journey:local
     restart: unless-stopped
+    environment:
+      GUNICORN_WORKERS: ${GUNICORN_WORKERS:-4}
+      GUNICORN_THREADS: ${GUNICORN_THREADS:-4}
+      GUNICORN_TIMEOUT: ${GUNICORN_TIMEOUT:-60}
     ports:
-      - "127.0.0.1:${IT_JOURNEY_PUBLIC_PORT:-5000}:5000"
+      - "127.0.0.1:${IT_JOURNEY_PUBLIC_PORT:-8004}:5000"
     read_only: true
     tmpfs:
       - /tmp

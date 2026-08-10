@@ -23,10 +23,11 @@ docker compose build
 docker compose up -d
 ```
 
-Browser: http://localhost:5000 (or `${IT_JOURNEY_PUBLIC_PORT}`, see `.env.example`).
+Browser: http://localhost:8004 (or `${IT_JOURNEY_PUBLIC_PORT}`, see `.env.example`).
 
-The image serves the app with **gunicorn**, not `flask run` — see the `CMD` in
-`Dockerfile`. Production-only dependencies live in `requirements-prod.txt`.
+The image serves the app with **gunicorn**, not `flask run`. Production-only
+dependencies live in `requirements-prod.txt`. Public capacity can be tuned in
+`.env` with `GUNICORN_WORKERS`, `GUNICORN_THREADS`, and `GUNICORN_TIMEOUT`.
 
 ## Public / home-server deployment
 
