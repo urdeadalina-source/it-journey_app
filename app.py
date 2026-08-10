@@ -2,11 +2,9 @@
 
 from __future__ import annotations
 
-import os
 import secrets
 from urllib.parse import urlparse
 
-from dotenv import load_dotenv
 from flask import Flask, abort, render_template, request, url_for
 
 from core.lesson_selector import playlist_ids
@@ -14,11 +12,9 @@ from core.search_engine import search_lessons
 from services.lesson_service import load_all_lessons, load_learning_paths
 from ui.lesson_templates import build_related_chips
 
-load_dotenv()
-
 app = Flask(__name__)
 
-FEEDBACK_EMAIL = os.environ.get("FEEDBACK_EMAIL", "").strip()
+FEEDBACK_EMAIL = "urdeadalina@gmail.com"
 
 
 @app.context_processor
