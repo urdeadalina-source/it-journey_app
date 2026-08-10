@@ -21,16 +21,20 @@ def _haystack(lesson: dict[str, Any]) -> str:
     return " ".join(parts).lower()
 
 
+MAX_QUERY_CHARS = 100
+MAX_QUERY_TOKENS = 12
+
+
 def search_lessons(
     lessons: list[dict[str, Any]],
     query: str,
     *,
     limit: int = 20,
 ) -> list[dict[str, Any]]:
-    q = (query or "").strip().lower()
+    q = (query or "").strip().lower()[:MAX_QUERY_CHARS]
     if not q:
         return []
-    tokens = [t for t in q.split() if t]
+    tokens = [t for t in q.split() if t][:MAX_QUERY_TOKENS]
     scored: list[tuple[int, dict[str, Any]]] = []
     for lesson in lessons:
         text = _haystack(lesson)

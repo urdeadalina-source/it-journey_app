@@ -23,16 +23,29 @@ def _inject_feedback_email() -> dict:
 
 
 def _catalog() -> tuple[list[dict], dict[str, dict], dict[str, dict]]:
-    lessons = [lesson for lesson in load_all_lessons() if not lesson.get("draft")]
+    lessons = [lesson for lesson in load_all_lessons(validate=True) if not lesson.get("draft")]
     by_id = {lesson["id"]: lesson for lesson in lessons}
     return lessons, by_id, load_learning_paths()
 
 
 def _safe_from(value: str | None) -> str | None:
+    """Only allow a same-app relative path as a "came from" link.
+
+    A naive ``urlparse().netloc`` check can be bypassed: browsers strip
+    ASCII tab/newline/CR from URLs and treat backslashes like forward
+    slashes before parsing, and multiple leading slashes ("///host/x") are
+    resolved as an authority (i.e. an external host) even though
+    ``urllib.parse`` reports an empty netloc for them. Reject all of that
+    up front instead of trusting ``urlparse`` alone.
+    """
     if not value or not value.startswith("/"):
         return None
+    if any(ch in value for ch in ("\\", "\t", "\n", "\r")):
+        return None
+    if value.startswith("//"):
+        return None
     parsed = urlparse(value)
-    return value if not parsed.netloc else None
+    return value if not parsed.scheme and not parsed.netloc else None
 
 
 def _playlist(
@@ -118,22 +131,30 @@ def lesson(lesson_id: str):
         mode, path_id, focus = "mixed", None, lesson_id
         order = _playlist(lessons, paths, mode, path_id, focus)
     index = order.index(lesson_id)
-    current_url = request.full_path.rstrip("?")
     from_url = _safe_from(request.args.get("from"))
+    # The "from" link points back to whichever page sent the visitor to this
+    # lesson (used once, on arrival). It must never be re-embedded in links
+    # generated *from* this page, or each hop would nest the previous query
+    # string inside the next one, growing the URL without bound. Links built
+    # here use only this lesson's own canonical URL, which carries no "from".
+    canonical_url = _lesson_url(lesson_id, mode=mode, path_id=path_id, focus=focus)
     related_scope = set(order) if mode == "path" else None
     related = build_related_chips(lesson_data, by_id, related_scope_ids=related_scope)
     related = [
-        (label, _lesson_url(topic_id, mode=mode, path_id=path_id, focus=focus, from_url=current_url))
+        (label, _lesson_url(topic_id, mode=mode, path_id=path_id, focus=focus, from_url=canonical_url))
         for label, topic_id in related
         if topic_id and topic_id != lesson_id
     ]
+    previous_url = from_url or (
+        _lesson_url(order[index - 1], mode=mode, path_id=path_id, focus=focus) if index > 0 else None
+    )
     return render_template(
         "lesson.html",
         lesson=lesson_data,
         mode=mode,
-        previous_url=from_url,
+        previous_url=previous_url,
         next_url=(
-            _lesson_url(order[index + 1], mode=mode, path_id=path_id, focus=focus, from_url=current_url)
+            _lesson_url(order[index + 1], mode=mode, path_id=path_id, focus=focus)
             if index + 1 < len(order)
             else None
         ),

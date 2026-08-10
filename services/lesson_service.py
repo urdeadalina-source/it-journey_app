@@ -38,11 +38,12 @@ def load_all_lessons(*, validate: bool = False) -> list[dict[str, Any]]:
         if validate and not lesson.get("draft"):
             errors = validate_lesson(lesson, strict=True)
             if errors:
-                lesson["_validation_errors"] = errors
                 warnings.warn(
-                    f"Lesson {lesson.get('id')} failed validation: {errors}",
+                    f"Skipping lesson {lesson.get('id') or path.name} "
+                    f"— failed validation: {errors}",
                     stacklevel=2,
                 )
+                continue
         lessons.append(lesson)
     return lessons
 
