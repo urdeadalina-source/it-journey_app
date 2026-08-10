@@ -1,0 +1,32 @@
+{
+  "id": "hardware_uefi",
+  "title": "UEFI",
+  "category": "Hardware",
+  "difficulty": 1,
+  "estimated_minutes": 10,
+  "prerequisites": [
+    "hardware_motherboard"
+  ],
+  "related_concepts": [
+    "BIOS",
+    "BIOS and UEFI",
+    "Motherboard",
+    "SSD"
+  ],
+  "related_topics": [
+    "hardware_bios",
+    "hardware_bios_uefi",
+    "hardware_motherboard",
+    "hardware_ssd"
+  ],
+  "definition_ro": "UEFI este interfața modernă de firmware care înlocuiește BIOS-ul clasic — funcții moderne de boot, suport pentru discuri mai mari și funcții precum Secure Boot.",
+  "what_is_it": "UEFI is the modern firmware interface that replaces legacy BIOS — modern boot features, support for larger disks, and features like Secure Boot.",
+  "definition_en": "UEFI is the modern firmware interface that replaces legacy BIOS — modern boot features, support for larger disks, and features like Secure Boot.",
+  "remember": [
+    "Secure Boot can restrict what bootloaders are allowed to run.",
+    "GPT large-disk boot commonly pairs with UEFI.",
+    "UEFI settings still control early hardware and boot order.",
+    "CSM/legacy modes exist for old OS installs but reduce modern features."
+  ],
+  "interview_question": "How does UEFI differ from legacy BIOS?"
+}

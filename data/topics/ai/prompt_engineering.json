@@ -1,0 +1,30 @@
+{
+  "id": "ai_prompt_engineering",
+  "title": "Prompt Engineering",
+  "category": "AI",
+  "difficulty": 1,
+  "estimated_minutes": 10,
+  "prerequisites": [
+    "ai_llm"
+  ],
+  "related_concepts": [
+    "Large Language Model",
+    "Tokens",
+    "Hallucination"
+  ],
+  "related_topics": [
+    "ai_llm",
+    "ai_tokens",
+    "ai_hallucination"
+  ],
+  "definition_ro": "Prompt engineering înseamnă să scrii instrucțiuni clare, ca LLM-ul să dea un răspuns mai util — rol, context, format și constrângeri.",
+  "what_is_it": "Prompt engineering is writing clear instructions so an LLM gives a more useful answer — role, context, format, and constraints.",
+  "definition_en": "Prompt engineering is writing clear instructions so an LLM gives a more useful answer — role, context, format, and constraints.",
+  "remember": [
+    "Clear goals and constraints improve answer quality.",
+    "Better prompts reduce ambiguity; they do not guarantee truth.",
+    "Prompt design is iterative: test, tighten, retest.",
+    "Examples in the prompt often steer format better than vague wishes."
+  ],
+  "interview_question": "What makes a good prompt for an LLM?"
+}

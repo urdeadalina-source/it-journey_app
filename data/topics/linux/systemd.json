@@ -1,0 +1,28 @@
+{
+  "id": "linux_systemd",
+  "title": "systemd",
+  "category": "Linux",
+  "difficulty": 2,
+  "estimated_minutes": 10,
+  "prerequisites": [
+    "linux_processes"
+  ],
+  "related_concepts": [
+    "Processes",
+    "Logs journalctl"
+  ],
+  "related_topics": [
+    "linux_processes",
+    "linux_journalctl"
+  ],
+  "definition_ro": "systemd este managerul de init și de servicii obișnuit pe multe distribuții Linux — pornește sistemul și controlează serviciile (unitățile).",
+  "what_is_it": "systemd is the common init and service manager on many Linux distributions — it starts the system and controls services (units).",
+  "definition_en": "systemd is the common init and service manager on many Linux distributions — it starts the system and controls services (units).",
+  "remember": [
+    "Units describe services, mounts, timers, and more.",
+    "Inspect and control units with `systemctl status`, `start`, and `stop`.",
+    "Service logs often go through the journal (`journalctl`).",
+    "On boot, systemd reaches a target by starting dependent units in order."
+  ],
+  "interview_question": "What does systemd manage?"
+}

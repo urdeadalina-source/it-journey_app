@@ -1,0 +1,36 @@
+{
+  "id": "devops_maven",
+  "title": "Maven",
+  "category": "DevOps",
+  "difficulty": 1,
+  "estimated_minutes": 10,
+  "prerequisites": [
+    "web_java"
+  ],
+  "related_concepts": [
+    "Build and Delivery",
+    "Dependencies",
+    "Java",
+    "npm",
+    "Build",
+    "Registry"
+  ],
+  "related_topics": [
+    "devops_build_chain",
+    "devops_dependencies",
+    "web_java",
+    "devops_npm",
+    "devops_build",
+    "devops_registry"
+  ],
+  "definition_ro": "Maven este o unealtă de build și de dependențe pentru Java. `pom.xml` descrie proiectul, dependențele și pașii de build; Maven le execută după convenții.",
+  "what_is_it": "Maven is a build and dependency tool for Java. `pom.xml` describes the project, dependencies, and build steps; Maven runs them with conventions.",
+  "definition_en": "Maven is a build and dependency tool for Java. `pom.xml` describes the project, dependencies, and build steps; Maven runs them with conventions.",
+  "remember": [
+    "`pom.xml` holds coordinates, dependencies, and plugin configuration.",
+    "Maven resolves Java libraries from a package repository/registry.",
+    "Common goals: `mvn compile`, `mvn test`, `mvn package`.",
+    "`mvn package` usually produces a JAR/WAR (or similar) artifact."
+  ],
+  "interview_question": "What is `pom.xml`, and what does Maven use it for?"
+}

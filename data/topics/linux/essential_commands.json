@@ -1,0 +1,36 @@
+{
+  "id": "linux_essential_commands",
+  "title": "Essential Commands",
+  "category": "Linux",
+  "difficulty": 1,
+  "estimated_minutes": 10,
+  "prerequisites": [
+    "linux_shell"
+  ],
+  "related_concepts": [
+    "Shell",
+    "Filesystem",
+    "Processes",
+    "File Permissions",
+    "grep",
+    "Vim"
+  ],
+  "related_topics": [
+    "linux_shell",
+    "linux_filesystem",
+    "linux_processes",
+    "linux_permissions",
+    "linux_grep",
+    "linux_vim"
+  ],
+  "what_is_it": "A small set of shell commands lets you navigate the filesystem, read files, search text, and see running processes — the everyday toolkit before you change a system.",
+  "definition_en": "A small set of shell commands lets you navigate the filesystem, read files, search text, and see running processes — the everyday toolkit before you change a system.",
+  "definition_ro": "Un set mic de comenzi shell îți permite să navighezi în sistemul de fișiere, să citești fișiere, să cauți text și să vezi procesele în rulare — trusa de zi cu zi înainte să modifici un sistem.",
+  "remember": [
+    "`pwd`, `ls`, and `cd` tell you where you are and what is in a directory.",
+    "`cat`, `less`, and `grep` help you read and search file contents.",
+    "`ps` and `top` show processes; `df` and `free` show disk and memory usage.",
+    "`man` and `--help` explain a command; prefer reading before risky changes."
+  ],
+  "interview_question": "Name a few Linux commands you would use to explore a server safely."
+}

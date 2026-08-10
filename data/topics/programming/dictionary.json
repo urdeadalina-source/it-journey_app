@@ -1,0 +1,30 @@
+{
+  "id": "programming_dictionary",
+  "title": "Dictionary",
+  "category": "Programming",
+  "difficulty": 2,
+  "estimated_minutes": 10,
+  "prerequisites": [
+    "programming_list"
+  ],
+  "related_concepts": [
+    "List",
+    "Tuple",
+    "JSON"
+  ],
+  "related_topics": [
+    "programming_list",
+    "programming_tuple",
+    "api_json"
+  ],
+  "definition_ro": "Un dicționar (sau map/hash map) stochează perechi cheie-valoare și caută o valoare după cheia ei, nu după poziție. Cheile trebuie să fie unice și, în majoritatea limbajelor, imutabile.",
+  "what_is_it": "A dictionary (or map/hash map) stores key-value pairs and looks up a value by its key instead of by position. Keys must be unique and, in most languages, immutable.",
+  "definition_en": "A dictionary (or map/hash map) stores key-value pairs and looks up a value by its key instead of by position. Keys must be unique and, in most languages, immutable.",
+  "remember": [
+    "Lookup by key is fast (near constant time) because of hashing, not because of scanning.",
+    "Keys must be unique — in `{\"a\": 1}`, writing `d[\"a\"] = 2` overwrites it to `{\"a\": 2}`.",
+    "JSON objects map naturally to dictionaries when parsed in code.",
+    "Dictionaries do not guarantee a fixed order in every language/version — check before relying on it."
+  ],
+  "interview_question": "Why is looking up a value by key in a dictionary faster than searching a list?"
+}

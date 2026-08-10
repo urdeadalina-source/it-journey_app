@@ -1,0 +1,30 @@
+{
+  "id": "hardware_psu",
+  "title": "Power Supply (PSU)",
+  "category": "Hardware",
+  "difficulty": 1,
+  "estimated_minutes": 10,
+  "prerequisites": [
+    "hardware_motherboard"
+  ],
+  "related_concepts": [
+    "Motherboard",
+    "CPU",
+    "GPU"
+  ],
+  "related_topics": [
+    "hardware_motherboard",
+    "hardware_cpu",
+    "hardware_gpu"
+  ],
+  "what_is_it": "A PSU (power supply unit) converts wall AC power into the stable DC voltages the motherboard, CPU, drives, and expansion cards need.",
+  "definition_en": "A PSU (power supply unit) converts wall AC power into the stable DC voltages the motherboard, CPU, drives, and expansion cards need.",
+  "definition_ro": "Sursa de alimentare (PSU) transformă curentul alternativ din priză în tensiuni continue stabile de care au nevoie placa de bază, CPU-ul, discurile și plăcile de extensie.",
+  "remember": [
+    "Wattage must cover peak draw of CPU, GPU, and drives.",
+    "A weak or failing PSU can cause random reboots and instability.",
+    "Connectors and rails must match the motherboard and devices.",
+    "Efficiency ratings affect heat and power waste, not just sticker watts."
+  ],
+  "interview_question": "What does a computer power supply (PSU) do?"
+}

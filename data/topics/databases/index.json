@@ -1,0 +1,28 @@
+{
+  "id": "databases_index",
+  "title": "SQL Index",
+  "category": "Databases",
+  "difficulty": 2,
+  "estimated_minutes": 10,
+  "prerequisites": [
+    "databases_sql"
+  ],
+  "related_concepts": [
+    "SQL Basics",
+    "PostgreSQL"
+  ],
+  "related_topics": [
+    "databases_sql",
+    "databases_postgresql"
+  ],
+  "definition_ro": "Un index de bază de date este o structură în plus care ajută baza să găsească rândurile mai repede — ca indexul unei cărți — cu prețul de stocare și de scrieri mai lente.",
+  "what_is_it": "A database index is an extra structure that helps the database find rows faster — like a book index — at the cost of storage and slower writes.",
+  "definition_en": "A database index is an extra structure that helps the database find rows faster — like a book index — at the cost of storage and slower writes.",
+  "remember": [
+    "They cost storage and add write overhead.",
+    "Not every column should be indexed.",
+    "Query plans show whether an index is used.",
+    "Selectivity and query shape decide if an index helps."
+  ],
+  "interview_question": "Why not index every column?"
+}

@@ -1,0 +1,36 @@
+{
+  "id": "web_javascript",
+  "title": "JavaScript Basics",
+  "category": "Web",
+  "difficulty": 1,
+  "estimated_minutes": 10,
+  "prerequisites": [
+    "web_html"
+  ],
+  "related_concepts": [
+    "Programming Languages",
+    "npm",
+    "React",
+    "HTML",
+    "CSS",
+    "REST API"
+  ],
+  "related_topics": [
+    "web_languages",
+    "devops_npm",
+    "web_react",
+    "web_html",
+    "web_css",
+    "api_rest"
+  ],
+  "definition_ro": "JavaScript este limbajul de programare care rulează în browsere (și pe servere cu Node) ca să facă paginile interactive.",
+  "what_is_it": "JavaScript is the programming language that runs in browsers (and also on servers with Node) to make pages interactive.",
+  "definition_en": "JavaScript is the programming language that runs in browsers (and also on servers with Node) to make pages interactive.",
+  "remember": [
+    "It can also run server-side (e.g. Node) — try `node` for a quick REPL or script.",
+    "It can change the DOM and respond to events.",
+    "React and many web UIs are built on top of JavaScript.",
+    "Async work (callbacks/promises/async) is central to non-blocking UI and I/O."
+  ],
+  "interview_question": "What is JavaScript used for on a web page?"
+}

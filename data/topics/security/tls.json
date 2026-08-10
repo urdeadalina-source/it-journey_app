@@ -1,0 +1,32 @@
+{
+  "id": "security_tls",
+  "title": "TLS",
+  "category": "Security",
+  "difficulty": 2,
+  "estimated_minutes": 10,
+  "prerequisites": [
+    "security_encryption"
+  ],
+  "related_concepts": [
+    "Network Protocols",
+    "HTTPS",
+    "Certificates",
+    "Encryption"
+  ],
+  "related_topics": [
+    "networking_protocols",
+    "security_https",
+    "security_certificates",
+    "security_encryption"
+  ],
+  "definition_ro": "TLS criptează traficul de rețea și ajută să dovedești că vorbești cu serverul real, folosind certificate.",
+  "what_is_it": "TLS encrypts network traffic and helps prove you are talking to the real server using certificates.",
+  "definition_en": "TLS encrypts network traffic and helps prove you are talking to the real server using certificates.",
+  "remember": [
+    "Certificates help authenticate the server (and sometimes the client).",
+    "HTTPS is HTTP carried over TLS.",
+    "Handshake agrees on keys before protected application data.",
+    "TLS versions and cipher choices affect both security and compatibility."
+  ],
+  "interview_question": "What does TLS provide?"
+}

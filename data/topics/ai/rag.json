@@ -1,0 +1,31 @@
+{
+  "id": "ai_rag",
+  "title": "RAG",
+  "category": "AI",
+  "difficulty": 2,
+  "estimated_minutes": 10,
+  "prerequisites": [
+    "ai_embeddings",
+    "ai_llm"
+  ],
+  "related_concepts": [
+    "Embeddings",
+    "Hallucination",
+    "Large Language Model"
+  ],
+  "related_topics": [
+    "ai_embeddings",
+    "ai_hallucination",
+    "ai_llm"
+  ],
+  "definition_ro": "RAG (Retrieval-Augmented Generation) înseamnă: mai întâi regăsești documente relevante, apoi lași LLM-ul să răspundă folosind acele documente, ca răspunsul să fie ancorat în text real.",
+  "what_is_it": "RAG (Retrieval-Augmented Generation) means retrieve relevant documents first, then let the LLM answer using those documents so the reply is grounded in real text.",
+  "definition_en": "RAG (Retrieval-Augmented Generation) means retrieve relevant documents first, then let the LLM answer using those documents so the reply is grounded in real text.",
+  "remember": [
+    "The model answers from retrieved text, not only training memory.",
+    "Retrieval quality strongly affects answer quality.",
+    "RAG can reduce missing knowledge and some hallucinations, but not errors or stale source data.",
+    "Chunking and indexing choices change what gets retrieved."
+  ],
+  "interview_question": "What does RAG stand for, and why use it?"
+}

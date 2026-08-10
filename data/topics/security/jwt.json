@@ -1,0 +1,30 @@
+{
+  "id": "security_jwt",
+  "title": "JWT",
+  "category": "Security",
+  "difficulty": 2,
+  "estimated_minutes": 10,
+  "prerequisites": [
+    "security_auth"
+  ],
+  "related_concepts": [
+    "OAuth",
+    "Authentication",
+    "HTTPS"
+  ],
+  "related_topics": [
+    "security_oauth",
+    "security_auth",
+    "security_https"
+  ],
+  "definition_ro": "Un JWT (JSON Web Token) este un format compact de token care poartă de obicei claim-uri — subiect, expirare, roluri — și este tipic semnat (JWS), ca receptorii să îl poată verifica.",
+  "what_is_it": "A JWT (JSON Web Token) is a compact token format that usually carries claims — subject, expiry, roles — and is typically signed (JWS) so receivers can verify it.",
+  "definition_en": "A JWT (JSON Web Token) is a compact token format that usually carries claims — subject, expiry, roles — and is typically signed (JWS) so receivers can verify it.",
+  "remember": [
+    "Signed JWTs prove integrity; the payload is still readable unless encrypted (JWE).",
+    "Expiry (exp) limits how long a token should be trusted.",
+    "JWTs are credentials; treat theft like session theft.",
+    "Unsigned tokens (alg:none) must not be trusted in real systems."
+  ],
+  "interview_question": "What is a JWT used for?"
+}

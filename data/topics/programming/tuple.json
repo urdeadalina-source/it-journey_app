@@ -1,0 +1,30 @@
+{
+  "id": "programming_tuple",
+  "title": "Tuple",
+  "category": "Programming",
+  "difficulty": 2,
+  "estimated_minutes": 10,
+  "prerequisites": [
+    "programming_list"
+  ],
+  "related_concepts": [
+    "List",
+    "Dictionary",
+    "Function"
+  ],
+  "related_topics": [
+    "programming_list",
+    "programming_dictionary",
+    "programming_function"
+  ],
+  "definition_ro": "Un tuple este o colecție ordonată și fixă de valori, care nu poate fi modificată după creare (imutabilă). Se folosește des pentru un grup mic de valori înrudite, precum coordonate, sau când o funcție returnează mai multe rezultate deodată.",
+  "what_is_it": "A tuple is an ordered, fixed collection of values that cannot be changed after creation (immutable). It is often used for a small, related group of values, like coordinates or a function returning multiple results.",
+  "definition_en": "A tuple is an ordered, fixed collection of values that cannot be changed after creation (immutable). It is often used for a small, related group of values, like coordinates or a function returning multiple results.",
+  "remember": [
+    "Immutable means no append, remove, or item reassignment — `(1, 2)[0] = 9` raises an error.",
+    "Functions can return a tuple to hand back several values at once.",
+    "Because tuples cannot change, they can be safely used as dictionary keys where lists cannot.",
+    "Use a tuple for a fixed-shape group of values, a list for a growing collection."
+  ],
+  "interview_question": "Why would you use a tuple instead of a list?"
+}

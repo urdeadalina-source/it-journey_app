@@ -1,0 +1,30 @@
+{
+  "id": "qa_black_white_box",
+  "title": "Black Box and White Box",
+  "category": "QA",
+  "difficulty": 1,
+  "estimated_minutes": 10,
+  "prerequisites": [
+    "qa_test_types"
+  ],
+  "related_concepts": [
+    "Test Types",
+    "Unit Testing",
+    "End to End Testing"
+  ],
+  "related_topics": [
+    "qa_test_types",
+    "qa_unit_testing",
+    "qa_e2e_testing"
+  ],
+  "what_is_it": "Black-box testing designs checks from expected behavior without using internal code knowledge. White-box testing uses knowledge of the code paths, branches, and structure. Grey box sits in between.",
+  "definition_en": "Black-box testing designs checks from expected behavior without using internal code knowledge. White-box testing uses knowledge of the code paths, branches, and structure. Grey box sits in between.",
+  "definition_ro": "Testarea black box proiectează verificări din comportamentul așteptat, fără cunoașterea internă a codului. White box folosește cunoașterea căilor, ramurilor și structurii din cod. Grey box stă la mijloc.",
+  "remember": [
+    "The same test level (e.g. e2e) can be designed black-box.",
+    "Unit tests are often white-box because they target internal paths.",
+    "Grey box mixes external behavior with some internal knowledge.",
+    "Choose the approach from the risk you need to cover, not habit."
+  ],
+  "interview_question": "What is the difference between black-box and white-box testing?"
+}

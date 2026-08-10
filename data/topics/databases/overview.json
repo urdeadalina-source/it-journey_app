@@ -1,0 +1,36 @@
+{
+  "id": "databases_overview",
+  "title": "Databases",
+  "category": "Databases",
+  "difficulty": 1,
+  "estimated_minutes": 10,
+  "prerequisites": [],
+  "related_concepts": [
+    "SQL Basics",
+    "NoSQL",
+    "PostgreSQL",
+    "MySQL",
+    "MongoDB",
+    "Redis",
+    "Cassandra"
+  ],
+  "related_topics": [
+    "databases_sql",
+    "databases_nosql",
+    "databases_postgresql",
+    "databases_mysql",
+    "databases_mongodb",
+    "databases_redis",
+    "databases_cassandra"
+  ],
+  "definition_ro": "Bazele de date stochează și organizează date ca aplicațiile să le poată citi și scrie fiabil. Două familii mari: relaționale (SQL — ex. PostgreSQL, MySQL) și NoSQL (ex. MongoDB, Redis, Cassandra).",
+  "what_is_it": "Databases store and organize data so applications can read and write it reliably. Two big families: relational/SQL (e.g. PostgreSQL, MySQL) and NoSQL (e.g. MongoDB, Redis, Cassandra).",
+  "definition_en": "Databases store and organize data so applications can read and write it reliably. Two big families: relational/SQL (e.g. PostgreSQL, MySQL) and NoSQL (e.g. MongoDB, Redis, Cassandra).",
+  "remember": [
+    "Relational databases use tables and SQL (examples: PostgreSQL, MySQL).",
+    "NoSQL covers other models: documents (MongoDB), key-value (Redis), wide-column (Cassandra).",
+    "Pick the store from access patterns, consistency, and scale needs.",
+    "SQL vs NoSQL is a family choice — not 'one is always better'."
+  ],
+  "interview_question": "What is the difference between SQL and NoSQL databases, with one example of each?"
+}

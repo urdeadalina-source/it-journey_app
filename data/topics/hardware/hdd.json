@@ -1,0 +1,30 @@
+{
+  "id": "hardware_hdd",
+  "title": "HDD",
+  "category": "Hardware",
+  "difficulty": 1,
+  "estimated_minutes": 10,
+  "prerequisites": [
+    "hardware_motherboard"
+  ],
+  "related_concepts": [
+    "SSD",
+    "RAM",
+    "RAID"
+  ],
+  "related_topics": [
+    "hardware_ssd",
+    "hardware_ram",
+    "hardware_raid"
+  ],
+  "definition_ro": "Un HDD (hard disk drive) stochează date pe platouri magnetice care se învârt, citite de un cap mobil — capacitate mare și ieftină, cu latență mai mare decât la SSD.",
+  "what_is_it": "An HDD (hard disk drive) stores data on spinning magnetic platters read by a moving head — large, inexpensive capacity with higher latency than SSDs.",
+  "definition_en": "An HDD (hard disk drive) stores data on spinning magnetic platters read by a moving head — large, inexpensive capacity with higher latency than SSDs.",
+  "remember": [
+    "Mechanical seek time makes random I/O slower than SSDs.",
+    "They remain common for bulk, cheap capacity.",
+    "Vibration and shock matter more than for SSDs.",
+    "Sequential throughput can look fine while random IOPS stay weak."
+  ],
+  "interview_question": "What is an HDD, and where does it still make sense?"
+}

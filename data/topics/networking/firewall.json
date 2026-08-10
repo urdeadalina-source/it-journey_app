@@ -1,0 +1,38 @@
+{
+  "id": "networking_firewall",
+  "title": "Firewall",
+  "category": "Networking",
+  "difficulty": 2,
+  "estimated_minutes": 10,
+  "prerequisites": [
+    "networking_ip_address",
+    "networking_router"
+  ],
+  "related_concepts": [
+    "Firewall Rules",
+    "Router",
+    "VPN",
+    "TLS",
+    "TCP and UDP",
+    "Network Protocols"
+  ],
+  "related_topics": [
+    "security_firewall_rules",
+    "networking_router",
+    "networking_vpn",
+    "security_tls",
+    "networking_tcp_udp",
+    "networking_protocols"
+  ],
+  "definition_ro": "Un firewall permite sau blochează traficul după reguli — de obicei după IP, port, protocol și direcție.",
+  "what_is_it": "A firewall allows or blocks traffic using rules — often by IP, port, protocol, and direction.",
+  "definition_en": "A firewall allows or blocks traffic using rules — often by IP, port, protocol, and direction.",
+  "remember": [
+    "Default-deny plus explicit allows is a common hardening pattern.",
+    "A blocked port can look like an app outage.",
+    "Stateful firewalls track connections; later packets follow the same decision.",
+    "On Linux, inspect rules with `iptables -L`, `firewall-cmd --list-all`, or `ufw status`."
+  ],
+  "interview_question": "What fields do firewall rules often match on?",
+  "analogy": "Like airport security: allow or block based on rules."
+}

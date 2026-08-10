@@ -1,0 +1,28 @@
+{
+  "id": "monitoring_metrics",
+  "title": "Metrics",
+  "category": "Monitoring",
+  "difficulty": 1,
+  "estimated_minutes": 10,
+  "prerequisites": [],
+  "related_concepts": [
+    "Alerts",
+    "Grafana",
+    "Prometheus"
+  ],
+  "related_topics": [
+    "monitoring_alerts",
+    "monitoring_grafana",
+    "monitoring_prometheus"
+  ],
+  "definition_ro": "Metricile sunt măsurători numerice în timp — CPU, rată de cereri, număr de erori — folosite ca să vezi tendințe și să declanșezi alerte.",
+  "what_is_it": "Metrics are numeric measurements over time — CPU, request rate, error count — used to see trends and trigger alerts.",
+  "definition_en": "Metrics are numeric measurements over time — CPU, request rate, error count — used to see trends and trigger alerts.",
+  "remember": [
+    "They show trends and support threshold alerts.",
+    "Cardinality and labeling affect cost and usefulness.",
+    "Metrics answer 'how much/how often,' not full event stories.",
+    "RED/USE-style metric sets keep coverage intentional."
+  ],
+  "interview_question": "What is a metric in monitoring?"
+}

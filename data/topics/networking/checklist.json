@@ -1,0 +1,35 @@
+{
+  "id": "networking_checklist",
+  "title": "Networking Checklist",
+  "category": "Networking",
+  "difficulty": 2,
+  "estimated_minutes": 10,
+  "prerequisites": [
+    "networking_ip_address",
+    "networking_dns"
+  ],
+  "related_concepts": [
+    "IP Address",
+    "DNS",
+    "Default Gateway",
+    "TCP and UDP",
+    "LAN, WAN, and WLAN"
+  ],
+  "related_topics": [
+    "networking_ip_address",
+    "networking_dns",
+    "networking_gateway",
+    "networking_tcp_udp",
+    "networking_lan_wan_wlan"
+  ],
+  "what_is_it": "A networking checklist is a short sequence of checks when connectivity fails: link, address, gateway, DNS, then path and ports — so you narrow the fault instead of guessing.",
+  "definition_en": "A networking checklist is a short sequence of checks when connectivity fails: link, address, gateway, DNS, then path and ports — so you narrow the fault instead of guessing.",
+  "definition_ro": "Un checklist de networking este o secvență scurtă de verificări când conectivitatea cade: link, adresă, gateway, DNS, apoi calea și porturile — ca să îngustezi defectul, nu să ghicești.",
+  "remember": [
+    "Order checks from local link outward: interface → address → gateway → DNS → path → ports.",
+    "Separating DNS failure from IP reachability prevents false blame.",
+    "`ip addr` / `ip route` show address and gateway; `ping` tests reachability.",
+    "Path and port tools (`traceroute`, `ss`, `curl`) come after basic L3 checks."
+  ],
+  "interview_question": "What would you check first when a server cannot reach the internet?"
+}

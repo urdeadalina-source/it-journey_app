@@ -1,0 +1,28 @@
+{
+  "id": "telecom_radio",
+  "title": "Radio",
+  "category": "Telecom",
+  "difficulty": 1,
+  "estimated_minutes": 10,
+  "prerequisites": [],
+  "related_concepts": [
+    "Cell Towers",
+    "4G",
+    "5G"
+  ],
+  "related_topics": [
+    "telecom_cell_towers",
+    "telecom_4g",
+    "telecom_5g"
+  ],
+  "definition_ro": "În telecom, radio înseamnă să trimiți informație prin unde electromagnetice fără fir, în loc de cablu — interfața aeriană dintre dispozitive și site-urile celulare (și Wi‑Fi etc.).",
+  "what_is_it": "In telecom, radio means sending information using wireless electromagnetic waves instead of a cable — the air interface between devices and cell sites (and Wi‑Fi, etc.).",
+  "definition_en": "In telecom, radio means sending information using wireless electromagnetic waves instead of a cable — the air interface between devices and cell sites (and Wi‑Fi, etc.).",
+  "remember": [
+    "Spectrum is a shared, regulated resource.",
+    "Range, capacity, and interference are core radio tradeoffs.",
+    "Wired backhaul often sits behind the radio edge.",
+    "Higher frequencies often mean more bandwidth and shorter useful range."
+  ],
+  "interview_question": "What are the tradeoffs of radio access versus wired fiber?"
+}

@@ -1,0 +1,30 @@
+{
+  "id": "telecom_5g",
+  "title": "5G",
+  "category": "Telecom",
+  "difficulty": 2,
+  "estimated_minutes": 10,
+  "prerequisites": [
+    "telecom_4g"
+  ],
+  "related_concepts": [
+    "4G",
+    "Latency",
+    "Radio"
+  ],
+  "related_topics": [
+    "telecom_4g",
+    "telecom_latency",
+    "telecom_radio"
+  ],
+  "definition_ro": "5G este generația mobilă de după 4G, gândită pentru capacitate mai mare, opțiuni de latență mai mică și mai multe dispozitive pe zonă — rezultatele reale depind de spectru și de acoperire.",
+  "what_is_it": "5G is the mobile generation after 4G, designed for higher capacity, lower latency options, and denser device counts — with real-world results depending on spectrum and build-out.",
+  "definition_en": "5G is the mobile generation after 4G, designed for higher capacity, lower latency options, and denser device counts — with real-world results depending on spectrum and build-out.",
+  "remember": [
+    "Spectrum and site density dominate real performance.",
+    "Not every 5G deployment delivers the same experience.",
+    "5G still relies on radio cells and a packet core.",
+    "NSA vs SA deployments change how much of the core is 'true 5G.'"
+  ],
+  "interview_question": "What is 5G aiming to improve compared with 4G?"
+}

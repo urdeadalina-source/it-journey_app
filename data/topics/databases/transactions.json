@@ -1,0 +1,28 @@
+{
+  "id": "databases_transactions",
+  "title": "Transactions",
+  "category": "Databases",
+  "difficulty": 2,
+  "estimated_minutes": 10,
+  "prerequisites": [
+    "databases_sql"
+  ],
+  "related_concepts": [
+    "SQL Basics",
+    "PostgreSQL"
+  ],
+  "related_topics": [
+    "databases_sql",
+    "databases_postgresql"
+  ],
+  "definition_ro": "O tranzacție grupează mai mulți pași pe baza de date într-o unitate care se poate confirma (commit) sau anula (rollback) împreună. ACID denumește garanțiile clasice: Atomicity, Consistency, Isolation, Durability.",
+  "what_is_it": "A transaction groups several database steps into one unit that can commit or roll back together. ACID names the classic guarantees: Atomicity, Consistency, Isolation, Durability.",
+  "definition_en": "A transaction groups several database steps into one unit that can commit or roll back together. ACID names the classic guarantees: Atomicity, Consistency, Isolation, Durability.",
+  "remember": [
+    "`COMMIT` makes changes permanent; `ROLLBACK` undoes them.",
+    "Atomicity means all steps succeed together or none do.",
+    "Isolation levels trade stronger isolation guarantees against concurrency and performance.",
+    "Durability means committed data survives crashes."
+  ],
+  "interview_question": "What does COMMIT mean in a database transaction?"
+}

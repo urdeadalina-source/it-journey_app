@@ -1,0 +1,43 @@
+{
+  "id": "qa_test_types",
+  "title": "Test Types",
+  "category": "QA",
+  "difficulty": 1,
+  "estimated_minutes": 10,
+  "prerequisites": [],
+  "related_concepts": [
+    "Black Box and White Box",
+    "Unit Testing",
+    "Integration Testing",
+    "End to End Testing",
+    "Functional Testing",
+    "Smoke and Sanity",
+    "Non-functional Testing",
+    "Performance Testing",
+    "Regression Testing",
+    "UAT"
+  ],
+  "related_topics": [
+    "qa_black_white_box",
+    "qa_unit_testing",
+    "qa_integration_testing",
+    "qa_e2e_testing",
+    "qa_functional_testing",
+    "qa_smoke_sanity",
+    "qa_non_functional_testing",
+    "qa_performance_testing",
+    "qa_regression",
+    "qa_uat"
+  ],
+  "definition_ro": "Tipurile de test clasifică verificările pe mai multe axe: black/white box, nivel (unit, integration, e2e), funcționale sau non-funcționale (performance, load și altele asemănătoare). Smoke, sanity și regression descriu scopul sau momentul rulării testelor.",
+  "what_is_it": "Test types classify checks along several axes: black/white box, test level (unit, integration, e2e), and functional or non-functional checks (performance, load, and similar). Smoke, sanity, and regression describe the purpose or timing of a test run.",
+  "definition_en": "Test types classify checks along several axes: black/white box, test level (unit, integration, e2e), and functional or non-functional checks (performance, load, and similar). Smoke, sanity, and regression describe the purpose or timing of a test run.",
+  "remember": [
+    "Black box vs white box: design from outside behavior or from code knowledge.",
+    "By level: unit, integration, and end-to-end catch different failure classes.",
+    "Functional checks ask 'does it do the right thing?'; regression re-runs tests after change.",
+    "Non-functional checks ask 'how well / how safely?'",
+    "A balanced mix beats relying on only one kind of test."
+  ],
+  "interview_question": "Name several ways teams classify test types, with one example in each group."
+}

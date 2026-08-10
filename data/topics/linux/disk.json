@@ -1,0 +1,32 @@
+{
+  "id": "linux_disk",
+  "title": "Disk and Mounts",
+  "category": "Linux",
+  "difficulty": 2,
+  "estimated_minutes": 10,
+  "prerequisites": [
+    "linux_filesystem"
+  ],
+  "related_concepts": [
+    "Filesystem",
+    "SSD",
+    "HDD",
+    "LVM"
+  ],
+  "related_topics": [
+    "linux_filesystem",
+    "hardware_ssd",
+    "hardware_hdd",
+    "linux_lvm"
+  ],
+  "what_is_it": "On Linux, block devices (often partitioned or under LVM) get a filesystem and are mounted on paths in the tree. Tools like `df` show free space on mounted filesystems; data lives under mount points such as `/` or `/home`.",
+  "definition_en": "On Linux, block devices (often partitioned or under LVM) get a filesystem and are mounted on paths in the tree. Tools like `df` show free space on mounted filesystems; data lives under mount points such as `/` or `/home`.",
+  "definition_ro": "Pe Linux, dispozitivele block (adesea partiționate sau sub LVM) primesc un sistem de fișiere și se montează pe căi în arbore. Unelte precum `df` arată spațiul liber pe sistemele de fișiere montate; datele stau sub puncte de mount precum `/` sau `/home`.",
+  "remember": [
+    "A partition is a slice of a disk; a filesystem lives on that slice.",
+    "Mounting attaches a filesystem to a directory path (mount point).",
+    "`df` reports free space per mounted filesystem; `du` estimates space used by a path.",
+    "Full disks break installs, logs, and databases — check space early."
+  ],
+  "interview_question": "What does it mean to mount a disk on Linux?"
+}

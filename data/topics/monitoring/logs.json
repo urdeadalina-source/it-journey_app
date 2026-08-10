@@ -1,0 +1,28 @@
+{
+  "id": "monitoring_logs",
+  "title": "Logs",
+  "category": "Monitoring",
+  "difficulty": 1,
+  "estimated_minutes": 10,
+  "prerequisites": [],
+  "related_concepts": [
+    "Metrics",
+    "Alerts",
+    "OpenSearch"
+  ],
+  "related_topics": [
+    "monitoring_metrics",
+    "monitoring_alerts",
+    "cloud_opensearch"
+  ],
+  "definition_ro": "Logurile sunt înregistrări cu marcaj de timp despre ce a făcut sau a văzut un sistem — evenimente text pe care le cauți când ceva nu merge.",
+  "what_is_it": "Logs are timestamped records of what a system did or saw — text events you search when something goes wrong.",
+  "definition_en": "Logs are timestamped records of what a system did or saw — text events you search when something goes wrong.",
+  "remember": [
+    "They help reconstruct what happened after the fact.",
+    "Structured logs are easier to query than free-form noise.",
+    "Log volume needs retention and level discipline.",
+    "Correlate logs with request IDs across services when possible."
+  ],
+  "interview_question": "What are logs used for in operations?"
+}

@@ -1,0 +1,34 @@
+{
+  "id": "databases_postgresql",
+  "title": "PostgreSQL",
+  "category": "Databases",
+  "difficulty": 1,
+  "estimated_minutes": 10,
+  "prerequisites": [
+    "databases_sql"
+  ],
+  "related_concepts": [
+    "Databases",
+    "SQL Basics",
+    "MySQL",
+    "Transactions",
+    "Primary Key"
+  ],
+  "related_topics": [
+    "databases_overview",
+    "databases_sql",
+    "databases_mysql",
+    "databases_transactions",
+    "databases_primary_key"
+  ],
+  "definition_ro": "PostgreSQL este o bază de date relațională open-source. Datele stau în tabele, vorbești cu ea prin SQL, și suportă tranzacții ACID solide.",
+  "what_is_it": "PostgreSQL is an open-source relational database. Data lives in tables, you talk to it with SQL, and it supports strong ACID transactions.",
+  "definition_en": "PostgreSQL is an open-source relational database. Data lives in tables, you talk to it with SQL, and it supports strong ACID transactions.",
+  "remember": [
+    "Connect with a client such as `psql` to run SQL interactively.",
+    "Extensions and rich data types are common PostgreSQL strengths.",
+    "MVCC lets readers and writers proceed with less locking than older models.",
+    "Constraints and foreign keys push integrity into the database."
+  ],
+  "interview_question": "How is a PostgreSQL database different from keeping the same data in a spreadsheet file?"
+}

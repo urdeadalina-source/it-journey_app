@@ -1,0 +1,35 @@
+{
+  "id": "linux_ssh",
+  "title": "SSH",
+  "category": "Linux",
+  "difficulty": 1,
+  "estimated_minutes": 10,
+  "prerequisites": [
+    "linux_shell",
+    "security_encryption"
+  ],
+  "related_concepts": [
+    "SCP",
+    "Shell",
+    "Encryption",
+    "Users and Groups",
+    "Network Protocols"
+  ],
+  "related_topics": [
+    "linux_scp",
+    "linux_shell",
+    "security_encryption",
+    "linux_users_groups",
+    "networking_protocols"
+  ],
+  "definition_ro": "SSH este un canal securizat de autentificare și comenzi pe o mașină aflată la distanță — de obicei un shell peste o conexiune criptată.",
+  "what_is_it": "SSH is a secure remote login and command channel to another machine — usually a shell over an encrypted connection.",
+  "definition_en": "SSH is a secure remote login and command channel to another machine — usually a shell over an encrypted connection.",
+  "remember": [
+    "Connect with `ssh user@host` (keys preferred over passwords).",
+    "One session can be an interactive shell or a single remote command.",
+    "File copy over the same channel is `scp` (or similar tools).",
+    "Host key verification protects you from talking to the wrong machine."
+  ],
+  "interview_question": "What is SSH used for?"
+}

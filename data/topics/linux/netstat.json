@@ -1,0 +1,30 @@
+{
+  "id": "linux_netstat",
+  "title": "netstat",
+  "category": "Linux",
+  "difficulty": 2,
+  "estimated_minutes": 10,
+  "prerequisites": [
+    "networking_tcp_udp"
+  ],
+  "related_concepts": [
+    "TCP and UDP",
+    "Routing Table",
+    "Firewall"
+  ],
+  "related_topics": [
+    "networking_tcp_udp",
+    "linux_routing_table",
+    "networking_firewall"
+  ],
+  "definition_ro": "`netstat` listează conexiunile de rețea, porturile pe care se ascultă și, cu un flag, tabela de rutare a unui host. Distribuțiile mai noi preferă adesea `ss` (sockets) și `ip` pentru aceleași informații.",
+  "what_is_it": "`netstat` lists network connections, listening ports, and (with a flag) the routing table on a host. Newer distros often prefer `ss` (sockets) and `ip` for the same information.",
+  "definition_en": "`netstat` lists network connections, listening ports, and (with a flag) the routing table on a host. Newer distros often prefer `ss` (sockets) and `ip` for the same information.",
+  "remember": [
+    "`netstat -tulnp` shows listening TCP/UDP ports and the process using each one.",
+    "`netstat -r` (or `ip route`) shows the routing table, not connections.",
+    "A port shown as LISTEN is waiting for connections; ESTABLISHED means one is active.",
+    "`ss` is the modern replacement most current distros ship or recommend."
+  ],
+  "interview_question": "How would you find which process is listening on a given port?"
+}

@@ -1,0 +1,28 @@
+{
+  "id": "api_json",
+  "title": "JSON",
+  "category": "APIs",
+  "difficulty": 1,
+  "estimated_minutes": 10,
+  "prerequisites": [],
+  "related_concepts": [
+    "REST API",
+    "Dictionary",
+    "List"
+  ],
+  "related_topics": [
+    "api_rest",
+    "programming_dictionary",
+    "programming_list"
+  ],
+  "definition_ro": "JSON (JavaScript Object Notation) este un format text ușor pentru date structurate — obiecte (perechi cheie-valoare), array-uri, stringuri, numere, boolean și null. Majoritatea API-urilor REST trimit și primesc JSON.",
+  "what_is_it": "JSON (JavaScript Object Notation) is a lightweight text format for structured data — objects (key-value pairs), arrays, strings, numbers, booleans, and null. Most REST APIs send and receive JSON.",
+  "definition_en": "JSON (JavaScript Object Notation) is a lightweight text format for structured data — objects (key-value pairs), arrays, strings, numbers, booleans, and null. Most REST APIs send and receive JSON.",
+  "remember": [
+    "A JSON object maps directly to a dictionary/map; a JSON array maps to a list.",
+    "JSON has no comments and no trailing commas — a stray comma breaks parsing.",
+    "Content-Type `application/json` tells the receiver how to parse the body.",
+    "JSON has fewer types than most languages — no dates, no distinct integer/float in the spec."
+  ],
+  "interview_question": "What data types does JSON support, and what does not exist in JSON?"
+}

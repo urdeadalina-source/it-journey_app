@@ -1,0 +1,28 @@
+{
+  "id": "security_least_privilege",
+  "title": "Least Privilege",
+  "category": "Security",
+  "difficulty": 1,
+  "estimated_minutes": 10,
+  "prerequisites": [
+    "security_auth"
+  ],
+  "related_concepts": [
+    "Authentication",
+    "OAuth"
+  ],
+  "related_topics": [
+    "security_auth",
+    "security_oauth"
+  ],
+  "definition_ro": "Principiul privilegiului minim înseamnă să dai unui cont sau serviciu doar permisiunile de care are nevoie — nimic în plus „la nevoie”.",
+  "what_is_it": "Least privilege means giving an account or service only the permissions it needs — nothing extra 'just in case.'",
+  "definition_en": "Least privilege means giving an account or service only the permissions it needs — nothing extra 'just in case.'",
+  "remember": [
+    "Extra privilege expands blast radius after compromise.",
+    "Applies to users, service accounts, and tokens.",
+    "Review and reduce standing privileges over time.",
+    "Temporary elevation beats permanent admin 'just in case.'"
+  ],
+  "interview_question": "What does least privilege mean, and why does it matter?"
+}

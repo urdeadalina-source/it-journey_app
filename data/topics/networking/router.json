@@ -1,0 +1,36 @@
+{
+  "id": "networking_router",
+  "title": "Router",
+  "category": "Networking",
+  "difficulty": 1,
+  "estimated_minutes": 10,
+  "prerequisites": [
+    "networking_ip_address",
+    "networking_gateway"
+  ],
+  "related_concepts": [
+    "Default Gateway",
+    "Switch",
+    "Firewall",
+    "IP Address",
+    "Routing Table"
+  ],
+  "related_topics": [
+    "networking_gateway",
+    "networking_switch",
+    "networking_firewall",
+    "networking_ip_address",
+    "linux_routing_table"
+  ],
+  "definition_ro": "Un router înaintează pachete între rețele diferite, folosind adrese IP și rute — alege următorul hop.",
+  "what_is_it": "A router forwards packets between different networks using IP addresses and routes — it chooses the next hop.",
+  "definition_en": "A router forwards packets between different networks using IP addresses and routes — it chooses the next hop.",
+  "remember": [
+    "A route decides the next hop toward a destination.",
+    "Switches forward within a LAN; routers connect networks.",
+    "Default routes send unknown destinations toward an upstream hop.",
+    "`ip route` shows how a host chooses the next hop."
+  ],
+  "interview_question": "How is a router different from a switch?",
+  "analogy": "Like a traffic interchange between different roads/cities. Limit: many home boxes are router+switch+Wi‑Fi+firewall in one plastic shell."
+}

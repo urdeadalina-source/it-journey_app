@@ -1,0 +1,31 @@
+{
+  "id": "networking_osi_layer_7_application",
+  "title": "OSI Layer 7 Application",
+  "category": "Networking",
+  "difficulty": 2,
+  "estimated_minutes": 10,
+  "prerequisites": [
+    "networking_osi_model"
+  ],
+  "related_concepts": [
+    "OSI Model",
+    "OSI Layer 6 Presentation",
+    "HTTP Methods",
+    "DNS"
+  ],
+  "related_topics": [
+    "networking_osi_model",
+    "networking_osi_layer_6_presentation",
+    "api_http_methods",
+    "networking_dns"
+  ],
+  "what_is_it": "OSI Layer 7 (Application) is the user-facing network services and protocols — HTTP, DNS, SMTP, and similar. It is where applications request network work, not where cables or IP routing live.",
+  "definition_en": "OSI Layer 7 (Application) is the user-facing network services and protocols — HTTP, DNS, SMTP, and similar. It is where applications request network work, not where cables or IP routing live.",
+  "definition_ro": "OSI Layer 7 (Application) sunt serviciile și protocoalele de rețea văzute de aplicații — HTTP, DNS, SMTP și altele asemănătoare. Aici aplicațiile cer lucru pe rețea, nu aici trăiesc cablurile sau rutarea IP.",
+  "remember": [
+    "A Layer 7 failure can happen even when `ping` and routing work.",
+    "Firewall rules sometimes filter by application identity as well as port.",
+    "Troubleshooting: separate 'network up' from 'this protocol/app works'."
+  ],
+  "interview_question": "Give an example of an OSI Layer 7 protocol and what it is used for."
+}

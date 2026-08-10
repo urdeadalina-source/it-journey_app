@@ -1,0 +1,36 @@
+{
+  "id": "api_rest",
+  "title": "REST API",
+  "category": "APIs",
+  "difficulty": 1,
+  "estimated_minutes": 10,
+  "prerequisites": [],
+  "related_concepts": [
+    "HTTP Methods",
+    "Status Codes",
+    "OpenAPI",
+    "GraphQL",
+    "SOAP",
+    "JSON",
+    "Postman"
+  ],
+  "related_topics": [
+    "api_http_methods",
+    "api_status_codes",
+    "api_openapi",
+    "api_graphql",
+    "api_soap",
+    "api_json",
+    "api_postman"
+  ],
+  "definition_ro": "REST este un stil frecvent de API web: metode HTTP pe URL-uri de resurse, adesea cu JSON, ca să citești sau să modifici date.",
+  "what_is_it": "REST is a common web API style: HTTP methods on resource URLs, often with JSON, to read or change data.",
+  "definition_en": "REST is a common web API style: HTTP methods on resource URLs, often with JSON, to read or change data.",
+  "remember": [
+    "JSON is a common representation format.",
+    "Stateless requests are a common REST constraint in practice.",
+    "Resource URLs should name nouns; verbs usually stay in the HTTP method.",
+    "HTTP methods express the action on a resource."
+  ],
+  "interview_question": "What is a REST API in plain English?"
+}

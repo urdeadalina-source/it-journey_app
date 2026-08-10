@@ -1,0 +1,40 @@
+{
+  "id": "devops_build_chain",
+  "title": "Build and Delivery",
+  "category": "DevOps",
+  "difficulty": 1,
+  "estimated_minutes": 10,
+  "prerequisites": [
+    "git_basics"
+  ],
+  "related_concepts": [
+    "Dependencies",
+    "Repository",
+    "npm",
+    "Maven",
+    "Build",
+    "Pipeline",
+    "Registry",
+    "CI CD"
+  ],
+  "related_topics": [
+    "devops_dependencies",
+    "devops_repository",
+    "devops_npm",
+    "devops_maven",
+    "devops_build",
+    "devops_pipeline",
+    "devops_registry",
+    "devops_ci_cd"
+  ],
+  "definition_ro": "Lanțul de build și livrare leagă codul de ceva rulabil: dependențe, repository de surse, unelte precum npm sau Maven, un build, un pipeline, apoi un registry de artefacte — adesea în practică CI/CD.",
+  "what_is_it": "The build-and-delivery chain turns source into something runnable: dependencies, a source repository, tools like npm or Maven, a build, a pipeline, then an artifact registry — often practiced as CI/CD.",
+  "definition_en": "The build-and-delivery chain turns source into something runnable: dependencies, a source repository, tools like npm or Maven, a build, a pipeline, then an artifact registry — often practiced as CI/CD.",
+  "remember": [
+    "Typical flow: repository → dependencies (npm/Maven) → build → registry, automated by a pipeline.",
+    "npm (JS) and Maven (Java) declare and fetch project dependencies.",
+    "A build produces an artifact; a registry stores it for later pulls.",
+    "CI/CD is the practice that usually wires these steps together."
+  ],
+  "interview_question": "List the main pieces of a software build-and-delivery chain and what one of them does."
+}

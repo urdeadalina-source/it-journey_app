@@ -1,0 +1,40 @@
+{
+  "id": "networking_protocols",
+  "title": "Network Protocols",
+  "category": "Networking",
+  "difficulty": 1,
+  "estimated_minutes": 10,
+  "prerequisites": [
+    "networking_network"
+  ],
+  "related_concepts": [
+    "TCP and UDP",
+    "HTTP",
+    "HTTPS",
+    "TLS",
+    "DNS",
+    "DHCP",
+    "SSH",
+    "SCP"
+  ],
+  "related_topics": [
+    "networking_tcp_udp",
+    "networking_http",
+    "security_https",
+    "security_tls",
+    "networking_dns",
+    "networking_dhcp",
+    "linux_ssh",
+    "linux_scp"
+  ],
+  "definition_ro": "Protocoalele de rețea sunt reguli și formate de mesaje convenite, ca sistemele să poată comunica. TCP, UDP, HTTP, TLS, DNS, DHCP și SSH au roluri diferite; unele se construiesc peste altele, de exemplu HTTPS este HTTP peste TLS, iar SCP copiază fișiere peste SSH.",
+  "what_is_it": "Network protocols are agreed message formats and rules so systems can talk. TCP, UDP, HTTP, TLS, DNS, DHCP, and SSH have different roles; some build on others: HTTPS is HTTP over TLS, and SCP copies files over SSH.",
+  "definition_en": "Network protocols are agreed message formats and rules so systems can talk. TCP, UDP, HTTP, TLS, DNS, DHCP, and SSH have different roles; some build on others: HTTPS is HTTP over TLS, and SCP copies files over SSH.",
+  "remember": [
+    "TCP delivers reliable streams; UDP sends datagrams without that guarantee.",
+    "HTTP carries web request/response; DNS maps names to addresses; DHCP assigns IP settings.",
+    "HTTPS is HTTP protected by TLS.",
+    "SSH is remote shell; SCP copies files over that secure channel."
+  ],
+  "interview_question": "Name several important network protocols and one job each does."
+}

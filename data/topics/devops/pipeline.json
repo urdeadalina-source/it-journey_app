@@ -1,0 +1,34 @@
+{
+  "id": "devops_pipeline",
+  "title": "Pipeline",
+  "category": "DevOps",
+  "difficulty": 2,
+  "estimated_minutes": 10,
+  "prerequisites": [
+    "devops_build"
+  ],
+  "related_concepts": [
+    "Build and Delivery",
+    "CI CD",
+    "Build",
+    "Repository",
+    "Registry"
+  ],
+  "related_topics": [
+    "devops_build_chain",
+    "devops_ci_cd",
+    "devops_build",
+    "devops_repository",
+    "devops_registry"
+  ],
+  "definition_ro": "Un pipeline este o secvență automată de pași — de obicei: ia codul din repository, rulează build/test, apoi publică un artefact sau face deploy.",
+  "what_is_it": "A pipeline is an automated sequence of steps — usually: take code from a repository, run build/test, then publish an artifact or deploy.",
+  "definition_en": "A pipeline is an automated sequence of steps — usually: take code from a repository, run build/test, then publish an artifact or deploy.",
+  "remember": [
+    "CI/CD platforms run pipelines on events (push, merge, schedule).",
+    "Failing a required stage usually stops promotion of a bad change.",
+    "Some steps may be marked allow-failure; gates are a design choice.",
+    "The pipeline definition should be versioned with the code it builds."
+  ],
+  "interview_question": "What is a CI pipeline, and what stages does it often include?"
+}

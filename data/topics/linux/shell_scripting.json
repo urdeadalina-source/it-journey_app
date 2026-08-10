@@ -1,0 +1,30 @@
+{
+  "id": "linux_shell_scripting",
+  "title": "Shell Scripting",
+  "category": "Linux",
+  "difficulty": 2,
+  "estimated_minutes": 10,
+  "prerequisites": [
+    "linux_shell"
+  ],
+  "related_concepts": [
+    "Shell",
+    "Script",
+    "Environment Variables"
+  ],
+  "related_topics": [
+    "linux_shell",
+    "programming_script",
+    "linux_environment_variables"
+  ],
+  "definition_ro": "Un shell script este un fișier text cu comenzi shell, rulate în ordine de un interpretor numit în linia shebang (`#!/bin/bash`). Suportă variabile, condiționale și bucle, ca orice limbaj de scripting, dar folosește apelarea altor comenzi ca element principal.",
+  "what_is_it": "A shell script is a text file of shell commands, run in order by an interpreter named in its shebang line (`#!/bin/bash`). It supports variables, conditionals, and loops, like any scripting language, but calls other commands as its main building block.",
+  "definition_en": "A shell script is a text file of shell commands, run in order by an interpreter named in its shebang line (`#!/bin/bash`). It supports variables, conditionals, and loops, like any scripting language, but calls other commands as its main building block.",
+  "remember": [
+    "`chmod +x file.sh` makes a script executable so it can run as `./file.sh`.",
+    "`$?` holds the exit status of the last command — 0 means success by convention.",
+    "Quoting variables (`\"$var\"`) avoids surprises from spaces or empty values.",
+    "Scripts fail silently by default unless you check exit statuses or use `set -e`."
+  ],
+  "interview_question": "Why does quoting variables matter in a shell script?"
+}

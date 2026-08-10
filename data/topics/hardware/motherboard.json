@@ -1,0 +1,30 @@
+{
+  "id": "hardware_motherboard",
+  "title": "Motherboard",
+  "category": "Hardware",
+  "difficulty": 1,
+  "estimated_minutes": 10,
+  "prerequisites": [],
+  "related_concepts": [
+    "CPU",
+    "RAM",
+    "PCIe",
+    "BIOS"
+  ],
+  "related_topics": [
+    "hardware_cpu",
+    "hardware_ram",
+    "hardware_pcie",
+    "hardware_bios"
+  ],
+  "definition_ro": "Placa de bază este placa principală care leagă CPU-ul, memoria, stocarea și dispozitivele de extensie, ca să poată comunica.",
+  "what_is_it": "The motherboard is the main board that connects CPU, memory, storage, and expansion devices so they can communicate.",
+  "definition_en": "The motherboard is the main board that connects CPU, memory, storage, and expansion devices so they can communicate.",
+  "remember": [
+    "Sockets, chipset, and slots define what parts fit.",
+    "Power delivery and firmware live on or with the board.",
+    "A board limit can block CPU, RAM, or device upgrades.",
+    "Expansion buses (PCIe, storage links) determine add-in options."
+  ],
+  "interview_question": "What role does the motherboard play in a computer?"
+}

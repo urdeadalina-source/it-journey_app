@@ -1,0 +1,30 @@
+{
+  "id": "hardware_core_thread",
+  "title": "Core and Thread",
+  "category": "Hardware",
+  "difficulty": 2,
+  "estimated_minutes": 10,
+  "prerequisites": [
+    "hardware_cpu"
+  ],
+  "related_concepts": [
+    "CPU",
+    "Cache",
+    "Processes"
+  ],
+  "related_topics": [
+    "hardware_cpu",
+    "hardware_cache",
+    "linux_processes"
+  ],
+  "definition_ro": "Un core este o unitate de procesare independentă dintr-un CPU. Un thread hardware (de exemplu SMT/hyper-threading) lasă un core să ruleze mai mult de un context de thread.",
+  "what_is_it": "A core is an independent processing unit inside a CPU. A hardware thread (e.g. SMT/hyper-threading) lets one core run more than one thread context.",
+  "definition_en": "A core is an independent processing unit inside a CPU. A hardware thread (e.g. SMT/hyper-threading) lets one core run more than one thread context.",
+  "remember": [
+    "Hardware threads share a core's execution resources.",
+    "More cores help parallel workloads; single-thread speed still matters.",
+    "Thread count is not the same as free performance.",
+    "A workload that cannot parallelize gains little from extra cores."
+  ],
+  "interview_question": "What is the difference between a CPU core and a hardware thread?"
+}

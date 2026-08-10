@@ -1,0 +1,30 @@
+{
+  "id": "cloud_ceph",
+  "title": "Ceph",
+  "category": "Cloud",
+  "difficulty": 3,
+  "estimated_minutes": 10,
+  "prerequisites": [
+    "cloud_object_storage"
+  ],
+  "related_concepts": [
+    "Object Storage",
+    "OpenStack",
+    "Cloud"
+  ],
+  "related_topics": [
+    "cloud_object_storage",
+    "cloud_openstack",
+    "cloud_cloud"
+  ],
+  "definition_ro": "Ceph este un sistem de stocare distribuit care poate oferi stocare tip obiect, block și file pe mai multe servere.",
+  "what_is_it": "Ceph is a distributed storage system that can provide object, block, and file-style storage across many servers.",
+  "definition_en": "Ceph is a distributed storage system that can provide object, block, and file-style storage across many servers.",
+  "remember": [
+    "Replication/erasure coding protects against node loss.",
+    "Cluster health and CRUSH maps drive data placement.",
+    "It can serve object, block, and file access patterns.",
+    "Ops cost is real — distributed storage is not 'set and forget.'"
+  ],
+  "interview_question": "What problem does Ceph aim to solve?"
+}

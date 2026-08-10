@@ -1,0 +1,30 @@
+{
+  "id": "linux_grep",
+  "title": "grep",
+  "category": "Linux",
+  "difficulty": 1,
+  "estimated_minutes": 10,
+  "prerequisites": [
+    "linux_essential_commands"
+  ],
+  "related_concepts": [
+    "Essential Commands",
+    "Shell",
+    "Vim"
+  ],
+  "related_topics": [
+    "linux_essential_commands",
+    "linux_shell",
+    "linux_vim"
+  ],
+  "definition_ro": "`grep` caută în text linii care se potrivesc cu un pattern și le afișează. Pattern-urile pot fi text simplu sau o expresie regulată, iar grep este folosit des înlănțuit după altă comandă printr-un pipe.",
+  "what_is_it": "`grep` searches text for lines matching a pattern and prints the matches. Patterns can be plain text or a regular expression, and grep is commonly chained after another command with a pipe.",
+  "definition_en": "`grep` searches text for lines matching a pattern and prints the matches. Patterns can be plain text or a regular expression, and grep is commonly chained after another command with a pipe.",
+  "remember": [
+    "`-i` ignores case, `-r` searches recursively through directories, `-v` inverts the match.",
+    "Piping (`cmd | grep pattern`) filters another command's output without a temp file.",
+    "A regular expression can match a family of strings, not just one exact word.",
+    "grep only reports matching lines by default — it does not change the file."
+  ],
+  "interview_question": "What does piping a command's output into grep let you do?"
+}

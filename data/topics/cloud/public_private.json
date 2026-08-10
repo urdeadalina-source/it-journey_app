@@ -1,0 +1,30 @@
+{
+  "id": "cloud_public_private",
+  "title": "Public and Private Cloud",
+  "category": "Cloud",
+  "difficulty": 1,
+  "estimated_minutes": 10,
+  "prerequisites": [
+    "cloud_cloud"
+  ],
+  "related_concepts": [
+    "Cloud",
+    "OpenStack",
+    "AWS"
+  ],
+  "related_topics": [
+    "cloud_cloud",
+    "cloud_openstack",
+    "cloud_aws"
+  ],
+  "definition_ro": "Cloud-ul public este capacitate partajată din datacenterele unui furnizor. Cloud-ul privat este infrastructură în stil cloud dedicată unei singure organizații.",
+  "what_is_it": "Public cloud is shared capacity from a provider's datacenters. Private cloud is cloud-style infrastructure dedicated to one organization.",
+  "definition_en": "Public cloud is shared capacity from a provider's datacenters. Private cloud is cloud-style infrastructure dedicated to one organization.",
+  "remember": [
+    "Hybrid mixes both under one operating model.",
+    "Control, cost, and compliance drive the choice.",
+    "Public cloud shifts more undifferentiated ops to the provider.",
+    "Private cloud still needs hardware, capacity planning, and on-call ownership."
+  ],
+  "interview_question": "What is the difference between public and private cloud?"
+}

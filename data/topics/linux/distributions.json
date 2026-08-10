@@ -1,0 +1,28 @@
+{
+  "id": "linux_distributions",
+  "title": "Distributions",
+  "category": "Linux",
+  "difficulty": 1,
+  "estimated_minutes": 10,
+  "prerequisites": [
+    "linux_overview"
+  ],
+  "related_concepts": [
+    "Linux Overview",
+    "Package Managers"
+  ],
+  "related_topics": [
+    "linux_overview",
+    "linux_package_managers"
+  ],
+  "definition_ro": "O distribuție Linux împachetează kernelul Linux cu instalatoare, unelte implicite și un ecosistem de pachete. Familii populare: Debian/Ubuntu și RHEL, inclusiv RHEL, Rocky și Alma; CentOS Stream este înrudit, dar nu este un rebuild RHEL.",
+  "what_is_it": "A Linux distribution packages the Linux kernel with installers, default tools, and a package ecosystem. Popular families include Debian/Ubuntu and the RHEL family: RHEL, Rocky, and Alma; CentOS Stream is related but is not a RHEL rebuild.",
+  "definition_en": "A Linux distribution packages the Linux kernel with installers, default tools, and a package ecosystem. Popular families include Debian/Ubuntu and the RHEL family: RHEL, Rocky, and Alma; CentOS Stream is related but is not a RHEL rebuild.",
+  "remember": [
+    "Debian and Ubuntu share the `.deb` / `apt` world.",
+    "RHEL-family distros share the `.rpm` / `dnf` (or `yum`) world.",
+    "Same kernel idea; different defaults, release cadence, and support models.",
+    "Stay inside one packaging family on a host — mixing `.deb` and `.rpm` workflows casually causes pain."
+  ],
+  "interview_question": "How are Ubuntu and a Red Hat-based distro related to Debian and RHEL packaging?"
+}

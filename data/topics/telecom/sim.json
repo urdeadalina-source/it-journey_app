@@ -1,0 +1,28 @@
+{
+  "id": "telecom_sim",
+  "title": "SIM Card",
+  "category": "Telecom",
+  "difficulty": 1,
+  "estimated_minutes": 10,
+  "prerequisites": [],
+  "related_concepts": [
+    "IMEI",
+    "MSISDN",
+    "APN"
+  ],
+  "related_topics": [
+    "mobile_imei",
+    "mobile_msisdn",
+    "telecom_apn"
+  ],
+  "definition_ro": "Un SIM (sau un profil eSIM modern) identifică și autentifică un abonat față de operatorul mobil, ca dispozitivul să poată folosi rețeaua acelui operator.",
+  "what_is_it": "A SIM (or modern eSIM profile) identifies and authenticates a subscriber to a mobile operator so the device can use that operator's network.",
+  "definition_en": "A SIM (or modern eSIM profile) identifies and authenticates a subscriber to a mobile operator so the device can use that operator's network.",
+  "remember": [
+    "It authenticates the subscription to the network — not the handset hardware.",
+    "IMSI and related credentials live in that identity context.",
+    "Without a valid subscription identity, network attach fails.",
+    "eSIM moves the same identity idea into a downloadable profile."
+  ],
+  "interview_question": "What does a SIM identify?"
+}

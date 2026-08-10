@@ -1,0 +1,31 @@
+{
+  "id": "networking_osi_layer_3_network",
+  "title": "OSI Layer 3 Network",
+  "category": "Networking",
+  "difficulty": 1,
+  "estimated_minutes": 10,
+  "prerequisites": [
+    "networking_osi_model",
+    "networking_ip_address"
+  ],
+  "related_concepts": [
+    "IP Address",
+    "Router",
+    "Default Gateway"
+  ],
+  "related_topics": [
+    "networking_ip_address",
+    "networking_router",
+    "networking_gateway"
+  ],
+  "definition_ro": "OSI Layer 3 (Network) este stratul de rutare între rețele — în practică, adrese logice IP și căi peste mai multe rețele.",
+  "what_is_it": "OSI Layer 3 (Network) is the inter-network routing layer — in practice, IP logical addresses and paths across multiple networks.",
+  "definition_en": "OSI Layer 3 (Network) is the inter-network routing layer — in practice, IP logical addresses and paths across multiple networks.",
+  "remember": [
+    "Routers forward packets using Layer 3 information.",
+    "Subnetting and routing tables are Layer 3 concepts.",
+    "Layer 2 stays on one segment; Layer 3 crosses networks.",
+    "`ping` and `traceroute` exercise Layer 3 reachability."
+  ],
+  "interview_question": "What problem does Layer 3 solve that Layer 2 does not?"
+}

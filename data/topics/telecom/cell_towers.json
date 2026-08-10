@@ -1,0 +1,30 @@
+{
+  "id": "telecom_cell_towers",
+  "title": "Cell Towers",
+  "category": "Telecom",
+  "difficulty": 1,
+  "estimated_minutes": 10,
+  "prerequisites": [
+    "telecom_radio"
+  ],
+  "related_concepts": [
+    "Radio",
+    "4G",
+    "5G"
+  ],
+  "related_topics": [
+    "telecom_radio",
+    "telecom_4g",
+    "telecom_5g"
+  ],
+  "definition_ro": "Turnurile de celulă (site-urile celulare) sunt punctele radio care acoperă zone geografice, ca telefoanele să se conecteze pe undă la rețeaua operatorului.",
+  "what_is_it": "Cell towers (cell sites) are the radio sites that cover geographic cells so phones can connect over the air to the operator network.",
+  "definition_en": "Cell towers (cell sites) are the radio sites that cover geographic cells so phones can connect over the air to the operator network.",
+  "remember": [
+    "More sites improve capacity and coverage density.",
+    "Handover moves a call/session between cells as you move.",
+    "Backhaul connects the site into the operator network.",
+    "Interference and site spacing shape how well cells coexist."
+  ],
+  "interview_question": "Why do mobile networks need many cell sites?"
+}

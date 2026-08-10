@@ -1,0 +1,30 @@
+{
+  "id": "ai_gpt",
+  "title": "GPT",
+  "category": "AI",
+  "difficulty": 1,
+  "estimated_minutes": 10,
+  "prerequisites": [
+    "ai_llm"
+  ],
+  "related_concepts": [
+    "Large Language Model",
+    "Claude",
+    "Prompt Engineering"
+  ],
+  "related_topics": [
+    "ai_llm",
+    "ai_claude",
+    "ai_prompt_engineering"
+  ],
+  "definition_ro": "GPT înseamnă Generative Pre-trained Transformer — o familie de modele LLM bazate pe arhitectura Transformer. Oamenii spun adesea GPT pentru familia de modele OpenAI, sau informal pentru ChatGPT, care este o aplicație ce folosește astfel de modele.",
+  "what_is_it": "GPT means Generative Pre-trained Transformer — a family of LLMs based on the Transformer architecture. People often say GPT for OpenAI's model family, or casually for ChatGPT, which is an app that uses such models.",
+  "definition_en": "GPT means Generative Pre-trained Transformer — a family of LLMs based on the Transformer architecture. People often say GPT for OpenAI's model family, or casually for ChatGPT, which is an app that uses such models.",
+  "remember": [
+    "Model name and chat product are not the same thing.",
+    "Other vendors can also ship GPT-style transformer models.",
+    "Capability depends on the specific model version and tooling around it.",
+    "GPT names a model family, not one single forever model."
+  ],
+  "interview_question": "What is the difference between GPT and ChatGPT?"
+}

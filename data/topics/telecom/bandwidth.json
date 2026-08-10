@@ -1,0 +1,32 @@
+{
+  "id": "telecom_bandwidth",
+  "title": "Bandwidth",
+  "category": "Telecom",
+  "difficulty": 1,
+  "estimated_minutes": 10,
+  "prerequisites": [
+    "networking_network"
+  ],
+  "related_concepts": [
+    "Latency",
+    "Network",
+    "5G",
+    "Fiber"
+  ],
+  "related_topics": [
+    "telecom_latency",
+    "networking_network",
+    "telecom_5g",
+    "telecom_fiber"
+  ],
+  "definition_ro": "Bandwidth (lățimea de bandă) este cât de multe date poți transfera pe unitate de timp — capacitatea conductei, nu cât de repede răspunde legătura.",
+  "what_is_it": "Bandwidth is how much data you can transfer per unit of time — the capacity of the pipe, not how quickly the link answers.",
+  "definition_en": "Bandwidth is how much data you can transfer per unit of time — the capacity of the pipe, not how quickly the link answers.",
+  "remember": [
+    "Bandwidth is capacity (throughput potential); latency is delay.",
+    "High bandwidth helps large downloads; it does not fix high latency alone.",
+    "Radio conditions, congestion, and link technology all limit usable bandwidth.",
+    "Operators often quote peak rates; real user throughput is usually lower."
+  ],
+  "interview_question": "What is bandwidth, and how is it different from latency?"
+}

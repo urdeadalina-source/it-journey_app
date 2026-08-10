@@ -1,0 +1,30 @@
+{
+  "id": "security_certificates",
+  "title": "Certificates",
+  "category": "Security",
+  "difficulty": 2,
+  "estimated_minutes": 10,
+  "prerequisites": [
+    "security_tls"
+  ],
+  "related_concepts": [
+    "TLS",
+    "HTTPS",
+    "Encryption"
+  ],
+  "related_topics": [
+    "security_tls",
+    "security_https",
+    "security_encryption"
+  ],
+  "definition_ro": "Un certificat TLS este un document digital care leagă o cheie publică de un nume (de exemplu un hostname). Clienții îl cred când o autoritate de certificare pe care o cunosc l-a semnat — sau când certificatul e pinned explicit.",
+  "what_is_it": "A TLS certificate is a digital document that binds a public key to a name (like a hostname). Clients trust it when a certificate authority they know has signed it — or when the cert is explicitly pinned.",
+  "definition_en": "A TLS certificate is a digital document that binds a public key to a name (like a hostname). Clients trust it when a certificate authority they know has signed it — or when the cert is explicitly pinned.",
+  "remember": [
+    "Self-signed certs exist; browsers reject them unless you trust them on purpose.",
+    "Expiry and name mismatch cause TLS trust failures.",
+    "Private keys must stay secret; certificates are public.",
+    "Clients walk a chain to a trusted CA (or an explicit pin)."
+  ],
+  "interview_question": "What is a TLS certificate for?"
+}

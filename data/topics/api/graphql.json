@@ -1,0 +1,28 @@
+{
+  "id": "api_graphql",
+  "title": "GraphQL",
+  "category": "APIs",
+  "difficulty": 2,
+  "estimated_minutes": 10,
+  "prerequisites": [
+    "api_rest"
+  ],
+  "related_concepts": [
+    "REST API",
+    "HTTP Methods"
+  ],
+  "related_topics": [
+    "api_rest",
+    "api_http_methods"
+  ],
+  "definition_ro": "GraphQL este un stil de API în care clientul cere exact câmpurile de care are nevoie, într-o singură interogare, în loc de multe endpoint-uri REST fixe.",
+  "what_is_it": "GraphQL is an API style where the client asks for exactly the fields it needs in one query, instead of many fixed REST endpoints.",
+  "definition_en": "GraphQL is an API style where the client asks for exactly the fields it needs in one query, instead of many fixed REST endpoints.",
+  "remember": [
+    "One endpoint often serves many shaped responses.",
+    "Over-fetching and under-fetching can be reduced versus fixed REST resources.",
+    "Schema and types define what can be queried.",
+    "Clients can request too much — query cost controls still matter."
+  ],
+  "interview_question": "How does GraphQL differ from a typical REST endpoint?"
+}

@@ -1,0 +1,30 @@
+{
+  "id": "security_oauth",
+  "title": "OAuth",
+  "category": "Security",
+  "difficulty": 2,
+  "estimated_minutes": 10,
+  "prerequisites": [
+    "security_auth"
+  ],
+  "related_concepts": [
+    "JWT",
+    "Authentication",
+    "HTTPS"
+  ],
+  "related_topics": [
+    "security_jwt",
+    "security_auth",
+    "security_https"
+  ],
+  "definition_ro": "OAuth este un mod de a acorda unei aplicații acces limitat, cu un token, după consimțământul proprietarului — fără să îi dai acelei aplicații parola.",
+  "what_is_it": "OAuth is a way to grant an app limited access with a token after the owner consents — without handing that app the owner's password.",
+  "definition_en": "OAuth is a way to grant an app limited access with a token after the owner consents — without handing that app the owner's password.",
+  "remember": [
+    "Scopes constrain what the token is allowed to do.",
+    "OAuth is authorization; OpenID Connect (OIDC) adds identity/login on top.",
+    "Access tokens are credentials — leak handling matters as much as the flow.",
+    "Recommended OAuth flows avoid sharing the resource owner's password with the app."
+  ],
+  "interview_question": "Why use OAuth instead of sharing a password with a third-party app?"
+}

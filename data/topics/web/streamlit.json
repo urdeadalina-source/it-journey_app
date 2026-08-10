@@ -1,0 +1,28 @@
+{
+  "id": "web_streamlit",
+  "title": "Streamlit",
+  "category": "Web",
+  "difficulty": 1,
+  "estimated_minutes": 10,
+  "prerequisites": [
+    "web_python"
+  ],
+  "related_concepts": [
+    "Python",
+    "Flask"
+  ],
+  "related_topics": [
+    "web_python",
+    "web_flask"
+  ],
+  "definition_ro": "Streamlit este o bibliotecă Python care transformă un script simplu într-o aplicație web interactivă — widget-uri, grafice și layout — fără a scrie HTML, CSS sau JavaScript.",
+  "what_is_it": "Streamlit is a Python library that turns a plain script into an interactive web app — widgets, charts, and layout — without writing HTML, CSS, or JavaScript.",
+  "definition_en": "Streamlit is a Python library that turns a plain script into an interactive web app — widgets, charts, and layout — without writing HTML, CSS, or JavaScript.",
+  "remember": [
+    "The whole script reruns top to bottom on most interactions, unlike Flask's per-route model.",
+    "It targets data apps, dashboards, and demos rather than full production web backends.",
+    "Widgets (sliders, buttons, inputs) are declared as plain Python calls that return their current value.",
+    "No separate frontend build step — one Python file can be the entire app."
+  ],
+  "interview_question": "How does Streamlit's execution model differ from a typical web framework like Flask?"
+}

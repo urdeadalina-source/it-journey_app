@@ -1,0 +1,33 @@
+{
+  "id": "api_gateway",
+  "title": "API Gateway",
+  "category": "APIs",
+  "difficulty": 2,
+  "estimated_minutes": 10,
+  "prerequisites": [
+    "api_rest",
+    "devops_microservices"
+  ],
+  "related_concepts": [
+    "REST API",
+    "Microservices",
+    "JWT",
+    "Reverse Proxy"
+  ],
+  "related_topics": [
+    "api_rest",
+    "devops_microservices",
+    "security_jwt",
+    "web_reverse_proxy"
+  ],
+  "definition_ro": "Un API gateway este o ușă din față pentru multe servicii backend. Clienții apelează gateway-ul; el rutează și aplică reguli comune, cum ar fi autentificarea.",
+  "what_is_it": "An API gateway is a front door in front of many backend services. Clients call the gateway; it routes and applies shared rules like auth.",
+  "definition_en": "An API gateway is a front door in front of many backend services. Clients call the gateway; it routes and applies shared rules like auth.",
+  "remember": [
+    "It routes requests and can enforce shared cross-cutting rules.",
+    "Auth, rate limits, and TLS termination are common gateway jobs.",
+    "It does not remove the need for good service design behind it.",
+    "A gateway failure can become a single point of outage if not designed for HA."
+  ],
+  "interview_question": "What problem does an API gateway solve?"
+}

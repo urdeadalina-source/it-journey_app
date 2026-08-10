@@ -1,0 +1,32 @@
+{
+  "id": "devops_docker",
+  "title": "Docker",
+  "category": "DevOps",
+  "difficulty": 2,
+  "estimated_minutes": 10,
+  "prerequisites": [
+    "devops_containers"
+  ],
+  "related_concepts": [
+    "Containers",
+    "Kubernetes",
+    "Registry",
+    "CI CD"
+  ],
+  "related_topics": [
+    "devops_containers",
+    "devops_kubernetes",
+    "devops_registry",
+    "devops_ci_cd"
+  ],
+  "definition_ro": "Docker este o unealtă pentru a construi și rula containere. Împachetezi o aplicație împreună cu dependențele ei într-o imagine, apoi rulezi acea imagine pe mașini cu un runtime Docker (sau similar) compatibil.",
+  "what_is_it": "Docker is a tool for building and running containers. You pack an app plus its dependencies into an image, then run that image on machines with a compatible Docker (or similar) runtime.",
+  "definition_en": "Docker is a tool for building and running containers. You pack an app plus its dependencies into an image, then run that image on machines with a compatible Docker (or similar) runtime.",
+  "remember": [
+    "A Dockerfile describes how an image is built.",
+    "Common flow: `docker build` an image, then `docker run` a container.",
+    "Images travel via registries; containers are running instances of images.",
+    "Same image helps portability, but config, data, and secrets still differ per environment."
+  ],
+  "interview_question": "What problem does Docker solve compared with installing an app directly on a server?"
+}

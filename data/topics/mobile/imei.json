@@ -1,0 +1,26 @@
+{
+  "id": "mobile_imei",
+  "title": "IMEI",
+  "category": "Mobile",
+  "difficulty": 1,
+  "estimated_minutes": 10,
+  "prerequisites": [],
+  "related_concepts": [
+    "SIM Card",
+    "MSISDN"
+  ],
+  "related_topics": [
+    "telecom_sim",
+    "mobile_msisdn"
+  ],
+  "definition_ro": "IMEI este un identificator unic al dispozitivului mobil (hardware-ul), folosit ca să identifice telefonul în rețele și în managementul de dispozitive.",
+  "what_is_it": "IMEI is a unique identifier for a mobile device (the hardware), used to identify the handset on networks and in device management.",
+  "definition_en": "IMEI is a unique identifier for a mobile device (the hardware), used to identify the handset on networks and in device management.",
+  "remember": [
+    "IMEI identifies the device hardware, not the subscriber.",
+    "IMSI/MSISDN relate to the subscription and phone number — different identifiers.",
+    "Reporting/blocking stolen devices often references IMEI.",
+    "Swapping a SIM does not change the handset's IMEI."
+  ],
+  "interview_question": "What does an IMEI identify?"
+}

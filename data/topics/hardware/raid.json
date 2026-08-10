@@ -1,0 +1,30 @@
+{
+  "id": "hardware_raid",
+  "title": "RAID",
+  "category": "Hardware",
+  "difficulty": 2,
+  "estimated_minutes": 10,
+  "prerequisites": [
+    "hardware_hdd"
+  ],
+  "related_concepts": [
+    "HDD",
+    "SSD",
+    "LVM"
+  ],
+  "related_topics": [
+    "hardware_hdd",
+    "hardware_ssd",
+    "linux_lvm"
+  ],
+  "definition_ro": "RAID combină mai multe discuri într-o unitate logică, pentru redundanță, viteză sau ambele. Nivele comune: RAID 0 face striping pentru viteză, fără redundanță; RAID 1 face mirroring pentru redundanță; RAID 5/6 fac striping cu parity, un echilibru între cele două.",
+  "what_is_it": "RAID combines several disks into one logical unit for redundancy, speed, or both. Common levels: RAID 0 stripes for speed with no redundancy, RAID 1 mirrors for redundancy, RAID 5/6 stripe with parity for a balance of both.",
+  "definition_en": "RAID combines several disks into one logical unit for redundancy, speed, or both. Common levels: RAID 0 stripes for speed with no redundancy, RAID 1 mirrors for redundancy, RAID 5/6 stripe with parity for a balance of both.",
+  "remember": [
+    "RAID 0 has no redundancy — losing one disk loses all data.",
+    "RAID 1 mirrors data, so it tolerates a full disk failure at half usable capacity.",
+    "RAID 5/6 use parity to survive one (or two) disk failures with less capacity overhead than mirroring.",
+    "RAID protects against disk failure, not against deletion, corruption, or a whole-server disaster — that still needs backups."
+  ],
+  "interview_question": "Does RAID replace the need for backups? Why or why not?"
+}

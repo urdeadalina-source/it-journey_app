@@ -1,0 +1,30 @@
+{
+  "id": "cloud_virtual_machine",
+  "title": "Virtual Machine",
+  "category": "Cloud",
+  "difficulty": 1,
+  "estimated_minutes": 10,
+  "prerequisites": [
+    "hardware_server"
+  ],
+  "related_concepts": [
+    "Hypervisor",
+    "Server",
+    "Containers"
+  ],
+  "related_topics": [
+    "cloud_hypervisor",
+    "hardware_server",
+    "devops_containers"
+  ],
+  "definition_ro": "O mașină virtuală (VM) este un calculator care rulează în software pe un host fizic. Are propriul sistem de operare și arată ca o mașină reală pentru aplicațiile dinăuntru.",
+  "what_is_it": "A virtual machine (VM) is a computer running in software on top of a physical host. It has its own OS and looks like a real machine to the apps inside it.",
+  "definition_en": "A virtual machine (VM) is a computer running in software on top of a physical host. It has its own OS and looks like a real machine to the apps inside it.",
+  "remember": [
+    "Hypervisors host multiple VMs on shared hardware.",
+    "VMs isolate workloads more heavily than simple processes.",
+    "VMs cost more overhead than containers for the same app packing density.",
+    "Snapshots and images make rebuild and clone workflows practical."
+  ],
+  "interview_question": "What is a virtual machine, and what problem does it solve on physical servers?"
+}

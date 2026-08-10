@@ -1,0 +1,30 @@
+{
+  "id": "qa_traceability_matrix",
+  "title": "Traceability Matrix",
+  "category": "QA",
+  "difficulty": 2,
+  "estimated_minutes": 10,
+  "prerequisites": [
+    "qa_test_types"
+  ],
+  "related_concepts": [
+    "Test Types",
+    "UAT",
+    "Regression Testing"
+  ],
+  "related_topics": [
+    "qa_test_types",
+    "qa_uat",
+    "qa_regression"
+  ],
+  "definition_ro": "O matrice de trasabilitate (requirements traceability matrix) mapează fiecare cerință la cazul (cazurile) de test care o verifică, ca să poți demonstra acoperirea și să vezi rapid ce se rupe dacă o cerință se schimbă.",
+  "what_is_it": "A (requirements) traceability matrix maps each requirement to the test case(s) that verify it, so you can prove coverage and quickly see what breaks if a requirement changes.",
+  "definition_en": "A (requirements) traceability matrix maps each requirement to the test case(s) that verify it, so you can prove coverage and quickly see what breaks if a requirement changes.",
+  "remember": [
+    "Each row usually links one requirement to one or more test cases that cover it.",
+    "It answers 'do we have a test for this requirement?' and 'which requirement does this test cover?'",
+    "It helps scope regression testing when a requirement changes — you know exactly which tests to rerun.",
+    "Without it, coverage gaps and untested requirements are easy to miss on a large project."
+  ],
+  "interview_question": "What problem does a traceability matrix solve on a project with many requirements?"
+}

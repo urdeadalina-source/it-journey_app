@@ -1,0 +1,30 @@
+{
+  "id": "cloud_hypervisor",
+  "title": "Hypervisor",
+  "category": "Cloud",
+  "difficulty": 1,
+  "estimated_minutes": 10,
+  "prerequisites": [
+    "cloud_virtual_machine"
+  ],
+  "related_concepts": [
+    "Virtual Machine",
+    "Server",
+    "Cloud"
+  ],
+  "related_topics": [
+    "cloud_virtual_machine",
+    "hardware_server",
+    "cloud_cloud"
+  ],
+  "definition_ro": "Hypervisor-ul este stratul software care creează și rulează mașini virtuale pe un host. Stă între hardware-ul fizic și sistemele de operare guest.",
+  "what_is_it": "A hypervisor is the software layer that creates and runs virtual machines on a host. It sits between the physical hardware and the guest operating systems.",
+  "definition_en": "A hypervisor is the software layer that creates and runs virtual machines on a host. It sits between the physical hardware and the guest operating systems.",
+  "remember": [
+    "It multiplexes CPU, memory, and devices among guests.",
+    "Type-1 vs type-2 describes how the hypervisor sits on hardware.",
+    "The guest OS is not the hypervisor.",
+    "Overcommit can raise density until noisy neighbors hurt performance."
+  ],
+  "interview_question": "What does a hypervisor do, and how is it different from the guest OS?"
+}

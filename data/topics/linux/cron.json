@@ -1,0 +1,28 @@
+{
+  "id": "linux_cron",
+  "title": "Cron",
+  "category": "Linux",
+  "difficulty": 1,
+  "estimated_minutes": 10,
+  "prerequisites": [
+    "linux_shell"
+  ],
+  "related_concepts": [
+    "Shell",
+    "systemd"
+  ],
+  "related_topics": [
+    "linux_shell",
+    "linux_systemd"
+  ],
+  "definition_ro": "`cron` programează comenzi să ruleze la ore sau intervale stabilite, pe un sistem de tip Unix.",
+  "what_is_it": "`cron` schedules commands to run at specified times or intervals on a Unix-like system.",
+  "definition_en": "`cron` schedules commands to run at specified times or intervals on a Unix-like system.",
+  "remember": [
+    "Edit a user schedule with `crontab -e` (minute/hour/day patterns + command).",
+    "Jobs often run with a thinner environment than your login shell — PATH and variables may differ.",
+    "A long job can still be running when the next trigger fires unless you prevent overlap.",
+    "System-wide schedules live under `/etc/cron.*`; each user also has a personal `crontab`."
+  ],
+  "interview_question": "What does cron do?"
+}

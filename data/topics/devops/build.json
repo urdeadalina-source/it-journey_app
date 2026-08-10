@@ -1,0 +1,34 @@
+{
+  "id": "devops_build",
+  "title": "Build",
+  "category": "DevOps",
+  "difficulty": 1,
+  "estimated_minutes": 10,
+  "prerequisites": [
+    "devops_build_chain"
+  ],
+  "related_concepts": [
+    "Build and Delivery",
+    "Maven",
+    "npm",
+    "Pipeline",
+    "Registry"
+  ],
+  "related_topics": [
+    "devops_build_chain",
+    "devops_maven",
+    "devops_npm",
+    "devops_pipeline",
+    "devops_registry"
+  ],
+  "definition_ro": "Un build transformă sursele (și dependențele) într-un artefact — de exemplu un JAR, un bundle JS sau o imagine de container — gata de testat sau de publicat.",
+  "what_is_it": "A build turns sources (and dependencies) into an artifact — for example a JAR, a JS bundle, or a container image — ready to test or publish.",
+  "definition_en": "A build turns sources (and dependencies) into an artifact — for example a JAR, a JS bundle, or a container image — ready to test or publish.",
+  "remember": [
+    "Tools differ by stack: Maven for many Java apps, npm scripts for many JS apps.",
+    "A green build means the artifact was produced; it does not prove production health alone.",
+    "Build outputs are what you later store in a registry or deploy.",
+    "Reproducible builds need pinned dependencies and a known tool version."
+  ],
+  "interview_question": "What is a software build, and what does it usually produce?"
+}

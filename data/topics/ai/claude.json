@@ -1,0 +1,30 @@
+{
+  "id": "ai_claude",
+  "title": "Claude",
+  "category": "AI",
+  "difficulty": 1,
+  "estimated_minutes": 10,
+  "prerequisites": [
+    "ai_llm"
+  ],
+  "related_concepts": [
+    "GPT",
+    "Large Language Model",
+    "AI Agent"
+  ],
+  "related_topics": [
+    "ai_gpt",
+    "ai_llm",
+    "ai_agent"
+  ],
+  "definition_ro": "Claude este o familie de modele de limbaj mari de la Anthropic. În practică este un alt motor LLM cu care poți discuta sau pe care îl poți apela dintr-o aplicație.",
+  "what_is_it": "Claude is a family of large language models from Anthropic. In practice it is another LLM engine you can chat with or call from an app.",
+  "definition_en": "Claude is a family of large language models from Anthropic. In practice it is another LLM engine you can chat with or call from an app.",
+  "remember": [
+    "Vendor model families differ in limits, style, and tooling around them.",
+    "Apps call models through a chat UI or an API — same idea as other vendors.",
+    "Choose by quality, context limits, price, and fit — not brand alone.",
+    "Any LLM still predicts tokens and can hallucinate."
+  ],
+  "interview_question": "What is Claude, in simple terms?"
+}

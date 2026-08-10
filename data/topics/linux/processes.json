@@ -1,0 +1,30 @@
+{
+  "id": "linux_processes",
+  "title": "Processes",
+  "category": "Linux",
+  "difficulty": 1,
+  "estimated_minutes": 10,
+  "prerequisites": [
+    "linux_shell"
+  ],
+  "related_concepts": [
+    "systemd",
+    "Shell",
+    "CPU"
+  ],
+  "related_topics": [
+    "linux_systemd",
+    "linux_shell",
+    "hardware_cpu"
+  ],
+  "definition_ro": "Un proces este o instanță aflată în rulare a unui program, cu propriul spațiu de memorie, identificatori și stare, gestionate de kernel.",
+  "what_is_it": "A process is a running instance of a program, with its own memory space, IDs, and state managed by the kernel.",
+  "definition_en": "A process is a running instance of a program, with its own memory space, IDs, and state managed by the kernel.",
+  "remember": [
+    "PID identifies a process; parent/child relationships form trees.",
+    "List and watch processes with `ps` and `top`.",
+    "Signals ask a process to change state (stop, terminate, and similar).",
+    "Each process has its own memory space — one crash need not wipe another."
+  ],
+  "interview_question": "What is a Linux process?"
+}

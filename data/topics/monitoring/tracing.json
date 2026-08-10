@@ -1,0 +1,30 @@
+{
+  "id": "monitoring_tracing",
+  "title": "Tracing",
+  "category": "Monitoring",
+  "difficulty": 3,
+  "estimated_minutes": 10,
+  "prerequisites": [
+    "devops_microservices"
+  ],
+  "related_concepts": [
+    "Microservices",
+    "Logs",
+    "Metrics"
+  ],
+  "related_topics": [
+    "devops_microservices",
+    "monitoring_logs",
+    "monitoring_metrics"
+  ],
+  "definition_ro": "Distributed tracing urmărește o cerere peste servicii înregistrând span-uri — pași cronometrați — ca să vezi unde s-a consumat timpul.",
+  "what_is_it": "Distributed tracing follows a request across services by recording spans — timed steps — so you can see where time was spent.",
+  "definition_en": "Distributed tracing follows a request across services by recording spans — timed steps — so you can see where time was spent.",
+  "remember": [
+    "Spans are timed operations linked by a trace ID.",
+    "It explains latency that metrics alone blur.",
+    "Sampling balances detail against cost.",
+    "Missing context propagation breaks the end-to-end picture."
+  ],
+  "interview_question": "What problem does distributed tracing solve?"
+}

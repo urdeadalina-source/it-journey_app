@@ -1,0 +1,30 @@
+{
+  "id": "linux_bashrc",
+  "title": "Shell Startup Files",
+  "category": "Linux",
+  "difficulty": 2,
+  "estimated_minutes": 10,
+  "prerequisites": [
+    "linux_alias"
+  ],
+  "related_concepts": [
+    "Alias",
+    "Environment Variables",
+    "Shell"
+  ],
+  "related_topics": [
+    "linux_alias",
+    "linux_environment_variables",
+    "linux_shell"
+  ],
+  "definition_ro": "`.bashrc` este un script pe care shell-ul îl rulează la începutul unei sesiuni interactive — locul obișnuit pentru a seta alias-uri, variabile de mediu și personalizări ale prompt-ului, astfel încât să persiste între sesiuni.",
+  "what_is_it": "`.bashrc` is a script the shell runs at the start of an interactive session — the usual place to set aliases, environment variables, and prompt customizations so they persist across sessions.",
+  "definition_en": "`.bashrc` is a script the shell runs at the start of an interactive session — the usual place to set aliases, environment variables, and prompt customizations so they persist across sessions.",
+  "remember": [
+    "Changes to `.bashrc` only apply to new shells, or after `source ~/.bashrc` in an existing one.",
+    "Login shells and non-login shells read a different set of startup files (`.bash_profile`, `.bashrc`, `.profile`).",
+    "A broken `.bashrc` can block interactive login — edit it carefully and keep a way back in.",
+    "It is per-user; system-wide defaults live under `/etc`."
+  ],
+  "interview_question": "When do changes to .bashrc actually take effect?"
+}

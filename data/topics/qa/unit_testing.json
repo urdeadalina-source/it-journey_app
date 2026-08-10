@@ -1,0 +1,28 @@
+{
+  "id": "qa_unit_testing",
+  "title": "Unit Testing",
+  "category": "QA",
+  "difficulty": 1,
+  "estimated_minutes": 10,
+  "prerequisites": [
+    "qa_test_types"
+  ],
+  "related_concepts": [
+    "Test Types",
+    "Integration Testing"
+  ],
+  "related_topics": [
+    "qa_test_types",
+    "qa_integration_testing"
+  ],
+  "definition_ro": "Testele unitare verifică o bucată mică de cod în izolare — rapid și concentrat.",
+  "what_is_it": "Unit tests verify a small piece of code in isolation — fast and focused.",
+  "definition_en": "Unit tests verify a small piece of code in isolation — fast and focused.",
+  "remember": [
+    "They should be fast and deterministic.",
+    "Mocks/fakes isolate external dependencies.",
+    "They catch local logic bugs early, not full system issues.",
+    "Brittle tests that mirror implementation details are costly to maintain."
+  ],
+  "interview_question": "What makes a good unit test?"
+}

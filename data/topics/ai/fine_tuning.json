@@ -1,0 +1,30 @@
+{
+  "id": "ai_fine_tuning",
+  "title": "Fine-tuning",
+  "category": "AI",
+  "difficulty": 3,
+  "estimated_minutes": 10,
+  "prerequisites": [
+    "ai_llm"
+  ],
+  "related_concepts": [
+    "RAG",
+    "Large Language Model",
+    "Prompt Engineering"
+  ],
+  "related_topics": [
+    "ai_rag",
+    "ai_llm",
+    "ai_prompt_engineering"
+  ],
+  "definition_ro": "Fine-tuning înseamnă să iei un model preantrenat și să-l antrenezi puțin în plus pe exemplele tale, ca să se potrivească mai bine unui stil, format sau domeniu.",
+  "what_is_it": "Fine-tuning means taking a pre-trained model and training it a bit more on your examples so it better matches a style, format, or domain.",
+  "definition_en": "Fine-tuning means taking a pre-trained model and training it a bit more on your examples so it better matches a style, format, or domain.",
+  "remember": [
+    "It can adapt a model to a style, format, or domain pattern.",
+    "Good prompts and RAG often solve needs without fine-tuning.",
+    "Fine-tuning costs data, compute, and ongoing maintenance.",
+    "Overfitting to narrow examples can hurt general behavior."
+  ],
+  "interview_question": "What is fine-tuning, and when is a better prompt enough?"
+}

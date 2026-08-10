@@ -1,0 +1,32 @@
+{
+  "id": "linux_filesystem",
+  "title": "Filesystem Hierarchy",
+  "category": "Linux",
+  "difficulty": 2,
+  "estimated_minutes": 10,
+  "prerequisites": [
+    "linux_shell"
+  ],
+  "related_concepts": [
+    "Shell",
+    "Logs journalctl",
+    "File Permissions",
+    "Special Filesystems"
+  ],
+  "related_topics": [
+    "linux_shell",
+    "linux_journalctl",
+    "linux_permissions",
+    "linux_special_filesystems"
+  ],
+  "definition_ro": "Sistemul de fișiere Linux este un singur arbore de fișiere și directoare, cu rădăcina în /, unde apar ca trasee și dispozitivele, și configurațiile.",
+  "what_is_it": "The Linux filesystem is a single rooted tree of files and directories starting at /, where devices and configs also appear as paths.",
+  "definition_en": "The Linux filesystem is a single rooted tree of files and directories starting at /, where devices and configs also appear as paths.",
+  "remember": [
+    "Different disks and partitions attach into the tree by mounting.",
+    "Standard directories have conventional roles: `/etc/hosts` and `/etc/fstab` are config files, `/var/log` holds logs, `/opt` holds optional third-party software, `/home` holds user files.",
+    "Devices and configs appear as ordinary paths — not a separate drive-letter world.",
+    "Permissions decide who can read, write, or execute each path."
+  ],
+  "interview_question": "How is the Linux filesystem organized?"
+}

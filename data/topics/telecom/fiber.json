@@ -1,0 +1,28 @@
+{
+  "id": "telecom_fiber",
+  "title": "Fiber",
+  "category": "Telecom",
+  "difficulty": 1,
+  "estimated_minutes": 10,
+  "prerequisites": [],
+  "related_concepts": [
+    "Radio",
+    "Latency",
+    "Network"
+  ],
+  "related_topics": [
+    "telecom_radio",
+    "telecom_latency",
+    "networking_network"
+  ],
+  "definition_ro": "Legăturile pe fibră optică trimit date ca lumină prin fibre de sticlă — capacitate foarte mare și pierderi mici pe distanță, față de multe legături pe cupru.",
+  "what_is_it": "Fiber optic links send data as light through glass fibers — huge capacity and low loss over distance compared with many copper links.",
+  "definition_en": "Fiber optic links send data as light through glass fibers — huge capacity and low loss over distance compared with many copper links.",
+  "remember": [
+    "It offers high capacity and long reach with low loss.",
+    "Used heavily for backbone and cell-site backhaul.",
+    "Fiber is physical plant; it still needs terminating equipment.",
+    "Cuts and dirty connectors are common real-world failure modes."
+  ],
+  "interview_question": "Why is fiber used for backbone and backhaul links?"
+}

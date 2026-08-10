@@ -1,0 +1,32 @@
+{
+  "id": "databases_mysql",
+  "title": "MySQL",
+  "category": "Databases",
+  "difficulty": 1,
+  "estimated_minutes": 10,
+  "prerequisites": [
+    "databases_sql"
+  ],
+  "related_concepts": [
+    "Databases",
+    "SQL Basics",
+    "PostgreSQL",
+    "Primary Key"
+  ],
+  "related_topics": [
+    "databases_overview",
+    "databases_sql",
+    "databases_postgresql",
+    "databases_primary_key"
+  ],
+  "definition_ro": "MySQL este o bază de date relațională populară. Datele stau în tabele, le interoghezi cu SQL, și este des întâlnită în aplicații web.",
+  "what_is_it": "MySQL is a popular relational database. Data lives in tables, you query it with SQL, and it is widely used in web applications.",
+  "definition_en": "MySQL is a popular relational database. Data lives in tables, you query it with SQL, and it is widely used in web applications.",
+  "remember": [
+    "You talk to it with SQL — same family as PostgreSQL.",
+    "Connect and explore often via a client such as `mysql` on the CLI.",
+    "Choose MySQL or PostgreSQL by ecosystem, features, and ops familiarity.",
+    "Storage engines and replication choices shape durability and HA."
+  ],
+  "interview_question": "What kind of database is MySQL, and how do you typically query it?"
+}

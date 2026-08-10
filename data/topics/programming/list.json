@@ -1,0 +1,30 @@
+{
+  "id": "programming_list",
+  "title": "List",
+  "category": "Programming",
+  "difficulty": 1,
+  "estimated_minutes": 10,
+  "prerequisites": [
+    "programming_software"
+  ],
+  "related_concepts": [
+    "Tuple",
+    "Dictionary",
+    "String"
+  ],
+  "related_topics": [
+    "programming_tuple",
+    "programming_dictionary",
+    "programming_string"
+  ],
+  "definition_ro": "O listă este o colecție ordonată și redimensionabilă de valori, accesată prin poziție (index). Poți adăuga, elimina și reordona elemente după creare — diferit de un tuple.",
+  "what_is_it": "A list is an ordered, resizable collection of values, accessed by position (index). You can add, remove, and reorder items after creating it — unlike a tuple.",
+  "definition_en": "A list is an ordered, resizable collection of values, accessed by position (index). You can add, remove, and reorder items after creating it — unlike a tuple.",
+  "remember": [
+    "Order and index matter — in `[\"a\", \"b\", \"c\"]`, index 0 is `\"a\"`.",
+    "Lists are mutable — `.append(\"d\")` adds an item in place, no new list needed.",
+    "Looping over a list is the most common way to process each item.",
+    "A list can hold duplicate values; a set (if the language has one) cannot."
+  ],
+  "interview_question": "What is the difference between a list and a tuple?"
+}

@@ -1,0 +1,30 @@
+{
+  "id": "programming_object",
+  "title": "Object",
+  "category": "Programming",
+  "difficulty": 2,
+  "estimated_minutes": 10,
+  "prerequisites": [
+    "programming_class"
+  ],
+  "related_concepts": [
+    "Class",
+    "Function",
+    "Dictionary"
+  ],
+  "related_topics": [
+    "programming_class",
+    "programming_function",
+    "programming_dictionary"
+  ],
+  "definition_ro": "Un obiect este o instanță concretă creată dintr-o clasă, care își păstrează propriile date (atribute) și poate rula metodele clasei asupra acelor date. Două obiecte din aceeași clasă au comportament comun, dar nu și starea.",
+  "what_is_it": "An object is a specific instance created from a class, holding its own data (attributes) and able to run the class's methods on that data. Two objects from the same class share behavior but not state.",
+  "definition_en": "An object is a specific instance created from a class, holding its own data (attributes) and able to run the class's methods on that data. Two objects from the same class share behavior but not state.",
+  "remember": [
+    "Each object has its own attribute values, even if made from the same class (`car1.color` vs `car2.color`).",
+    "`object.method()` calls behavior that reads or changes that object's own data.",
+    "Objects let real-world things (a user, an order) be modeled as one unit of data plus behavior.",
+    "Comparing two objects for equality is different from comparing their identity (same object in memory)."
+  ],
+  "interview_question": "Why might two objects made from the same class behave differently?"
+}

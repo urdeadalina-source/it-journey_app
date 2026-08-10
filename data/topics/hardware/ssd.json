@@ -1,0 +1,30 @@
+{
+  "id": "hardware_ssd",
+  "title": "SSD",
+  "category": "Hardware",
+  "difficulty": 1,
+  "estimated_minutes": 10,
+  "prerequisites": [
+    "hardware_motherboard"
+  ],
+  "related_concepts": [
+    "HDD",
+    "PCIe",
+    "RAM"
+  ],
+  "related_topics": [
+    "hardware_hdd",
+    "hardware_pcie",
+    "hardware_ram"
+  ],
+  "definition_ro": "Un SSD (solid-state drive) stochează date pe memorie flash, fără discuri care se învârt — de obicei mult mai rapid decât un HDD la I/O aleator.",
+  "what_is_it": "An SSD (solid-state drive) stores data on flash memory with no spinning disks — usually much faster than HDDs for random I/O.",
+  "definition_en": "An SSD (solid-state drive) stores data on flash memory with no spinning disks — usually much faster than HDDs for random I/O.",
+  "remember": [
+    "They excel at random reads/writes versus HDDs.",
+    "SSDs still wear; endurance and free space matter.",
+    "SSD speed does not fix a CPU-bound workload alone.",
+    "NVMe over PCIe is typically faster than older SATA SSD links."
+  ],
+  "interview_question": "How does an SSD differ from an HDD?"
+}

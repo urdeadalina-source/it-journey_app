@@ -1,0 +1,32 @@
+{
+  "id": "databases_redis",
+  "title": "Redis",
+  "category": "Databases",
+  "difficulty": 2,
+  "estimated_minutes": 10,
+  "prerequisites": [
+    "databases_nosql"
+  ],
+  "related_concepts": [
+    "Databases",
+    "NoSQL",
+    "MongoDB",
+    "Cassandra"
+  ],
+  "related_topics": [
+    "databases_overview",
+    "databases_nosql",
+    "databases_mongodb",
+    "databases_cassandra"
+  ],
+  "definition_ro": "Redis este o bază NoSQL de tip key-value, de obicei în memorie. Foarte rapidă pentru cache, sesiuni, contoare și structuri simple de date.",
+  "what_is_it": "Redis is a key-value NoSQL store, usually in memory. It is very fast for cache, sessions, counters, and simple data structures.",
+  "definition_en": "Redis is a key-value NoSQL store, usually in memory. It is very fast for cache, sessions, counters, and simple data structures.",
+  "remember": [
+    "Common roles: cache, session data, rate limits, queues.",
+    "Data can expire with TTLs — useful for temporary values.",
+    "Talk to it with the `redis-cli` client (`GET` / `SET` and related commands).",
+    "Persistence is optional — treat it as durable only when configured that way."
+  ],
+  "interview_question": "What is Redis typically used for, and what data model does it follow?"
+}

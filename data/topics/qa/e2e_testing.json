@@ -1,0 +1,28 @@
+{
+  "id": "qa_e2e_testing",
+  "title": "End to End Testing",
+  "category": "QA",
+  "difficulty": 2,
+  "estimated_minutes": 10,
+  "prerequisites": [
+    "qa_test_types"
+  ],
+  "related_concepts": [
+    "Test Types",
+    "Regression Testing"
+  ],
+  "related_topics": [
+    "qa_test_types",
+    "qa_regression"
+  ],
+  "definition_ro": "Testele end-to-end (e2e) parcurg un drum complet de utilizator prin sistem — UI sau flux API întreg — ca o călătorie reală a clientului.",
+  "what_is_it": "End-to-end (e2e) tests drive a full user path through the system — UI or full API flow — like a real customer journey.",
+  "definition_en": "End-to-end (e2e) tests drive a full user path through the system — UI or full API flow — like a real customer journey.",
+  "remember": [
+    "They give high confidence and high cost/flakiness risk.",
+    "Keep the e2e suite smaller than unit/integration layers.",
+    "They validate wiring that lower tests cannot see.",
+    "Shared environments and UI timing are common flake sources."
+  ],
+  "interview_question": "When are end-to-end tests worth their cost?"
+}

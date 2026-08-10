@@ -1,0 +1,32 @@
+{
+  "id": "hardware_bios",
+  "title": "BIOS",
+  "category": "Hardware",
+  "difficulty": 1,
+  "estimated_minutes": 10,
+  "prerequisites": [
+    "hardware_motherboard"
+  ],
+  "related_concepts": [
+    "UEFI",
+    "BIOS and UEFI",
+    "Motherboard",
+    "SSD"
+  ],
+  "related_topics": [
+    "hardware_uefi",
+    "hardware_bios_uefi",
+    "hardware_motherboard",
+    "hardware_ssd"
+  ],
+  "definition_ro": "BIOS este firmware-ul clasic (legacy) care inițializează hardware-ul și pornește boot-ul înainte să se încarce sistemul de operare.",
+  "what_is_it": "BIOS is legacy firmware that initializes hardware and starts the boot process before the operating system loads.",
+  "definition_en": "BIOS is legacy firmware that initializes hardware and starts the boot process before the operating system loads.",
+  "remember": [
+    "POST checks basic hardware before boot continues.",
+    "It hands off to a bootloader/OS after POST.",
+    "Legacy BIOS predates UEFI on PCs.",
+    "Firmware settings can enable or block boot devices."
+  ],
+  "interview_question": "What does BIOS do during boot?"
+}

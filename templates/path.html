@@ -1,0 +1,14 @@
+{% extends "base.html" %}
+{% block content %}
+<h1>Learning Path</h1>
+<section class="path-controls">
+  <label class="control-label" for="path-select">Choose a learning path</label>
+  <select id="path-select" onchange="if(this.value) window.location.href=this.value">
+    {% for id, item in paths.items() %}<option value="{{ url_for('path', path_id=id) }}" {% if id == path_id %}selected{% endif %}>{{ item.title }}</option>{% endfor %}
+  </select>
+</section>
+<h2>Path roadmap</h2>
+{% for lesson in lessons %}
+<div class="roadmap"><span>{{ loop.index }}. {{ lesson.title }}</span><a class="button" href="{{ url_for('lesson', lesson_id=lesson.id, mode='path', path=path_id, from=request.full_path) }}">Open lesson</a></div>
+{% endfor %}
+{% endblock %}

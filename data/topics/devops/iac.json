@@ -1,0 +1,30 @@
+{
+  "id": "devops_iac",
+  "title": "Infrastructure as Code",
+  "category": "DevOps",
+  "difficulty": 2,
+  "estimated_minutes": 10,
+  "prerequisites": [
+    "cloud_cloud"
+  ],
+  "related_concepts": [
+    "Helm",
+    "CI CD",
+    "Cloud"
+  ],
+  "related_topics": [
+    "devops_helm",
+    "devops_ci_cd",
+    "cloud_cloud"
+  ],
+  "definition_ro": "Infrastructure as Code (IaC) înseamnă să definești servere, rețele și resurse cloud în fișiere (adesea în git), nu doar dând click-uri într-o consolă.",
+  "what_is_it": "Infrastructure as Code (IaC) means defining servers, networks, and cloud resources in files (often in git) instead of only clicking in a console.",
+  "definition_en": "Infrastructure as Code (IaC) means defining servers, networks, and cloud resources in files (often in git) instead of only clicking in a console.",
+  "remember": [
+    "Changes become reviewable like application code.",
+    "Idempotent apply reduces snowflake environments.",
+    "Many tools (e.g. Terraform) track applied state in backends; others keep release records differently.",
+    "IaC files usually live in git beside or near app repos."
+  ],
+  "interview_question": "What is Infrastructure as Code, and why use it?"
+}

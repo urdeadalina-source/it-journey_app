@@ -1,0 +1,31 @@
+{
+  "id": "networking_bonding",
+  "title": "Link Bonding",
+  "category": "Networking",
+  "difficulty": 2,
+  "estimated_minutes": 10,
+  "prerequisites": [
+    "networking_network",
+    "hardware_nic"
+  ],
+  "related_concepts": [
+    "NIC",
+    "Switch",
+    "Load Balancer"
+  ],
+  "related_topics": [
+    "hardware_nic",
+    "networking_switch",
+    "networking_load_balancer"
+  ],
+  "what_is_it": "Link bonding (also called teaming or aggregation) combines several network links into one logical link for more bandwidth and/or failover if one cable or NIC fails.",
+  "definition_en": "Link bonding (also called teaming or aggregation) combines several network links into one logical link for more bandwidth and/or failover if one cable or NIC fails.",
+  "definition_ro": "Bonding-ul de legături (numit și teaming sau aggregation) combină mai multe legături de rețea într-una logică, pentru mai multă bandă și/sau failover dacă un cablu sau un NIC cade.",
+  "remember": [
+    "Modes differ in how they use links for bandwidth and/or failover.",
+    "The switch often must support the same aggregation mode.",
+    "Bonding is about links; a load balancer is usually about servers.",
+    "One link failure need not take the whole logical interface down."
+  ],
+  "interview_question": "Why would you bond two network interfaces together?"
+}

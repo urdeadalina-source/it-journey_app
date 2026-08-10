@@ -1,0 +1,30 @@
+{
+  "id": "hardware_bios_uefi",
+  "title": "BIOS and UEFI",
+  "category": "Hardware",
+  "difficulty": 2,
+  "estimated_minutes": 10,
+  "prerequisites": [
+    "hardware_motherboard"
+  ],
+  "related_concepts": [
+    "BIOS",
+    "UEFI",
+    "Motherboard"
+  ],
+  "related_topics": [
+    "hardware_bios",
+    "hardware_uefi",
+    "hardware_motherboard"
+  ],
+  "definition_ro": "BIOS și UEFI sunt interfețe de firmware care pornesc o mașină: BIOS-ul clasic este stilul mai vechi; UEFI este înlocuitorul modern, cu boot și securitate mai bogate.",
+  "what_is_it": "BIOS and UEFI are firmware interfaces that start a machine: legacy BIOS is the older style; UEFI is the modern replacement with richer boot and security features.",
+  "definition_en": "BIOS and UEFI are firmware interfaces that start a machine: legacy BIOS is the older style; UEFI is the modern replacement with richer boot and security features.",
+  "remember": [
+    "Secure Boot is UEFI-specific; large-disk GPT boot usually pairs with UEFI.",
+    "Firmware mode (legacy vs UEFI) must match how the OS was installed.",
+    "Wrong firmware mode can prevent an OS from booting.",
+    "Setup menus still control early devices and boot order."
+  ],
+  "interview_question": "What is the practical difference between BIOS and UEFI?"
+}

@@ -1,0 +1,30 @@
+{
+  "id": "telecom_4g",
+  "title": "4G",
+  "category": "Telecom",
+  "difficulty": 1,
+  "estimated_minutes": 10,
+  "prerequisites": [],
+  "related_concepts": [
+    "5G",
+    "Radio",
+    "Cell Towers",
+    "APN"
+  ],
+  "related_topics": [
+    "telecom_5g",
+    "telecom_radio",
+    "telecom_cell_towers",
+    "telecom_apn"
+  ],
+  "definition_ro": "4G/LTE este o generație de tehnologie de rețea mobilă care oferă viteze de date apropiate de broadband pe radio celular, față de rețelele din era 3G.",
+  "what_is_it": "4G/LTE is a generation of mobile network technology that delivers broadband-like data speeds over cellular radio compared with older 3G-era networks.",
+  "definition_en": "4G/LTE is a generation of mobile network technology that delivers broadband-like data speeds over cellular radio compared with older 3G-era networks.",
+  "remember": [
+    "It improved data rates versus earlier 3G networks.",
+    "Voice may still use separate mechanisms unless VoLTE is used.",
+    "Coverage and spectrum shape real-world speed.",
+    "LTE is packet-based; older generations mixed voice/data differently."
+  ],
+  "interview_question": "What did 4G change for mobile users?"
+}

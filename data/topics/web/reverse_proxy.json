@@ -1,0 +1,30 @@
+{
+  "id": "web_reverse_proxy",
+  "title": "Reverse Proxy",
+  "category": "Web",
+  "difficulty": 2,
+  "estimated_minutes": 10,
+  "prerequisites": [
+    "api_gateway"
+  ],
+  "related_concepts": [
+    "API Gateway",
+    "Load Balancer",
+    "HTTPS"
+  ],
+  "related_topics": [
+    "api_gateway",
+    "networking_load_balancer",
+    "security_https"
+  ],
+  "definition_ro": "Un reverse proxy stă în fața serverelor web, acceptă cererile clienților și le înaintează către backend-uri — adesea adăugând TLS, rutare sau cache.",
+  "what_is_it": "A reverse proxy sits in front of web servers, accepts client requests, and forwards them to backends — often adding TLS, routing, or caching.",
+  "definition_en": "A reverse proxy sits in front of web servers, accepts client requests, and forwards them to backends — often adding TLS, routing, or caching.",
+  "remember": [
+    "It can terminate TLS, route, and cache.",
+    "Clients talk to the proxy, not directly to each origin server.",
+    "It is reverse relative to a forward (client-side) proxy.",
+    "Health checks and load balancing are common proxy jobs."
+  ],
+  "interview_question": "What does a reverse proxy do?"
+}

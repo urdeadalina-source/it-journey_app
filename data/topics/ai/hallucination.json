@@ -1,0 +1,30 @@
+{
+  "id": "ai_hallucination",
+  "title": "Hallucination",
+  "category": "AI",
+  "difficulty": 1,
+  "estimated_minutes": 10,
+  "prerequisites": [
+    "ai_llm"
+  ],
+  "related_concepts": [
+    "Large Language Model",
+    "RAG",
+    "Prompt Engineering"
+  ],
+  "related_topics": [
+    "ai_llm",
+    "ai_rag",
+    "ai_prompt_engineering"
+  ],
+  "definition_ro": "O halucinație apare când un LLM răspunde cu încredere, dar greșit — un fapt, o comandă, un API sau o citare inventate, care doar „sună” plauzibil.",
+  "what_is_it": "A hallucination is when an LLM answers with confidence but the answer is wrong — a fake fact, command, API, or citation that just sounds right.",
+  "definition_en": "A hallucination is when an LLM answers with confidence but the answer is wrong — a fake fact, command, API, or citation that just sounds right.",
+  "remember": [
+    "Confidence in wording does not mean the fact is true.",
+    "Grounding (docs, tools, RAG) reduces but does not erase them.",
+    "Verification is part of using LLMs safely.",
+    "Hallucinations can invent APIs, citations, or commands that look real."
+  ],
+  "interview_question": "What is an LLM hallucination, and why can it sound convincing?"
+}

@@ -1,0 +1,18 @@
+{% extends "base.html" %}
+{% block content %}
+<section class="hero">
+  <h1>IT Journey</h1>
+  <p>Read-only IT learning. No account or personal data required.</p>
+</section>
+<section class="learning-controls">
+  <span class="control-label">Learning mode</span>
+  <div class="mode-switch"><a class="active" href="{{ url_for('home') }}">Mixed Mode</a><a href="{{ url_for('path', path_id=paths|first) }}">Learning Path</a></div>
+</section>
+<section class="featured-lesson">
+  <span class="eyebrow">Up next</span>
+  <h2>{{ lesson.title }}</h2>
+  <p class="lesson-meta">{{ lesson.category }} <span>·</span> ~{{ lesson.estimated_minutes }} min</p>
+  <p class="lesson-summary">{{ lesson.what_is_it or lesson.definition_en }}</p>
+  <a class="button primary full" href="{{ open_url }}">Open lesson</a>
+</section>
+{% endblock %}

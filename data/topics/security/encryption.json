@@ -1,0 +1,30 @@
+{
+  "id": "security_encryption",
+  "title": "Encryption",
+  "category": "Security",
+  "difficulty": 1,
+  "estimated_minutes": 10,
+  "prerequisites": [],
+  "related_concepts": [
+    "TLS",
+    "HTTPS",
+    "Hashing",
+    "VPN"
+  ],
+  "related_topics": [
+    "security_tls",
+    "security_https",
+    "security_hashing",
+    "networking_vpn"
+  ],
+  "definition_ro": "Criptarea amestecă datele astfel încât doar cineva cu cheia potrivită să le poată citi.",
+  "what_is_it": "Encryption scrambles data so only someone with the right key can read it.",
+  "definition_en": "Encryption scrambles data so only someone with the right key can read it.",
+  "remember": [
+    "Symmetric uses one shared key; asymmetric uses key pairs.",
+    "Encryption at rest and in transit solve different risks.",
+    "Key management is as critical as the algorithm.",
+    "Encrypting without protecting keys only delays disclosure."
+  ],
+  "interview_question": "What does encryption protect?"
+}

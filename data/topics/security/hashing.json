@@ -1,0 +1,26 @@
+{
+  "id": "security_hashing",
+  "title": "Hashing",
+  "category": "Security",
+  "difficulty": 2,
+  "estimated_minutes": 10,
+  "prerequisites": [],
+  "related_concepts": [
+    "Encryption",
+    "Authentication"
+  ],
+  "related_topics": [
+    "security_encryption",
+    "security_auth"
+  ],
+  "definition_ro": "Hashing-ul transformă datele într-o amprentă de lungime fixă. Este unidirecțional — nu e menit să fie inversat ca o criptare.",
+  "what_is_it": "Hashing turns data into a fixed-size fingerprint. It is one-way — not meant to be reversed like encryption.",
+  "definition_en": "Hashing turns data into a fixed-size fingerprint. It is one-way — not meant to be reversed like encryption.",
+  "remember": [
+    "Password storage uses slow hashes plus salt.",
+    "A fixed input and salt yield the same hash; unique password salts make identical passwords differ.",
+    "Fast general-purpose hashes are the wrong tool for password storage.",
+    "Hashing is one-way; encryption is designed to decrypt."
+  ],
+  "interview_question": "Why hash passwords instead of encrypting them?"
+}

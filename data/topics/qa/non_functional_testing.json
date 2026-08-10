@@ -1,0 +1,30 @@
+{
+  "id": "qa_non_functional_testing",
+  "title": "Non-functional Testing",
+  "category": "QA",
+  "difficulty": 2,
+  "estimated_minutes": 10,
+  "prerequisites": [
+    "qa_test_types"
+  ],
+  "related_concepts": [
+    "Test Types",
+    "Functional Testing",
+    "Performance Testing"
+  ],
+  "related_topics": [
+    "qa_test_types",
+    "qa_functional_testing",
+    "qa_performance_testing"
+  ],
+  "what_is_it": "Non-functional testing checks how the system behaves under qualities like speed, load, reliability, usability, or security — not only whether a feature returns the correct answer once.",
+  "definition_en": "Non-functional testing checks how the system behaves under qualities like speed, load, reliability, usability, or security — not only whether a feature returns the correct answer once.",
+  "definition_ro": "Testarea non-funcțională verifică cum se comportă sistemul la calități precum viteză, încărcare, fiabilitate, ușurință în folosire sau securitate — nu doar dacă o funcție dă o dată răspunsul corect.",
+  "remember": [
+    "Common areas: performance, load/stress, security, usability, reliability.",
+    "A correct feature can still fail non-functional goals under load.",
+    "Measure with clear targets (latency, errors, throughput), not vibes.",
+    "Non-functional failures are still release blockers when SLOs say so."
+  ],
+  "interview_question": "Give two examples of non-functional testing and what each tries to prove."
+}

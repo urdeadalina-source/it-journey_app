@@ -1,0 +1,13 @@
+{% extends "base.html" %}
+{% block content %}
+<a class="back" href="{{ home_url }}">← Back to Home</a>
+<h1>{{ lesson.title }}</h1>
+<p class="muted">{{ lesson.category }} · ~{{ lesson.estimated_minutes }} min</p>
+<h2>What is it?</h2><div class="info">{{ lesson.what_is_it or lesson.definition_en }}</div>
+{% if lesson.definition_ro %}<details><summary>Romanian</summary><p>{{ lesson.definition_ro }}</p></details>{% endif %}
+{% if lesson.analogy %}<div class="analogy">{{ lesson.analogy }}</div>{% endif %}
+<h2>Remember</h2><ul>{% for point in lesson.remember %}<li>{{ point }}</li>{% endfor %}</ul>
+{% if related %}<p class="muted">Related concepts</p><div class="tags">{% for label, link in related %}<a href="{{ link }}">{{ label }}</a>{% endfor %}</div>{% endif %}
+{% if lesson.interview_question %}<h2>Interview question</h2><p>{{ lesson.interview_question }}</p>{% endif %}
+<div class="nav">{% if previous_url %}<a class="button" href="{{ previous_url }}">← Previous</a>{% endif %}{% if next_url %}<a class="button primary" href="{{ next_url }}">Next · <span>{{ next_title }}</span> →</a>{% endif %}</div>
+{% endblock %}

@@ -1,0 +1,32 @@
+{
+  "id": "security_firewall_rules",
+  "title": "Firewall Rules",
+  "category": "Security",
+  "difficulty": 2,
+  "estimated_minutes": 10,
+  "prerequisites": [
+    "networking_firewall"
+  ],
+  "related_concepts": [
+    "Firewall",
+    "VPN",
+    "TCP and UDP",
+    "Network Protocols"
+  ],
+  "related_topics": [
+    "networking_firewall",
+    "networking_vpn",
+    "networking_tcp_udp",
+    "networking_protocols"
+  ],
+  "definition_ro": "Regulile de firewall sunt liniile allow/deny care decid ce trafic poate trece — după IP, port, protocol, direcție și uneori identitatea aplicației.",
+  "what_is_it": "Firewall rules are the allow/deny lines that decide which traffic may pass — by IP, port, protocol, direction, and sometimes app identity.",
+  "definition_en": "Firewall rules are the allow/deny lines that decide which traffic may pass — by IP, port, protocol, direction, and sometimes app identity.",
+  "remember": [
+    "Match fields typically include IP, port, protocol, direction.",
+    "Order and default policy change the outcome.",
+    "List rules with `iptables -L -n`, `firewall-cmd --list-all`, or `ufw status verbose`.",
+    "Overly broad rules weaken the firewall's value."
+  ],
+  "interview_question": "What should a good firewall rule specify?"
+}

@@ -1,0 +1,33 @@
+{
+  "id": "networking_osi_layer_4_transport",
+  "title": "OSI Layer 4 Transport",
+  "category": "Networking",
+  "difficulty": 1,
+  "estimated_minutes": 10,
+  "prerequisites": [
+    "networking_osi_model",
+    "networking_tcp_udp"
+  ],
+  "related_concepts": [
+    "OSI Model",
+    "TCP and UDP",
+    "OSI Layer 3 Network",
+    "OSI Layer 5 Session"
+  ],
+  "related_topics": [
+    "networking_osi_model",
+    "networking_tcp_udp",
+    "networking_osi_layer_3_network",
+    "networking_osi_layer_5_session"
+  ],
+  "definition_ro": "OSI Layer 4 (Transport) este locul lui TCP și UDP — porturi și alegerea între fluxuri de încredere și datagrame.",
+  "what_is_it": "OSI Layer 4 (Transport) is where TCP and UDP live — ports, and the choice between reliable streams and datagrams.",
+  "definition_en": "OSI Layer 4 (Transport) is where TCP and UDP live — ports, and the choice between reliable streams and datagrams.",
+  "remember": [
+    "Ports multiplex many apps on one host IP.",
+    "Transport sits above IP and below most application protocols.",
+    "TCP adds reliability; UDP leaves recovery to the application.",
+    "A closed or filtered port is a Layer 4 symptom, not proof that IP routing failed."
+  ],
+  "interview_question": "What does the transport layer add on top of IP?"
+}

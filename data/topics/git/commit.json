@@ -1,0 +1,28 @@
+{
+  "id": "git_commit",
+  "title": "Git Commit",
+  "category": "Git",
+  "difficulty": 1,
+  "estimated_minutes": 10,
+  "prerequisites": [
+    "git_basics"
+  ],
+  "related_concepts": [
+    "Git Basics",
+    "Branch and Merge"
+  ],
+  "related_topics": [
+    "git_basics",
+    "git_branch_merge"
+  ],
+  "definition_ro": "Un commit este un snapshot salvat în git, cu un mesaj — un punct de control la care te poți întoarce sau pe care poți construi mai departe.",
+  "what_is_it": "A commit is a saved snapshot in git with a message — a checkpoint you can return to or build on.",
+  "definition_en": "A commit is a saved snapshot in git with a message — a checkpoint you can return to or build on.",
+  "remember": [
+    "Create one with `git commit` after staging (`git add`).",
+    "The message should explain the why of the change.",
+    "Small focused commits are easier to review and revert.",
+    "A commit points to a tree of files plus parent history — not just a diff file."
+  ],
+  "interview_question": "What is a git commit?"
+}

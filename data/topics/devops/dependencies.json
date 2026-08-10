@@ -1,0 +1,32 @@
+{
+  "id": "devops_dependencies",
+  "title": "Dependencies",
+  "category": "DevOps",
+  "difficulty": 1,
+  "estimated_minutes": 10,
+  "prerequisites": [
+    "devops_build_chain"
+  ],
+  "related_concepts": [
+    "Build and Delivery",
+    "npm",
+    "Maven",
+    "Registry"
+  ],
+  "related_topics": [
+    "devops_build_chain",
+    "devops_npm",
+    "devops_maven",
+    "devops_registry"
+  ],
+  "definition_ro": "Dependențele sunt biblioteci sau pachete externe de care proiectul tău are nevoie ca să compileze sau să ruleze — le declarezi și o unealtă le aduce dintr-un registry.",
+  "what_is_it": "Dependencies are external libraries or packages your project needs to build or run — you declare them, and a tool fetches them from a registry.",
+  "definition_en": "Dependencies are external libraries or packages your project needs to build or run — you declare them, and a tool fetches them from a registry.",
+  "remember": [
+    "They are declared in project files (e.g. `package.json`, `pom.xml`).",
+    "Version pins and lockfiles reduce 'works on my machine' drift.",
+    "Transitive dependencies come in with the packages you asked for.",
+    "A broken or malicious dependency can break your build or your runtime."
+  ],
+  "interview_question": "What is a dependency in a software project, and where might it be declared?"
+}

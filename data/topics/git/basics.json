@@ -1,0 +1,28 @@
+{
+  "id": "git_basics",
+  "title": "Git Basics",
+  "category": "Git",
+  "difficulty": 1,
+  "estimated_minutes": 10,
+  "prerequisites": [],
+  "related_concepts": [
+    "Git Commit",
+    "Branch and Merge",
+    "Pull Request"
+  ],
+  "related_topics": [
+    "git_commit",
+    "git_branch_merge",
+    "git_pull_request"
+  ],
+  "definition_ro": "Git este un sistem de control al versiunilor care urmărește schimbările fișierelor în timp, ca să poți face branch, compara și restaura istoricul.",
+  "what_is_it": "Git is a version control system that tracks changes to files over time so you can branch, compare, and restore history.",
+  "definition_en": "Git is a version control system that tracks changes to files over time so you can branch, compare, and restore history.",
+  "remember": [
+    "Everyday checks: `git status` and `git log`.",
+    "Commits are snapshots you can compare and restore.",
+    "Branching enables parallel lines of work.",
+    "The working tree, staging area, and history are separate places changes live."
+  ],
+  "interview_question": "What problem does Git solve?"
+}

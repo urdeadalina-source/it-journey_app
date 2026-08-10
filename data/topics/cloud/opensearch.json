@@ -1,0 +1,30 @@
+{
+  "id": "cloud_opensearch",
+  "title": "OpenSearch",
+  "category": "Cloud",
+  "difficulty": 2,
+  "estimated_minutes": 10,
+  "prerequisites": [
+    "monitoring_logs"
+  ],
+  "related_concepts": [
+    "Logs",
+    "Metrics",
+    "Grafana"
+  ],
+  "related_topics": [
+    "monitoring_logs",
+    "monitoring_metrics",
+    "monitoring_grafana"
+  ],
+  "definition_ro": "OpenSearch este un motor open-source de căutare și analiză, folosit pentru loguri și căutare full-text (înrudit cu ecosistemul Elasticsearch).",
+  "what_is_it": "OpenSearch is an open-source search and analytics engine used for logs and full-text search (related to the Elasticsearch ecosystem).",
+  "definition_en": "OpenSearch is an open-source search and analytics engine used for logs and full-text search (related to the Elasticsearch ecosystem).",
+  "remember": [
+    "Clusters shard and replicate indices for scale and resilience.",
+    "Query design and mapping affect search quality.",
+    "Index growth and shard count are everyday capacity concerns.",
+    "Common for logs, metrics-adjacent analytics, and full-text search."
+  ],
+  "interview_question": "What is OpenSearch typically used for?"
+}

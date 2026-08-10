@@ -1,0 +1,32 @@
+{
+  "id": "web_java",
+  "title": "Java",
+  "category": "Web",
+  "difficulty": 1,
+  "estimated_minutes": 10,
+  "prerequisites": [
+    "web_languages"
+  ],
+  "related_concepts": [
+    "Programming Languages",
+    "Maven",
+    "Python",
+    "JavaScript Basics"
+  ],
+  "related_topics": [
+    "web_languages",
+    "devops_maven",
+    "web_python",
+    "web_javascript"
+  ],
+  "definition_ro": "Java este un limbaj de programare general, tipizat static, folosit des pentru backend, aplicații enterprise și unelte. Codul se compilează în bytecode și rulează pe JVM.",
+  "what_is_it": "Java is a general-purpose, statically typed language often used for backends, enterprise apps, and tools. Code compiles to bytecode and runs on the JVM.",
+  "definition_en": "Java is a general-purpose, statically typed language often used for backends, enterprise apps, and tools. Code compiles to bytecode and runs on the JVM.",
+  "remember": [
+    "Source compiles to bytecode, then the JVM executes it.",
+    "Compile and run commonly with `javac` then `java`.",
+    "Strong typing and a large ecosystem make it common in large systems.",
+    "Write once, run on any compatible JVM — platform details sit under the VM."
+  ],
+  "interview_question": "What is Java, and what does the JVM do in that picture?"
+}

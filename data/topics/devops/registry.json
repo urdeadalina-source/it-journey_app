@@ -1,0 +1,36 @@
+{
+  "id": "devops_registry",
+  "title": "Registry",
+  "category": "DevOps",
+  "difficulty": 2,
+  "estimated_minutes": 10,
+  "prerequisites": [
+    "devops_build"
+  ],
+  "related_concepts": [
+    "Build and Delivery",
+    "Dependencies",
+    "Docker",
+    "npm",
+    "Maven",
+    "Pipeline"
+  ],
+  "related_topics": [
+    "devops_build_chain",
+    "devops_dependencies",
+    "devops_docker",
+    "devops_npm",
+    "devops_maven",
+    "devops_pipeline"
+  ],
+  "definition_ro": "Un registry stochează artefacte versionate — pachete npm, artefacte Maven, imagini Docker — ca build-urile și deploy-urile să le poată trage la nevoie.",
+  "what_is_it": "A registry stores versioned artifacts — npm packages, Maven artifacts, Docker images — so builds and deploys can pull them when needed.",
+  "definition_en": "A registry stores versioned artifacts — npm packages, Maven artifacts, Docker images — so builds and deploys can pull them when needed.",
+  "remember": [
+    "npm and Maven download libraries from package registries.",
+    "Container registries hold images produced by `docker build` (or similar).",
+    "Source repository ≠ artifact registry — code history vs built packages.",
+    "Prefer immutable tags/versions in production thinking — do not rely on a moving 'latest'."
+  ],
+  "interview_question": "What is an artifact registry, and give two examples of what it might store?"
+}

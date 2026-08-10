@@ -1,0 +1,32 @@
+{
+  "id": "networking_osi_layer_6_presentation",
+  "title": "OSI Layer 6 Presentation",
+  "category": "Networking",
+  "difficulty": 2,
+  "estimated_minutes": 10,
+  "prerequisites": [
+    "networking_osi_model"
+  ],
+  "related_concepts": [
+    "OSI Model",
+    "OSI Layer 5 Session",
+    "OSI Layer 7 Application",
+    "TLS"
+  ],
+  "related_topics": [
+    "networking_osi_model",
+    "networking_osi_layer_5_session",
+    "networking_osi_layer_7_application",
+    "security_tls"
+  ],
+  "what_is_it": "OSI Layer 6 (Presentation) is about data representation — encoding, compression, and encryption so both sides understand the bytes. In practice, character encoding and TLS often sit near this idea.",
+  "definition_en": "OSI Layer 6 (Presentation) is about data representation — encoding, compression, and encryption so both sides understand the bytes. In practice, character encoding and TLS often sit near this idea.",
+  "definition_ro": "OSI Layer 6 (Presentation) ține de reprezentarea datelor — encoding, compresie și criptare, ca ambele părți să înțeleagă octeții. În practică, encoding-ul de caractere și TLS se apropie de această idee.",
+  "remember": [
+    "In real stacks these jobs often live in libraries and TLS, not a separate daemon.",
+    "A charset or decode error can look like broken data on a healthy connection.",
+    "Compression belongs with representation, not with IP routing.",
+    "Useful vocabulary when asking 'is this a format or a transport problem?'"
+  ],
+  "interview_question": "What kinds of problems belong near OSI Layer 6 (Presentation)?"
+}

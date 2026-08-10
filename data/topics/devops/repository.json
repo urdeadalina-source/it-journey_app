@@ -1,0 +1,32 @@
+{
+  "id": "devops_repository",
+  "title": "Repository",
+  "category": "DevOps",
+  "difficulty": 1,
+  "estimated_minutes": 10,
+  "prerequisites": [
+    "git_basics"
+  ],
+  "related_concepts": [
+    "Build and Delivery",
+    "Git Basics",
+    "Pipeline",
+    "Registry"
+  ],
+  "related_topics": [
+    "devops_build_chain",
+    "git_basics",
+    "devops_pipeline",
+    "devops_registry"
+  ],
+  "definition_ro": "În livrarea de software, un repository de surse este locul unde stă istoricul codului (de obicei Git) — de acolo clonează oamenii și pipeline-urile.",
+  "what_is_it": "In software delivery, a source repository is where the code history lives (usually Git) — people and pipelines clone from there.",
+  "definition_en": "In software delivery, a source repository is where the code history lives (usually Git) — people and pipelines clone from there.",
+  "remember": [
+    "Branches and commits are the units pipelines usually build from.",
+    "Clone or pull with Git (`git clone`, `git pull`) before a local build.",
+    "Do not confuse a source repo with an artifact registry (packages/images).",
+    "The commit SHA is the durable pointer from a pipeline run back to exact source."
+  ],
+  "interview_question": "How is a source repository different from an artifact registry?"
+}

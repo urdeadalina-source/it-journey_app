@@ -1,0 +1,30 @@
+{
+  "id": "linux_routing_table",
+  "title": "Routing Table",
+  "category": "Linux",
+  "difficulty": 2,
+  "estimated_minutes": 10,
+  "prerequisites": [
+    "linux_netstat"
+  ],
+  "related_concepts": [
+    "Router",
+    "netstat",
+    "Default Gateway"
+  ],
+  "related_topics": [
+    "networking_router",
+    "linux_netstat",
+    "networking_gateway"
+  ],
+  "definition_ro": "Tabela de rutare este lista kernelului cu reguli despre unde se trimit pachetele care ies, în funcție de rețeaua de destinație. `ip route show` (sau `route -n`) o afișează; ruta implicită (default) prinde tot ce nu se potrivește cu o intrare mai specifică.",
+  "what_is_it": "The routing table is the kernel's list of rules for where to send outgoing packets, based on destination network. `ip route show` (or `route -n`) prints it; the default route catches everything not matched by a more specific entry.",
+  "definition_en": "The routing table is the kernel's list of rules for where to send outgoing packets, based on destination network. `ip route show` (or `route -n`) prints it; the default route catches everything not matched by a more specific entry.",
+  "remember": [
+    "The most specific matching route wins, not necessarily the first line listed.",
+    "A missing or wrong default route is a common cause of 'connects locally, not to the internet' bugs.",
+    "Every host has a routing table, not only dedicated router devices.",
+    "`ip route add` adds a route; changes are usually lost on reboot unless made persistent."
+  ],
+  "interview_question": "If a host can reach machines on its own subnet but nothing beyond it, what routing table entry would you check first?"
+}

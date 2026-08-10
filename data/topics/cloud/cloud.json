@@ -1,0 +1,30 @@
+{
+  "id": "cloud_cloud",
+  "title": "Cloud",
+  "category": "Cloud",
+  "difficulty": 1,
+  "estimated_minutes": 10,
+  "prerequisites": [
+    "cloud_virtual_machine"
+  ],
+  "related_concepts": [
+    "Virtual Machine",
+    "Public and Private Cloud",
+    "Kubernetes"
+  ],
+  "related_topics": [
+    "cloud_virtual_machine",
+    "cloud_public_private",
+    "devops_kubernetes"
+  ],
+  "definition_ro": "Cloud computing oferă calcul, stocare și rețea la cerere, din resurse partajate și scalabile. În cloud public le închiriezi de la un furnizor; în cloud privat organizația poate deține hardware-ul.",
+  "what_is_it": "Cloud computing provides on-demand compute, storage, and networking from shared, scalable resources. In public cloud, you rent them from a provider; in private cloud, an organization can own the hardware.",
+  "definition_en": "Cloud computing provides on-demand compute, storage, and networking from shared, scalable resources. In public cloud, you rent them from a provider; in private cloud, an organization can own the hardware.",
+  "remember": [
+    "Public cloud often trades capital hardware ownership for elastic usage.",
+    "Service models include IaaS (infrastructure), PaaS (platform), and SaaS (software).",
+    "Shared responsibility still applies: you secure what you run.",
+    "Regions and tenancy boundaries such as accounts or projects structure resources."
+  ],
+  "interview_question": "What does cloud computing mean in one sentence?"
+}

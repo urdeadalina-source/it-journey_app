@@ -1,0 +1,30 @@
+{
+  "id": "monitoring_alerts",
+  "title": "Alerts",
+  "category": "Monitoring",
+  "difficulty": 1,
+  "estimated_minutes": 10,
+  "prerequisites": [
+    "monitoring_metrics"
+  ],
+  "related_concepts": [
+    "Metrics",
+    "Logs",
+    "Grafana"
+  ],
+  "related_topics": [
+    "monitoring_metrics",
+    "monitoring_logs",
+    "monitoring_grafana"
+  ],
+  "definition_ro": "Alertele anunță oamenii când o condiție monitorizată trece un prag sau o regulă — un semnal că ceva merită atenție.",
+  "what_is_it": "Alerts notify people when a monitored condition crosses a threshold or rule — a signal that something needs attention.",
+  "definition_en": "Alerts notify people when a monitored condition crosses a threshold or rule — a signal that something needs attention.",
+  "remember": [
+    "Good alerts are actionable and low-noise.",
+    "Alert fatigue comes from too many non-actionable pages.",
+    "Alerts should point to a next investigative step.",
+    "Severity and routing decide who is woken for what."
+  ],
+  "interview_question": "What makes a good alert?"
+}

@@ -1,0 +1,35 @@
+{
+  "id": "ai_llm",
+  "title": "Large Language Model",
+  "category": "AI",
+  "difficulty": 1,
+  "estimated_minutes": 10,
+  "prerequisites": [],
+  "related_concepts": [
+    "Tokens",
+    "Hallucination",
+    "AI Agent",
+    "Prompt Engineering",
+    "RAG",
+    "MCP"
+  ],
+  "related_topics": [
+    "ai_tokens",
+    "ai_hallucination",
+    "ai_agent",
+    "ai_prompt_engineering",
+    "ai_rag",
+    "ai_mcp"
+  ],
+  "definition_ro": "Un LLM este un model de AI antrenat pe cantități foarte mari de text. Scrie răspunsuri prezicând următorul fragment mic de text (un token), iar și iar.",
+  "what_is_it": "An LLM is an AI model trained on huge amounts of text. It writes answers by predicting the next small piece of text (a token), again and again.",
+  "definition_en": "An LLM is an AI model trained on huge amounts of text. It writes answers by predicting the next small piece of text (a token), again and again.",
+  "remember": [
+    "An LLM predicts the next token.",
+    "It does not retrieve ready-made answers from a database.",
+    "It can make mistakes (hallucinations).",
+    "AI agents often use an LLM as their reasoning engine."
+  ],
+  "interview_question": "What is an LLM, and how does it generate an answer?",
+  "analogy": "Like a smartphone keyboard that predicts the next word — but for whole answers."
+}

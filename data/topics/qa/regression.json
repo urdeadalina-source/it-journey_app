@@ -1,0 +1,30 @@
+{
+  "id": "qa_regression",
+  "title": "Regression Testing",
+  "category": "QA",
+  "difficulty": 1,
+  "estimated_minutes": 10,
+  "prerequisites": [
+    "qa_test_types"
+  ],
+  "related_concepts": [
+    "Test Types",
+    "End to End Testing",
+    "Traceability Matrix"
+  ],
+  "related_topics": [
+    "qa_test_types",
+    "qa_e2e_testing",
+    "qa_traceability_matrix"
+  ],
+  "definition_ro": "Testarea de regresie reverifică faptul că comportamentul vechi încă funcționează după o schimbare — ca să nu „repari X și strici Y”.",
+  "what_is_it": "Regression testing re-checks that old behavior still works after a change — guarding against 'we fixed X and broke Y.'",
+  "definition_en": "Regression testing re-checks that old behavior still works after a change — guarding against 'we fixed X and broke Y.'",
+  "remember": [
+    "They run after changes to catch accidental breakage.",
+    "Automation makes regression suites repeatable.",
+    "A failing regression means a change broke something old.",
+    "Prioritize coverage on high-risk paths that already worked."
+  ],
+  "interview_question": "What is regression testing?"
+}

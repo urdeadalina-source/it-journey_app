@@ -1,0 +1,30 @@
+{
+  "id": "web_flask",
+  "title": "Flask",
+  "category": "Web",
+  "difficulty": 2,
+  "estimated_minutes": 10,
+  "prerequisites": [
+    "web_python"
+  ],
+  "related_concepts": [
+    "Python",
+    "Django",
+    "REST API"
+  ],
+  "related_topics": [
+    "web_python",
+    "web_django",
+    "api_rest"
+  ],
+  "definition_ro": "Flask este un framework web Python ușor: oferă routing (maparea unui URL la o funcție) și gestionarea cererilor/răspunsurilor, dar lasă restul deciziilor (bază de date, structură) în mâinile dezvoltatorului.",
+  "what_is_it": "Flask is a lightweight Python web framework: it gives you routing (mapping a URL to a function) and request/response handling, but leaves most other choices (database, structure) to you.",
+  "definition_en": "Flask is a lightweight Python web framework: it gives you routing (mapping a URL to a function) and request/response handling, but leaves most other choices (database, structure) to you.",
+  "remember": [
+    "A route maps a URL and HTTP method to a Python function (a view).",
+    "Flask is called a microframework because it ships small and lets you add pieces (database, auth) as needed.",
+    "The development server it ships with is not meant for production traffic.",
+    "Flask apps commonly return JSON for APIs or rendered HTML templates for pages."
+  ],
+  "interview_question": "What does a Flask route do, and why is Flask called a microframework?"
+}

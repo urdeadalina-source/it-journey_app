@@ -1,0 +1,28 @@
+{
+  "id": "linux_root_user",
+  "title": "Root User",
+  "category": "Linux",
+  "difficulty": 1,
+  "estimated_minutes": 10,
+  "prerequisites": [
+    "linux_users_groups"
+  ],
+  "related_concepts": [
+    "Users and Groups",
+    "File Permissions"
+  ],
+  "related_topics": [
+    "linux_users_groups",
+    "linux_permissions"
+  ],
+  "definition_ro": "Root este contul superuser din Linux, UID 0, care trece peste verificările normale de permisiuni. `sudo` permite unui utilizator autorizat să ruleze o singură comandă ca root, fără să se conecteze direct ca root.",
+  "what_is_it": "Root is the Linux superuser account, UID 0, which bypasses normal permission checks. `sudo` lets a permitted user run one command as root without logging in as root directly.",
+  "definition_en": "Root is the Linux superuser account, UID 0, which bypasses normal permission checks. `sudo` lets a permitted user run one command as root without logging in as root directly.",
+  "remember": [
+    "UID 0 is what makes an account root — the name `root` itself is just a convention.",
+    "`sudo` runs a single command as root and logs who ran it — safer than a shared root login.",
+    "A misconfigured or compromised root process can affect the whole system, not just one user's files.",
+    "Day-to-day work as a normal user, escalating only when needed, limits mistakes."
+  ],
+  "interview_question": "What actually makes an account 'root' on Linux, and why prefer sudo over logging in as root?"
+}

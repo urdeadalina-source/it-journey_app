@@ -1,0 +1,33 @@
+{
+  "id": "networking_dhcp",
+  "title": "DHCP",
+  "category": "Networking",
+  "difficulty": 1,
+  "estimated_minutes": 10,
+  "prerequisites": [
+    "networking_ip_address"
+  ],
+  "related_concepts": [
+    "Network Protocols",
+    "IP Address",
+    "DNS",
+    "Default Gateway"
+  ],
+  "related_topics": [
+    "networking_protocols",
+    "networking_ip_address",
+    "networking_dns",
+    "networking_gateway"
+  ],
+  "definition_ro": "DHCP atribuie automat unui dispozitiv setările IP: adresă, mască, gateway și DNS, pentru o perioadă de închiriere (lease).",
+  "what_is_it": "DHCP automatically gives a device IP settings: address, mask, gateway, and DNS, for a lease time.",
+  "definition_en": "DHCP automatically gives a device IP settings: address, mask, gateway, and DNS, for a lease time.",
+  "remember": [
+    "The lease binds an IP to a client for a limited time.",
+    "Options commonly also provide mask, gateway, and DNS servers.",
+    "Without DHCP, hosts need static IP settings.",
+    "A DHCP failure often looks like 'no network' even when the link is up."
+  ],
+  "interview_question": "What information can DHCP provide?",
+  "analogy": "Like a hotel receptionist assigning a free room (IP) when a guest arrives."
+}

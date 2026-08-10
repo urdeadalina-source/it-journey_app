@@ -1,0 +1,30 @@
+{
+  "id": "linux_shell",
+  "title": "Shell",
+  "category": "Linux",
+  "difficulty": 1,
+  "estimated_minutes": 10,
+  "prerequisites": [],
+  "related_concepts": [
+    "SSH",
+    "Processes",
+    "File Permissions",
+    "Shell Scripting"
+  ],
+  "related_topics": [
+    "linux_ssh",
+    "linux_processes",
+    "linux_permissions",
+    "linux_shell_scripting"
+  ],
+  "definition_ro": "Un shell este un program care citește comenzi și le rulează — interfața text către sistemul de operare (`bash`, `zsh` și altele).",
+  "what_is_it": "A shell is a program that reads commands and runs them — the text interface to the operating system (`bash`, `zsh`, and others).",
+  "definition_en": "A shell is a program that reads commands and runs them — the text interface to the operating system (`bash`, `zsh`, and others).",
+  "remember": [
+    "Scripts are saved sequences of shell commands.",
+    "Pipes (`|`) and redirection (`>`, `>>`) connect command inputs and outputs.",
+    "The shell is not the kernel; it requests work from the OS.",
+    "Your login shell's environment (`PATH`, variables) shapes what commands succeed."
+  ],
+  "interview_question": "What does a Linux shell do?"
+}

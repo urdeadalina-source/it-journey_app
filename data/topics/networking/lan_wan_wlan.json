@@ -1,0 +1,32 @@
+{
+  "id": "networking_lan_wan_wlan",
+  "title": "LAN, WAN, and WLAN",
+  "category": "Networking",
+  "difficulty": 1,
+  "estimated_minutes": 10,
+  "prerequisites": [
+    "networking_network"
+  ],
+  "related_concepts": [
+    "Network",
+    "Switch",
+    "Router",
+    "NIC"
+  ],
+  "related_topics": [
+    "networking_network",
+    "networking_switch",
+    "networking_router",
+    "hardware_nic"
+  ],
+  "what_is_it": "LAN, WAN, and WLAN name the scale and medium of a network: local (LAN), wide-area across distant sites (WAN), and wireless local (WLAN / Wi‑Fi).",
+  "definition_en": "LAN, WAN, and WLAN name the scale and medium of a network: local (LAN), wide-area across distant sites (WAN), and wireless local (WLAN / Wi‑Fi).",
+  "definition_ro": "LAN, WAN și WLAN denumesc scala și mediul unei rețele: locală (LAN), pe distanță mare între site-uri (WAN) și locală fără fir (WLAN / Wi‑Fi).",
+  "remember": [
+    "LAN covers one site or building; devices share a local topology.",
+    "WAN spans distant sites or provider networks beyond one campus.",
+    "WLAN is LAN over radio (Wi‑Fi) — same local idea, wireless medium.",
+    "Internet access from a LAN usually goes through a router toward a WAN path."
+  ],
+  "interview_question": "What is the difference between a LAN and a WAN?"
+}

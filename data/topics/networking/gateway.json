@@ -1,0 +1,31 @@
+{
+  "id": "networking_gateway",
+  "title": "Default Gateway",
+  "category": "Networking",
+  "difficulty": 1,
+  "estimated_minutes": 10,
+  "prerequisites": [
+    "networking_ip_address",
+    "networking_subnet_mask"
+  ],
+  "related_concepts": [
+    "Router",
+    "IP Address",
+    "Subnet Mask"
+  ],
+  "related_topics": [
+    "networking_router",
+    "networking_ip_address",
+    "networking_subnet_mask"
+  ],
+  "definition_ro": "Gateway-ul implicit este următorul router pe care îl folosește dispozitivul când destinația nu e în subrețeaua locală — de obicei „ieșirea” spre alte rețele.",
+  "what_is_it": "A default gateway is the next-hop router your device uses when the destination is not on the local subnet — usually 'the way out.'",
+  "definition_en": "A default gateway is the next-hop router your device uses when the destination is not on the local subnet — usually 'the way out.'",
+  "remember": [
+    "Wrong gateway causes local LAN access with failed internet paths.",
+    "Gateways are routers (or router interfaces), not DNS servers.",
+    "`ip route` shows the default route and gateway on Linux.",
+    "Changing the gateway does not change the host's own IP address."
+  ],
+  "interview_question": "What is a default gateway?"
+}

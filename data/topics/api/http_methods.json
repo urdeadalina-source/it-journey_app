@@ -1,0 +1,32 @@
+{
+  "id": "api_http_methods",
+  "title": "HTTP Methods",
+  "category": "APIs",
+  "difficulty": 1,
+  "estimated_minutes": 10,
+  "prerequisites": [
+    "api_rest"
+  ],
+  "related_concepts": [
+    "HTTP",
+    "REST API",
+    "Status Codes",
+    "curl"
+  ],
+  "related_topics": [
+    "networking_http",
+    "api_rest",
+    "api_status_codes",
+    "api_curl"
+  ],
+  "definition_ro": "Metodele HTTP sunt verbele unei cereri: GET citește, POST de obicei creează sau trimite o acțiune, PUT de obicei înlocuiește o resursă, PATCH de obicei actualizează parțial, DELETE șterge — după convenția REST obișnuită.",
+  "what_is_it": "HTTP methods are the verbs on a request: GET reads, POST usually creates or submits an action, PUT usually replaces a resource, PATCH usually updates partly, DELETE removes — by common REST convention.",
+  "definition_en": "HTTP methods are the verbs on a request: GET reads, POST usually creates or submits an action, PUT usually replaces a resource, PATCH usually updates partly, DELETE removes — by common REST convention.",
+  "remember": [
+    "GET should be safe/read-oriented in common practice.",
+    "PUT ≈ full replace; PATCH ≈ partial update (common convention).",
+    "POST/PUT/PATCH/DELETE change server state by convention.",
+    "Idempotency differs across methods and matters for retries."
+  ],
+  "interview_question": "What is the difference between GET and POST?"
+}

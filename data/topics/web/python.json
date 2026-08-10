@@ -1,0 +1,32 @@
+{
+  "id": "web_python",
+  "title": "Python",
+  "category": "Web",
+  "difficulty": 1,
+  "estimated_minutes": 10,
+  "prerequisites": [
+    "web_languages"
+  ],
+  "related_concepts": [
+    "Programming Languages",
+    "Java",
+    "JavaScript Basics",
+    "Flask"
+  ],
+  "related_topics": [
+    "web_languages",
+    "web_java",
+    "web_javascript",
+    "web_flask"
+  ],
+  "definition_ro": "Python este un limbaj general, tipizat dinamic, apreciat pentru claritate. Se folosește la scripting, automatizare, date, AI și multe API-uri backend.",
+  "what_is_it": "Python is a general-purpose, dynamically typed language known for readable syntax. It is used for scripting, automation, data work, AI, and many backends.",
+  "definition_en": "Python is a general-purpose, dynamically typed language known for readable syntax. It is used for scripting, automation, data work, AI, and many backends.",
+  "remember": [
+    "It is common for scripts, automation, data, and AI tooling.",
+    "Run a file with `python` or `python3` (name depends on the install).",
+    "Indentation is part of the syntax — it defines code blocks.",
+    "Dynamic typing speeds writing; type checkers are optional discipline."
+  ],
+  "interview_question": "What is Python commonly used for, and how do you typically run a Python file?"
+}

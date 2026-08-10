@@ -1,0 +1,30 @@
+{
+  "id": "ai_mcp",
+  "title": "MCP",
+  "category": "AI",
+  "difficulty": 2,
+  "estimated_minutes": 10,
+  "prerequisites": [
+    "ai_llm"
+  ],
+  "related_concepts": [
+    "AI Agent",
+    "Large Language Model",
+    "RAG"
+  ],
+  "related_topics": [
+    "ai_agent",
+    "ai_llm",
+    "ai_rag"
+  ],
+  "definition_ro": "MCP (Model Context Protocol) este un standard prin care aplicațiile AI accesează unelte și date externe prin servere MCP, fără integrări personalizate pentru fiecare serviciu.",
+  "what_is_it": "MCP (Model Context Protocol) is a standard way for AI apps to access external tools and data through MCP servers without a custom integration for every service.",
+  "definition_en": "MCP (Model Context Protocol) is a standard way for AI apps to access external tools and data through MCP servers without a custom integration for every service.",
+  "remember": [
+    "It reduces one-off custom integrations for every tool.",
+    "The protocol is about context and tools, not model training.",
+    "Clients still decide which servers to trust and what actions to allow.",
+    "MCP servers expose tools and resources; the host app invokes them for the model."
+  ],
+  "interview_question": "What problem does MCP solve for AI applications?"
+}

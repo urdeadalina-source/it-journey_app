@@ -1,0 +1,26 @@
+{
+  "id": "mobile_push",
+  "title": "Push Notifications",
+  "category": "Mobile",
+  "difficulty": 1,
+  "estimated_minutes": 10,
+  "prerequisites": [],
+  "related_concepts": [
+    "Mobile Networks Basics",
+    "REST API"
+  ],
+  "related_topics": [
+    "mobile_networks_basics",
+    "api_rest"
+  ],
+  "definition_ro": "Notificările push sunt mesaje pe care un server le trimite unei aplicații de pe dispozitiv printr-un serviciu push al platformei, ca aplicația să alerteze utilizatorul fără ca el să o deschidă mai întâi.",
+  "what_is_it": "Push notifications are messages a server sends to an app on a device through a platform push service, so the app can alert the user without the user opening it first.",
+  "definition_en": "Push notifications are messages a server sends to an app on a device through a platform push service, so the app can alert the user without the user opening it first.",
+  "remember": [
+    "Platform push services relay messages to devices.",
+    "Apps need permission and correct device tokens/registrations.",
+    "Push is not guaranteed real-time delivery under all conditions.",
+    "Token rotation and uninstalls are common delivery failure causes."
+  ],
+  "interview_question": "How do mobile push notifications reach a device?"
+}

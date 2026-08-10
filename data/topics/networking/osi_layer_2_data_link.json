@@ -1,0 +1,30 @@
+{
+  "id": "networking_osi_layer_2_data_link",
+  "title": "OSI Layer 2 Data Link",
+  "category": "Networking",
+  "difficulty": 1,
+  "estimated_minutes": 10,
+  "prerequisites": [
+    "networking_osi_model"
+  ],
+  "related_concepts": [
+    "Switch",
+    "OSI Model",
+    "NIC"
+  ],
+  "related_topics": [
+    "networking_switch",
+    "networking_osi_model",
+    "hardware_nic"
+  ],
+  "definition_ro": "OSI Layer 2 (Data Link) mută cadre pe un segment local de rețea — Ethernet, adrese MAC, switching.",
+  "what_is_it": "OSI Layer 2 (Data Link) moves frames on a local network segment — Ethernet, MAC addresses, switching.",
+  "definition_en": "OSI Layer 2 (Data Link) moves frames on a local network segment — Ethernet, MAC addresses, switching.",
+  "remember": [
+    "MAC addresses identify interfaces at this layer.",
+    "Switches forward based on Layer 2 information.",
+    "VLANs are a common Layer 2 segmentation tool.",
+    "Frames stay in one broadcast domain unless a router is involved."
+  ],
+  "interview_question": "What is Layer 2 responsible for?"
+}

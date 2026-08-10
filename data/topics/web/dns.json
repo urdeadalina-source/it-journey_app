@@ -1,0 +1,30 @@
+{
+  "id": "web_dns",
+  "title": "DNS for Web",
+  "category": "Web",
+  "difficulty": 1,
+  "estimated_minutes": 10,
+  "prerequisites": [
+    "networking_dns"
+  ],
+  "related_concepts": [
+    "DNS",
+    "HTTPS",
+    "IP Address"
+  ],
+  "related_topics": [
+    "networking_dns",
+    "security_https",
+    "networking_ip_address"
+  ],
+  "definition_ro": "Pe web, DNS rămâne sistemul de nume: browserele caută example.com ca să afle adrese IP înainte să deschidă o conexiune.",
+  "what_is_it": "On the web, DNS is still the name system: browsers look up example.com to find IP addresses before opening a connection.",
+  "definition_en": "On the web, DNS is still the name system: browsers look up example.com to find IP addresses before opening a connection.",
+  "remember": [
+    "Wrong DNS breaks site reachability by name.",
+    "TTL/caching affects how fast DNS changes propagate.",
+    "For a hostname-based site, DNS resolution is needed before the connection.",
+    "Clients cache answers; stale records can look like a site outage."
+  ],
+  "interview_question": "What role does DNS play when you open a website?"
+}

@@ -1,0 +1,28 @@
+{
+  "id": "hardware_cache",
+  "title": "Cache",
+  "category": "Hardware",
+  "difficulty": 2,
+  "estimated_minutes": 10,
+  "prerequisites": [
+    "hardware_cpu"
+  ],
+  "related_concepts": [
+    "CPU",
+    "RAM"
+  ],
+  "related_topics": [
+    "hardware_cpu",
+    "hardware_ram"
+  ],
+  "definition_ro": "Cache-ul CPU este o memorie mică, foarte rapidă, lângă nucleele procesorului; ține date și instrucțiuni folosite recent, ca să reducă așteptările pe RAM-ul mai lent.",
+  "what_is_it": "CPU cache is small, very fast memory near the CPU cores that holds recently used data and instructions to reduce waits on slower RAM.",
+  "definition_en": "CPU cache is small, very fast memory near the CPU cores that holds recently used data and instructions to reduce waits on slower RAM.",
+  "remember": [
+    "Smaller/closer cache levels are faster than larger ones.",
+    "Cache hits avoid expensive RAM accesses.",
+    "Working-set size affects how well cache helps.",
+    "A miss cascade can stall cores waiting on main memory."
+  ],
+  "interview_question": "Why do CPUs have cache?"
+}

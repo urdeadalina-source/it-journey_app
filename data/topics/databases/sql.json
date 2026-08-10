@@ -1,0 +1,34 @@
+{
+  "id": "databases_sql",
+  "title": "SQL Basics",
+  "category": "Databases",
+  "difficulty": 1,
+  "estimated_minutes": 10,
+  "prerequisites": [],
+  "related_concepts": [
+    "Databases",
+    "PostgreSQL",
+    "MySQL",
+    "Primary Key",
+    "SQL Index",
+    "NoSQL"
+  ],
+  "related_topics": [
+    "databases_overview",
+    "databases_postgresql",
+    "databases_mysql",
+    "databases_primary_key",
+    "databases_index",
+    "databases_nosql"
+  ],
+  "definition_ro": "SQL este limbajul cu care citești și modifici datele din bazele relaționale — selectezi rânduri, inserezi, actualizezi, ștergi și unești tabele. Exemple de baze SQL: PostgreSQL și MySQL.",
+  "what_is_it": "SQL is the language you use to read and change data in relational databases — select rows, insert, update, delete, join tables. Common SQL databases: PostgreSQL and MySQL.",
+  "definition_en": "SQL is the language you use to read and change data in relational databases — select rows, insert, update, delete, join tables. Common SQL databases: PostgreSQL and MySQL.",
+  "remember": [
+    "`JOIN` combines rows across related tables.",
+    "`WHERE` filters rows; indexes often decide whether that filter is fast.",
+    "Schemas define tables, columns, and constraints.",
+    "`SELECT` reads; `INSERT` / `UPDATE` / `DELETE` change data."
+  ],
+  "interview_question": "What is SQL, and what kinds of operations does it cover?"
+}

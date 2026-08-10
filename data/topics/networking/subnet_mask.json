@@ -1,0 +1,30 @@
+{
+  "id": "networking_subnet_mask",
+  "title": "Subnet Mask",
+  "category": "Networking",
+  "difficulty": 2,
+  "estimated_minutes": 10,
+  "prerequisites": [
+    "networking_ip_address"
+  ],
+  "related_concepts": [
+    "IP Address",
+    "Default Gateway",
+    "Router"
+  ],
+  "related_topics": [
+    "networking_ip_address",
+    "networking_gateway",
+    "networking_router"
+  ],
+  "definition_ro": "Masca de subrețea (sau lungimea de prefix, de tip /24) arată ce parte din adresa IP identifică rețeaua și ce parte identifică gazda (host-ul). Exemplu: IP `192.168.1.10` cu masca `255.255.255.0` (`/24`) — primii 3 octeți (`192.168.1`) sunt rețeaua, ultimul octet este host-ul.",
+  "what_is_it": "A subnet mask (or prefix length like /24) marks which part of an IP address is the network and which part is the host. Example: IP `192.168.1.10` with mask `255.255.255.0` (`/24`) means the first 3 octets (`192.168.1`) are the network, and the last octet is the host.",
+  "definition_en": "A subnet mask (or prefix length like /24) marks which part of an IP address is the network and which part is the host. Example: IP `192.168.1.10` with mask `255.255.255.0` (`/24`) means the first 3 octets (`192.168.1`) are the network, and the last octet is the host.",
+  "remember": [
+    "Prefix length like /24 means the first 24 bits are the network portion; /24 matches mask `255.255.255.0`.",
+    "To check if two IPs share a network, compare only the bits the mask marks as network and ignore the host bits.",
+    "`192.168.1.5/24` and `192.168.1.99/24` share network `192.168.1.0`; `192.168.2.5/24` does not.",
+    "Same network + mask means hosts can talk directly, without going through a router."
+  ],
+  "interview_question": "Given IP 192.168.1.50 with mask 255.255.255.0, what is the network address, and would it be on the same network as 192.168.1.200?"
+}

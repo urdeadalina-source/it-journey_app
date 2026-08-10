@@ -1,0 +1,30 @@
+{
+  "id": "git_pull_request",
+  "title": "Pull Request",
+  "category": "Git",
+  "difficulty": 1,
+  "estimated_minutes": 10,
+  "prerequisites": [
+    "git_branch_merge"
+  ],
+  "related_concepts": [
+    "Branch and Merge",
+    "CI CD",
+    "Git Conflict"
+  ],
+  "related_topics": [
+    "git_branch_merge",
+    "devops_ci_cd",
+    "git_conflict"
+  ],
+  "definition_ro": "Un pull request (sau merge request) este o propunere de a îmbina un branch, cu discuție și review înainte de integrare.",
+  "what_is_it": "A pull request (or merge request) is a proposal to merge a branch, with discussion and review before integration.",
+  "definition_en": "A pull request (or merge request) is a proposal to merge a branch, with discussion and review before integration.",
+  "remember": [
+    "Review comments improve quality before integration.",
+    "CI checks often gate merging.",
+    "It is a collaboration workflow, not a git object type required by git itself.",
+    "Small PRs with a clear purpose review faster than giant mixed changes."
+  ],
+  "interview_question": "What is a pull request for?"
+}

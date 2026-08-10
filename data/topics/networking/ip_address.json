@@ -1,0 +1,33 @@
+{
+  "id": "networking_ip_address",
+  "title": "IP Address",
+  "category": "Networking",
+  "difficulty": 1,
+  "estimated_minutes": 10,
+  "prerequisites": [
+    "networking_network",
+    "networking_osi_model"
+  ],
+  "related_concepts": [
+    "Subnet Mask",
+    "Default Gateway",
+    "DHCP",
+    "DNS"
+  ],
+  "related_topics": [
+    "networking_subnet_mask",
+    "networking_gateway",
+    "networking_dhcp",
+    "networking_dns"
+  ],
+  "definition_ro": "O adresă IP este un identificator numeric al unei interfețe de rețea, ca pachetele să poată ajunge la ea (IPv4, de exemplu 192.168.1.10, sau IPv6).",
+  "what_is_it": "An IP address is a numeric address that identifies a network interface so packets can be delivered to it (IPv4 like 192.168.1.10, or IPv6).",
+  "definition_en": "An IP address is a numeric address that identifies a network interface so packets can be delivered to it (IPv4 like 192.168.1.10, or IPv6).",
+  "remember": [
+    "IPv4 and IPv6 are different address formats on the same idea.",
+    "Private and public addresses serve different reachability scopes.",
+    "IP alone does not guarantee a working application.",
+    "`ip addr` shows addresses assigned to interfaces."
+  ],
+  "interview_question": "What is an IP address?"
+}

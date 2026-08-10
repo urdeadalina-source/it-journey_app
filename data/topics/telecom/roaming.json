@@ -1,0 +1,30 @@
+{
+  "id": "telecom_roaming",
+  "title": "Roaming",
+  "category": "Telecom",
+  "difficulty": 2,
+  "estimated_minutes": 10,
+  "prerequisites": [
+    "telecom_4g"
+  ],
+  "related_concepts": [
+    "4G",
+    "SIM Card",
+    "APN"
+  ],
+  "related_topics": [
+    "telecom_4g",
+    "telecom_sim",
+    "telecom_apn"
+  ],
+  "definition_ro": "Roaming-ul permite unui telefon să folosească rețeaua unui operator partener când e departe de operatorul de acasă, pe baza acordurilor dintre operatori.",
+  "what_is_it": "Roaming lets a phone use a partner operator's network while away from the home operator, under agreements between operators.",
+  "definition_en": "Roaming lets a phone use a partner operator's network while away from the home operator, under agreements between operators.",
+  "remember": [
+    "The home operator still owns the subscriber relationship.",
+    "Authentication and charging cross operator boundaries.",
+    "Roaming can change available services and performance.",
+    "Agreements and steering decide which visited networks are preferred."
+  ],
+  "interview_question": "What is roaming in mobile networks?"
+}

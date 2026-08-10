@@ -1,0 +1,9 @@
+{% extends "base.html" %}
+{% block content %}
+<h1>Search</h1>
+<form method="get"><input name="q" value="{{ query }}" placeholder="firewall, dhcp, llm"><button>Search</button></form>
+{% if query and not results %}<p>No results.</p>{% endif %}
+{% for lesson in results %}
+<article><h2>{{ lesson.title }}</h2><p class="muted">{{ lesson.category }}</p><p>{{ lesson.what_is_it or lesson.definition_en }}</p><a class="button" href="{{ url_for('lesson', lesson_id=lesson.id, from=source_url) }}">Open lesson</a></article>
+{% endfor %}
+{% endblock %}

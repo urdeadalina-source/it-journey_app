@@ -1,0 +1,28 @@
+{
+  "id": "qa_troubleshooting",
+  "title": "Troubleshooting Basics",
+  "category": "QA",
+  "difficulty": 1,
+  "estimated_minutes": 10,
+  "prerequisites": [],
+  "related_concepts": [
+    "Root Cause Analysis",
+    "Logs",
+    "DNS"
+  ],
+  "related_topics": [
+    "qa_rca",
+    "monitoring_logs",
+    "networking_dns"
+  ],
+  "definition_ro": "Troubleshooting-ul este o metodă: reproduci problema, îngustezi cauzele, repari sau atenuezi, apoi verifici — nu schimbi lucruri la întâmplare.",
+  "what_is_it": "Troubleshooting is a method: reproduce the problem, narrow causes, fix or mitigate, then verify — instead of changing random things.",
+  "definition_en": "Troubleshooting is a method: reproduce the problem, narrow causes, fix or mitigate, then verify — instead of changing random things.",
+  "remember": [
+    "Reproduce before changing many variables.",
+    "Narrow the fault domain with evidence.",
+    "Fix or mitigate, then verify the symptom is gone.",
+    "Write down what you learned for the next incident."
+  ],
+  "interview_question": "What are the first steps you take when troubleshooting a production issue?"
+}

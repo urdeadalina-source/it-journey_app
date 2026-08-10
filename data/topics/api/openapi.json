@@ -1,0 +1,28 @@
+{
+  "id": "api_openapi",
+  "title": "OpenAPI",
+  "category": "APIs",
+  "difficulty": 2,
+  "estimated_minutes": 10,
+  "prerequisites": [
+    "api_rest"
+  ],
+  "related_concepts": [
+    "REST API",
+    "HTTP Methods"
+  ],
+  "related_topics": [
+    "api_rest",
+    "api_http_methods"
+  ],
+  "definition_ro": "OpenAPI este o descriere standard, citibilă de mașină, a unui API REST — căi, metode, parametri și scheme.",
+  "what_is_it": "OpenAPI is a standard machine-readable description of a REST API — paths, methods, parameters, and schemas.",
+  "definition_en": "OpenAPI is a standard machine-readable description of a REST API — paths, methods, parameters, and schemas.",
+  "remember": [
+    "Docs, clients, and mocks can be generated from it.",
+    "The spec is a contract aid, not the running server itself.",
+    "Keeping the document in sync with the real API is the hard part.",
+    "It describes paths, methods, parameters, and schemas in one place."
+  ],
+  "interview_question": "What problem does OpenAPI solve for API consumers?"
+}

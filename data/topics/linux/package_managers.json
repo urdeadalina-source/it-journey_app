@@ -1,0 +1,28 @@
+{
+  "id": "linux_package_managers",
+  "title": "Package Managers",
+  "category": "Linux",
+  "difficulty": 1,
+  "estimated_minutes": 10,
+  "prerequisites": [
+    "linux_shell"
+  ],
+  "related_concepts": [
+    "Distributions",
+    "Shell"
+  ],
+  "related_topics": [
+    "linux_distributions",
+    "linux_shell"
+  ],
+  "definition_ro": "Un manager de pachete adaugă, actualizează și elimină software din depozite și rezolvă dependențele. Pe Debian/Ubuntu folosești în principal `apt` (și `dpkg` dedesubt); pe sistemele din familia RHEL folosești `dnf`/`yum` cu pachete RPM.",
+  "what_is_it": "A package manager adds, updates, and removes software from repositories and resolves dependencies. On Debian/Ubuntu you mainly use `apt` (and `dpkg` underneath); on RHEL-family systems you use `dnf`/`yum` with RPM packages.",
+  "definition_en": "A package manager adds, updates, and removes software from repositories and resolves dependencies. On Debian/Ubuntu you mainly use `apt` (and `dpkg` underneath); on RHEL-family systems you use `dnf`/`yum` with RPM packages.",
+  "remember": [
+    "Debian/Ubuntu: `apt` is high-level; `dpkg` handles `.deb` packages underneath.",
+    "RHEL family: `dnf`/`yum` is high-level; `rpm` handles `.rpm` packages.",
+    "Repositories are curated sources — trust and pin versions in production.",
+    "Do not mix unrelated package ecosystems on one system without knowing why."
+  ],
+  "interview_question": "What is the difference between apt and dnf at a high level?"
+}

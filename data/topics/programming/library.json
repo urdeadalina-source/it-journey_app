@@ -1,0 +1,30 @@
+{
+  "id": "programming_library",
+  "title": "Library",
+  "category": "Programming",
+  "difficulty": 1,
+  "estimated_minutes": 10,
+  "prerequisites": [
+    "programming_function"
+  ],
+  "related_concepts": [
+    "Function",
+    "Class",
+    "Package Managers"
+  ],
+  "related_topics": [
+    "programming_function",
+    "programming_class",
+    "linux_package_managers"
+  ],
+  "definition_ro": "O bibliotecă (library) este cod reutilizabil — funcții și clase — împachetat astfel încât alte programe să îl poată folosi fără a rescrie acea logică. Un framework (precum Flask sau Django) este un tip special de bibliotecă care controlează și structura generală a aplicației tale.",
+  "what_is_it": "A library is reusable code — functions and classes — packaged so other programs can call it without rewriting that logic. A framework (like Flask or Django) is a special kind of library that also controls the overall structure of your app.",
+  "definition_en": "A library is reusable code — functions and classes — packaged so other programs can call it without rewriting that logic. A framework (like Flask or Django) is a special kind of library that also controls the overall structure of your app.",
+  "remember": [
+    "A library gives you tools you call; a framework calls your code inside its structure.",
+    "Package managers (`pip`, `npm`) download and track library versions and dependencies.",
+    "Using a trusted library beats reinventing common logic, but adds a dependency to keep updated.",
+    "Version conflicts between libraries are a common source of build breakage."
+  ],
+  "interview_question": "What is the practical difference between a library and a framework?"
+}

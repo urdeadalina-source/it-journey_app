@@ -1,0 +1,31 @@
+{
+  "id": "linux_permissions",
+  "title": "File Permissions",
+  "category": "Linux",
+  "difficulty": 2,
+  "estimated_minutes": 10,
+  "prerequisites": [
+    "linux_shell",
+    "linux_users_groups"
+  ],
+  "related_concepts": [
+    "Users and Groups",
+    "Shell",
+    "SSH"
+  ],
+  "related_topics": [
+    "linux_users_groups",
+    "linux_shell",
+    "linux_ssh"
+  ],
+  "definition_ro": "Permisiunile pe fișiere în Linux controlează cine poate citi, scrie sau executa un fișier sau un director — de obicei pentru proprietar, grup și ceilalți. Comenzi precum `ls -l`, `chmod` și `chown` arată și schimbă aceste drepturi.",
+  "what_is_it": "Linux file permissions control who can read, write, or execute a file or directory — usually for the owner, the group, and everyone else. Commands like `ls -l`, `chmod`, and `chown` show and change those rights.",
+  "definition_en": "Linux file permissions control who can read, write, or execute a file or directory — usually for the owner, the group, and everyone else. Commands like `ls -l`, `chmod`, and `chown` show and change those rights.",
+  "remember": [
+    "Read, write, and execute mean different things on files versus directories.",
+    "`ls -l` shows mode and ownership; `chmod` changes mode; `chown` changes owner/group.",
+    "A process runs as a user — that identity is checked against the file's bits.",
+    "Wrong permissions cause 'Permission denied' even when the path exists."
+  ],
+  "interview_question": "What do Linux file permissions control?"
+}

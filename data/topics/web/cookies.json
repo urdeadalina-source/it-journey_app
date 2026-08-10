@@ -1,0 +1,28 @@
+{
+  "id": "web_cookies",
+  "title": "HTTP Cookies",
+  "category": "Web",
+  "difficulty": 1,
+  "estimated_minutes": 10,
+  "prerequisites": [
+    "security_https"
+  ],
+  "related_concepts": [
+    "HTTPS",
+    "Authentication"
+  ],
+  "related_topics": [
+    "security_https",
+    "security_auth"
+  ],
+  "definition_ro": "Cookie-urile sunt bucăți mici de date pe care un site le stochează în browser, iar browserul le trimite înapoi la cereri ulterioare — adesea pentru sesiune/login sau preferințe.",
+  "what_is_it": "Cookies are small pieces of data a site stores in the browser and the browser sends back on later requests — often for session/login or preferences.",
+  "definition_en": "Cookies are small pieces of data a site stores in the browser and the browser sends back on later requests — often for session/login or preferences.",
+  "remember": [
+    "They commonly support sessions and preferences.",
+    "Scope is limited by domain/path and security flags.",
+    "Stolen session cookies can hijack a session.",
+    "`HttpOnly`, `Secure`, and `SameSite` reduce common cookie risks."
+  ],
+  "interview_question": "What are browser cookies for?"
+}

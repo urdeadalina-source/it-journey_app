@@ -1,0 +1,30 @@
+{
+  "id": "git_branch_merge",
+  "title": "Branch and Merge",
+  "category": "Git",
+  "difficulty": 1,
+  "estimated_minutes": 10,
+  "prerequisites": [
+    "git_basics"
+  ],
+  "related_concepts": [
+    "Pull Request",
+    "Git Conflict",
+    "Git Basics"
+  ],
+  "related_topics": [
+    "git_pull_request",
+    "git_conflict",
+    "git_basics"
+  ],
+  "definition_ro": "Un branch este o linie paralelă de commit-uri. Merging-ul aduce acea linie înapoi într-un alt branch (adesea main).",
+  "what_is_it": "A branch is a parallel line of commits. Merging brings that line back into another branch (often main).",
+  "definition_en": "A branch is a parallel line of commits. Merging brings that line back into another branch (often main).",
+  "remember": [
+    "Create with `git branch <name>` or `git switch -c <name>`; switch with `git switch <name>`.",
+    "Integrate with `git merge` (or a pull-request workflow).",
+    "Long-lived divergent branches increase merge difficulty.",
+    "Merging combines histories; conflicts appear when the same lines disagree."
+  ],
+  "interview_question": "Why use branches in git?"
+}

@@ -1,0 +1,30 @@
+{
+  "id": "devops_microservices",
+  "title": "Microservices",
+  "category": "DevOps",
+  "difficulty": 2,
+  "estimated_minutes": 10,
+  "prerequisites": [
+    "api_rest"
+  ],
+  "related_concepts": [
+    "API Gateway",
+    "Kubernetes",
+    "Tracing"
+  ],
+  "related_topics": [
+    "api_gateway",
+    "devops_kubernetes",
+    "monitoring_tracing"
+  ],
+  "definition_ro": "Microserviciile înseamnă să împarți un sistem în servicii mai mici, care se deploy-ează și se scalează separat și vorbesc pe rețea (API-uri), în loc de un monolit mare.",
+  "what_is_it": "Microservices means splitting a system into smaller services that deploy and scale separately, talking over the network (APIs), instead of one big monolith.",
+  "definition_en": "Microservices means splitting a system into smaller services that deploy and scale separately, talking over the network (APIs), instead of one big monolith.",
+  "remember": [
+    "You gain independent scaling and deploy cadence at the cost of distributed complexity.",
+    "Network calls replace in-process calls — latency and partial failure appear.",
+    "Each service needs its own versioning, health, and ownership boundaries.",
+    "Operational overhead (tracing, retries, compatibility) rises versus a monolith."
+  ],
+  "interview_question": "What tradeoff do microservices introduce?"
+}

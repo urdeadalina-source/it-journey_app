@@ -1,0 +1,32 @@
+{
+  "id": "hardware_gpu",
+  "title": "GPU (Graphics Card)",
+  "category": "Hardware",
+  "difficulty": 2,
+  "estimated_minutes": 10,
+  "prerequisites": [
+    "hardware_motherboard"
+  ],
+  "related_concepts": [
+    "CPU",
+    "RAM",
+    "Power Supply (PSU)",
+    "PCIe"
+  ],
+  "related_topics": [
+    "hardware_cpu",
+    "hardware_ram",
+    "hardware_psu",
+    "hardware_pcie"
+  ],
+  "definition_ro": "GPU-ul (placa video) este un procesor construit pentru lucru foarte paralel — afișare grafică și accelerarea multor calcule, de exemplu în machine learning.",
+  "what_is_it": "A GPU (graphics processing unit) is a processor built for highly parallel work — displaying graphics and accelerating many compute jobs such as machine learning.",
+  "definition_en": "A GPU (graphics processing unit) is a processor built for highly parallel work — displaying graphics and accelerating many compute jobs such as machine learning.",
+  "remember": [
+    "Many cores make GPUs strong at parallel math and graphics.",
+    "VRAM limits how large models or textures can stay on-card.",
+    "A discrete GPU needs enough PSU power and a suitable PCIe slot.",
+    "Servers use GPUs for AI even with no monitor attached."
+  ],
+  "interview_question": "What is a GPU good at?"
+}

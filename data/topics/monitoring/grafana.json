@@ -1,0 +1,30 @@
+{
+  "id": "monitoring_grafana",
+  "title": "Grafana",
+  "category": "Monitoring",
+  "difficulty": 2,
+  "estimated_minutes": 10,
+  "prerequisites": [
+    "monitoring_metrics"
+  ],
+  "related_concepts": [
+    "Prometheus",
+    "Metrics",
+    "Alerts"
+  ],
+  "related_topics": [
+    "monitoring_prometheus",
+    "monitoring_metrics",
+    "monitoring_alerts"
+  ],
+  "definition_ro": "Grafana este o unealtă de vizualizare și dashboard-uri care grafică metrici (și adesea loguri sau urme) din backend-uri precum Prometheus, Loki sau OpenSearch.",
+  "what_is_it": "Grafana is a visualization and dashboarding tool that graphs metrics (and often logs or traces) from backends such as Prometheus, Loki, or OpenSearch.",
+  "definition_en": "Grafana is a visualization and dashboarding tool that graphs metrics (and often logs or traces) from backends such as Prometheus, Loki, or OpenSearch.",
+  "remember": [
+    "Dashboards compose panels for operational views.",
+    "It queries backends; it is not usually the metric database itself.",
+    "Prometheus is a common metrics source; logs usually come from other backends.",
+    "Good dashboards answer specific operational questions."
+  ],
+  "interview_question": "What is Grafana used for?"
+}

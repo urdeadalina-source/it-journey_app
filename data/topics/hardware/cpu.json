@@ -1,0 +1,30 @@
+{
+  "id": "hardware_cpu",
+  "title": "CPU",
+  "category": "Hardware",
+  "difficulty": 1,
+  "estimated_minutes": 10,
+  "prerequisites": [
+    "hardware_motherboard"
+  ],
+  "related_concepts": [
+    "Core and Thread",
+    "RAM",
+    "Cache"
+  ],
+  "related_topics": [
+    "hardware_core_thread",
+    "hardware_ram",
+    "hardware_cache"
+  ],
+  "definition_ro": "CPU-ul (unitatea centrală de procesare) este procesorul principal care execută instrucțiunile programelor.",
+  "what_is_it": "The CPU (central processing unit) is the main processor that executes program instructions.",
+  "definition_en": "The CPU (central processing unit) is the main processor that executes program instructions.",
+  "remember": [
+    "Clock speed and core count influence throughput, not alone.",
+    "The CPU often waits on memory and I/O bottlenecks.",
+    "Architecture (x86, ARM) defines which instruction sets run.",
+    "Caches and pipelines hide some of the cost of slow memory."
+  ],
+  "interview_question": "What does a CPU do?"
+}

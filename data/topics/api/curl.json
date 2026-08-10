@@ -1,0 +1,30 @@
+{
+  "id": "api_curl",
+  "title": "curl",
+  "category": "APIs",
+  "difficulty": 1,
+  "estimated_minutes": 10,
+  "prerequisites": [
+    "api_http_methods"
+  ],
+  "related_concepts": [
+    "HTTP Methods",
+    "Postman",
+    "REST API"
+  ],
+  "related_topics": [
+    "api_http_methods",
+    "api_postman",
+    "api_rest"
+  ],
+  "definition_ro": "curl este un utilitar de linie de comandă pentru trimiterea cererilor HTTP (și alte protocoale) — util pentru testarea unui API, descărcarea unui fișier sau scriptarea unei verificări fără browser sau interfață grafică.",
+  "what_is_it": "curl is a command-line tool for sending HTTP (and other protocol) requests — useful for testing an API, downloading a file, or scripting a check without a browser or GUI.",
+  "definition_en": "curl is a command-line tool for sending HTTP (and other protocol) requests — useful for testing an API, downloading a file, or scripting a check without a browser or GUI.",
+  "remember": [
+    "`-X` sets the method, `-H` adds a header, `-d` sends a body — the default is a GET with no body.",
+    "`-i` or `-v` shows response headers/status, which a plain browser tab hides.",
+    "Being scriptable makes curl useful in shell scripts and CI pipelines, unlike a GUI client.",
+    "curl works over more than HTTP (FTP, and others), though APIs are its most common use here."
+  ],
+  "interview_question": "How would you send a POST request with a JSON body using curl?"
+}

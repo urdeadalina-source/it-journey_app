@@ -1,0 +1,30 @@
+{
+  "id": "telecom_apn",
+  "title": "APN",
+  "category": "Telecom",
+  "difficulty": 2,
+  "estimated_minutes": 10,
+  "prerequisites": [
+    "telecom_4g"
+  ],
+  "related_concepts": [
+    "4G",
+    "SIM Card",
+    "Mobile Networks Basics"
+  ],
+  "related_topics": [
+    "telecom_4g",
+    "telecom_sim",
+    "mobile_networks_basics"
+  ],
+  "definition_ro": "APN-ul este un profil cu nume care spune telefonului cum să ajungă în rețeaua de date a operatorului — pe ce cale de gateway trece datele mobile.",
+  "what_is_it": "An APN is a named profile that tells a phone how to reach the operator's data network — which gateway path to use for mobile data.",
+  "definition_en": "An APN is a named profile that tells a phone how to reach the operator's data network — which gateway path to use for mobile data.",
+  "remember": [
+    "Wrong APN can yield signal with no working data.",
+    "Different APNs may map to different services or networks.",
+    "APN is about data reachability, not radio signal strength alone.",
+    "Operators provision which APNs a subscription is allowed to use."
+  ],
+  "interview_question": "What happens when a phone has signal but the APN is wrong?"
+}

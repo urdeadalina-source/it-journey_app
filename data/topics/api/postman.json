@@ -1,0 +1,30 @@
+{
+  "id": "api_postman",
+  "title": "Postman",
+  "category": "APIs",
+  "difficulty": 1,
+  "estimated_minutes": 10,
+  "prerequisites": [
+    "api_rest"
+  ],
+  "related_concepts": [
+    "REST API",
+    "curl",
+    "JSON"
+  ],
+  "related_topics": [
+    "api_rest",
+    "api_curl",
+    "api_json"
+  ],
+  "definition_ro": "Postman este o unealtă cu interfață grafică pentru construirea, trimiterea și salvarea cererilor API — o alternativă la scrierea manuală a comenzilor curl, cu collections, environments și istoric salvat.",
+  "what_is_it": "Postman is a GUI tool for building, sending, and saving API requests — an alternative to typing curl commands by hand, with collections, environments, and saved history.",
+  "definition_en": "Postman is a GUI tool for building, sending, and saving API requests — an alternative to typing curl commands by hand, with collections, environments, and saved history.",
+  "remember": [
+    "A collection groups related requests so a team can share and reuse them.",
+    "Environments swap variables (base URL, tokens) between dev/staging/prod without editing each request.",
+    "It can also run a collection as an automated check, similar to a lightweight test suite.",
+    "Postman is a client — it still talks to the same HTTP API a script or curl would call."
+  ],
+  "interview_question": "What problem do Postman collections and environments solve compared to typing curl commands?"
+}

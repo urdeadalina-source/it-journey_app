@@ -1,0 +1,34 @@
+{
+  "id": "devops_npm",
+  "title": "npm",
+  "category": "DevOps",
+  "difficulty": 1,
+  "estimated_minutes": 10,
+  "prerequisites": [
+    "web_javascript"
+  ],
+  "related_concepts": [
+    "Build and Delivery",
+    "Dependencies",
+    "JavaScript Basics",
+    "Maven",
+    "Registry"
+  ],
+  "related_topics": [
+    "devops_build_chain",
+    "devops_dependencies",
+    "web_javascript",
+    "devops_maven",
+    "devops_registry"
+  ],
+  "definition_ro": "npm este managerul de pachete obișnuit pentru JavaScript. `package.json` declară numele proiectului, scripturile și dependențele; npm le rezolvă din registry.",
+  "what_is_it": "npm is the common package manager for JavaScript. `package.json` declares the project name, scripts, and dependencies; npm resolves them from a registry.",
+  "definition_en": "npm is the common package manager for JavaScript. `package.json` declares the project name, scripts, and dependencies; npm resolves them from a registry.",
+  "remember": [
+    "`package.json` lists scripts and dependency names/versions.",
+    "A lockfile (e.g. `package-lock.json`) pins exact resolved versions.",
+    "Common commands: `npm ci`, `npm run <script>`, `npm list`.",
+    "`npm ci` installs from the lockfile — preferred in CI for repeatable installs."
+  ],
+  "interview_question": "What is `package.json` for in an npm project?"
+}

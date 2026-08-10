@@ -1,0 +1,28 @@
+{
+  "id": "linux_lvm",
+  "title": "LVM",
+  "category": "Linux",
+  "difficulty": 3,
+  "estimated_minutes": 10,
+  "prerequisites": [
+    "linux_disk"
+  ],
+  "related_concepts": [
+    "Disk and Mounts",
+    "RAID"
+  ],
+  "related_topics": [
+    "linux_disk",
+    "hardware_raid"
+  ],
+  "definition_ro": "LVM adaugă un strat între discurile/partițiile brute și sistemele de fișiere: volumele fizice (discuri reale) sunt grupate într-un volume group, apoi împărțite în volume logice care pot fi redimensionate sau capturate (snapshot) fără repartiționare.",
+  "what_is_it": "LVM adds a layer between raw disks/partitions and filesystems: physical volumes (real disks) are grouped into a volume group, then sliced into logical volumes that can be resized or snapshotted without repartitioning.",
+  "definition_en": "LVM adds a layer between raw disks/partitions and filesystems: physical volumes (real disks) are grouped into a volume group, then sliced into logical volumes that can be resized or snapshotted without repartitioning.",
+  "remember": [
+    "Physical volume → volume group → logical volume is the chain LVM builds on top of disks.",
+    "A logical volume can grow by adding more physical storage to its volume group, unlike a plain partition.",
+    "Snapshots capture a point-in-time copy for backup, without stopping the volume.",
+    "LVM adds flexibility but also a layer to understand when troubleshooting disk issues."
+  ],
+  "interview_question": "What problem does LVM solve that plain disk partitions do not?"
+}

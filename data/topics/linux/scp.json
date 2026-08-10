@@ -1,0 +1,32 @@
+{
+  "id": "linux_scp",
+  "title": "SCP",
+  "category": "Linux",
+  "difficulty": 1,
+  "estimated_minutes": 10,
+  "prerequisites": [
+    "linux_ssh"
+  ],
+  "related_concepts": [
+    "SSH",
+    "Network Protocols",
+    "Shell",
+    "Encryption"
+  ],
+  "related_topics": [
+    "linux_ssh",
+    "networking_protocols",
+    "linux_shell",
+    "security_encryption"
+  ],
+  "definition_ro": "SCP (secure copy) copiază fișiere între mașini peste o conexiune SSH — același canal securizat, folosit pentru transfer de fișiere, nu pentru un shell interactiv.",
+  "what_is_it": "SCP (secure copy) copies files between machines over an SSH connection — the same secure channel, used for file transfer rather than an interactive shell.",
+  "definition_en": "SCP (secure copy) copies files between machines over an SSH connection — the same secure channel, used for file transfer rather than an interactive shell.",
+  "remember": [
+    "`scp file user@host:/path` copies a local file to a remote host.",
+    "`scp user@host:/path file` copies a remote file to the local machine.",
+    "SCP uses SSH authentication (keys or password); if SSH fails, SCP fails too.",
+    "Double-check remote paths before overwrite — `scp` has no standard dry-run flag."
+  ],
+  "interview_question": "How is SCP different from SSH, and what is one scp command shape?"
+}

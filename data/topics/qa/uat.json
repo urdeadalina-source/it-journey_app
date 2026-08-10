@@ -1,0 +1,30 @@
+{
+  "id": "qa_uat",
+  "title": "UAT",
+  "category": "QA",
+  "difficulty": 2,
+  "estimated_minutes": 10,
+  "prerequisites": [
+    "qa_test_types"
+  ],
+  "related_concepts": [
+    "Test Types",
+    "Functional Testing",
+    "Traceability Matrix"
+  ],
+  "related_topics": [
+    "qa_test_types",
+    "qa_functional_testing",
+    "qa_traceability_matrix"
+  ],
+  "definition_ro": "UAT (User Acceptance Testing) este verificarea finală în care utilizatorii de business reali (nu testerii sau dezvoltatorii) confirmă că sistemul răspunde nevoilor lor reale, de obicei raportat la cerințele inițiale, înainte de sign-off.",
+  "what_is_it": "User Acceptance Testing (UAT) is the final check where actual business users (not testers or developers) verify the system meets their real needs, usually against the original requirements, before sign-off.",
+  "definition_en": "User Acceptance Testing (UAT) is the final check where actual business users (not testers or developers) verify the system meets their real needs, usually against the original requirements, before sign-off.",
+  "remember": [
+    "UAT is done by end users or their representatives, not the QA or dev team.",
+    "It runs late, against requirements, not code — it checks 'is this what we asked for?'",
+    "Passing UAT is often the formal gate before production release.",
+    "UAT bugs found this late are usually expensive — earlier test levels aim to catch issues first."
+  ],
+  "interview_question": "How does UAT differ from the testing a QA team does earlier in the cycle?"
+}

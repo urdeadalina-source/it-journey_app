@@ -1,0 +1,31 @@
+{
+  "id": "devops_skaffold",
+  "title": "Skaffold",
+  "category": "DevOps",
+  "difficulty": 3,
+  "estimated_minutes": 10,
+  "prerequisites": [
+    "devops_docker",
+    "devops_kubernetes"
+  ],
+  "related_concepts": [
+    "Kubernetes",
+    "Docker",
+    "CI CD"
+  ],
+  "related_topics": [
+    "devops_kubernetes",
+    "devops_docker",
+    "devops_ci_cd"
+  ],
+  "definition_ro": "Skaffold este o unealtă pentru dezvoltatori care automatizează bucla build → deploy → sync pentru aplicații pe Kubernetes — utilă în lucrul local pe bucla scurtă și și în unele fluxuri orientate pe CI.",
+  "what_is_it": "Skaffold is a developer tool that automates the loop of build → deploy → sync for apps on Kubernetes — useful in local inner-loop work and also in some CI-oriented workflows.",
+  "definition_en": "Skaffold is a developer tool that automates the loop of build → deploy → sync for apps on Kubernetes — useful in local inner-loop work and also in some CI-oriented workflows.",
+  "remember": [
+    "It watches changes and rebuilds/redeploys quickly.",
+    "It sits on top of Docker/build tools and cluster deploys.",
+    "It is a development workflow tool, not the production orchestrator itself.",
+    "Kubernetes still schedules the pods; Skaffold drives the build/deploy loop."
+  ],
+  "interview_question": "What problem does Skaffold solve for Kubernetes developers?"
+}

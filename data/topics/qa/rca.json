@@ -1,0 +1,28 @@
+{
+  "id": "qa_rca",
+  "title": "Root Cause Analysis",
+  "category": "QA",
+  "difficulty": 2,
+  "estimated_minutes": 10,
+  "prerequisites": [
+    "qa_troubleshooting"
+  ],
+  "related_concepts": [
+    "Troubleshooting Basics",
+    "Logs"
+  ],
+  "related_topics": [
+    "qa_troubleshooting",
+    "monitoring_logs"
+  ],
+  "definition_ro": "Analiza cauzei de bază (RCA) găsește motivul profund pentru care a apărut o problemă — nu doar simptomul pe care l-ai șters la suprafață.",
+  "what_is_it": "Root cause analysis (RCA) finds the underlying reason a problem happened — not only the symptom you mopped up.",
+  "definition_en": "Root cause analysis (RCA) finds the underlying reason a problem happened — not only the symptom you mopped up.",
+  "remember": [
+    "Fixes that only clear symptoms tend to recur.",
+    "Evidence and timeline beat blame narratives.",
+    "Corrective actions should address the true cause class.",
+    "Ask what allowed the failure — process and design, not only the last change."
+  ],
+  "interview_question": "What is the difference between fixing a symptom and finding a root cause?"
+}

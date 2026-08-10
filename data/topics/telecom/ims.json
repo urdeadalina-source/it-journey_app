@@ -1,0 +1,30 @@
+{
+  "id": "telecom_ims",
+  "title": "IMS",
+  "category": "Telecom",
+  "difficulty": 3,
+  "estimated_minutes": 10,
+  "prerequisites": [
+    "telecom_4g"
+  ],
+  "related_concepts": [
+    "VoLTE",
+    "4G",
+    "5G"
+  ],
+  "related_topics": [
+    "telecom_volte",
+    "telecom_4g",
+    "telecom_5g"
+  ],
+  "definition_ro": "IMS este cadrul telecom pe care operatorii îl folosesc ca să livreze servicii multimedia pe IP — mai ales voce modernă precum VoLTE — pe un nucleu IP.",
+  "what_is_it": "IMS is the telecom framework operators use to deliver IP multimedia services — especially modern voice like VoLTE — on an IP core.",
+  "definition_en": "IMS is the telecom framework operators use to deliver IP multimedia services — especially modern voice like VoLTE — on an IP core.",
+  "remember": [
+    "It sits in the operator service layer on an IP core.",
+    "IMS is not the radio access technology itself.",
+    "Registration and session control (SIP-family signaling) sit in this layer.",
+    "VoLTE voice commonly depends on IMS."
+  ],
+  "interview_question": "What is IMS for, and how does it relate to VoLTE?"
+}

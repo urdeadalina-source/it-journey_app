@@ -1,0 +1,30 @@
+{
+  "id": "cloud_aws",
+  "title": "AWS",
+  "category": "Cloud",
+  "difficulty": 1,
+  "estimated_minutes": 10,
+  "prerequisites": [
+    "cloud_public_private"
+  ],
+  "related_concepts": [
+    "Cloud",
+    "Object Storage",
+    "Virtual Machine"
+  ],
+  "related_topics": [
+    "cloud_cloud",
+    "cloud_object_storage",
+    "cloud_virtual_machine"
+  ],
+  "definition_ro": "AWS este cloud-ul public al Amazon. Închiriezi pe internet blocuri de bază — calcul, stocare, rețea și multe servicii de nivel mai înalt — în loc să cumperi tot hardware-ul.",
+  "what_is_it": "AWS is Amazon's public cloud. You rent building blocks over the internet — compute, storage, networking, and many higher-level services — instead of buying all the hardware yourself.",
+  "definition_en": "AWS is Amazon's public cloud. You rent building blocks over the internet — compute, storage, networking, and many higher-level services — instead of buying all the hardware yourself.",
+  "remember": [
+    "EC2 provides resizable compute, mostly virtual machines but also bare-metal instances; S3 stores objects over an API.",
+    "Regions and availability zones structure deployment locations.",
+    "IAM controls who can use which AWS resources.",
+    "You pay for usage; idle or oversized resources still cost money."
+  ],
+  "interview_question": "In one sentence, what is AWS, and name two example services with their job?"
+}

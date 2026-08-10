@@ -1,0 +1,31 @@
+{
+  "id": "networking_network",
+  "title": "Network",
+  "category": "Networking",
+  "difficulty": 1,
+  "estimated_minutes": 10,
+  "prerequisites": [],
+  "related_concepts": [
+    "LAN, WAN, and WLAN",
+    "IP Address",
+    "Router",
+    "Switch",
+    "OSI Model"
+  ],
+  "related_topics": [
+    "networking_lan_wan_wlan",
+    "networking_ip_address",
+    "networking_router",
+    "networking_switch",
+    "networking_osi_model"
+  ],
+  "definition_ro": "O rețea este un ansamblu de dispozitive conectate, astfel încât să poată schimba date — de la un Wi‑Fi de acasă până la internetul global.",
+  "what_is_it": "A network is a set of devices connected so they can exchange data — from a home Wi‑Fi LAN to the global internet.",
+  "definition_en": "A network is a set of devices connected so they can exchange data — from a home Wi‑Fi LAN to the global internet.",
+  "remember": [
+    "LAN, WAN, and WLAN describe scope and medium of that connectivity.",
+    "Addressing and routing make multi-hop delivery possible.",
+    "Switches forward within a LAN; routers connect networks."
+  ],
+  "interview_question": "What is a computer network?"
+}

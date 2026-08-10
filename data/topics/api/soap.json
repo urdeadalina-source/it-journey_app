@@ -1,0 +1,26 @@
+{
+  "id": "api_soap",
+  "title": "SOAP",
+  "category": "APIs",
+  "difficulty": 2,
+  "estimated_minutes": 10,
+  "prerequisites": [],
+  "related_concepts": [
+    "REST API",
+    "OpenAPI"
+  ],
+  "related_topics": [
+    "api_rest",
+    "api_openapi"
+  ],
+  "definition_ro": "SOAP este un protocol mai vechi de mesagerie pentru API-uri, bazat pe XML, adesea însoțit de un contract WSDL.",
+  "what_is_it": "SOAP is an older XML-based messaging protocol for APIs, often paired with a WSDL contract.",
+  "definition_en": "SOAP is an older XML-based messaging protocol for APIs, often paired with a WSDL contract.",
+  "remember": [
+    "It is still common in enterprise and telecom-style integrations.",
+    "Contracts and tooling differ from typical REST+JSON APIs.",
+    "Transport is often HTTP, but SOAP is the message protocol.",
+    "WSDL describes operations and message shapes for tooling."
+  ],
+  "interview_question": "When might you still see SOAP?"
+}

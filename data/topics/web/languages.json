@@ -1,0 +1,30 @@
+{
+  "id": "web_languages",
+  "title": "Programming Languages",
+  "category": "Web",
+  "difficulty": 1,
+  "estimated_minutes": 10,
+  "prerequisites": [],
+  "related_concepts": [
+    "Java",
+    "JavaScript Basics",
+    "Python",
+    "React"
+  ],
+  "related_topics": [
+    "web_java",
+    "web_javascript",
+    "web_python",
+    "web_react"
+  ],
+  "definition_ro": "Limbajele de programare sunt moduri de a scrie instrucțiuni pe care le execută un computer. Trei limbaje importante aici: Java, JavaScript și Python — plus React, o bibliotecă UI pe JavaScript (nu un limbaj separat).",
+  "what_is_it": "Programming languages are ways to write instructions a computer can run. Three languages to know here: Java, JavaScript, and Python — plus React, a UI library on JavaScript (not a separate language).",
+  "definition_en": "Programming languages are ways to write instructions a computer can run. Three languages to know here: Java, JavaScript, and Python — plus React, a UI library on JavaScript (not a separate language).",
+  "remember": [
+    "Java and Python are general-purpose languages used on servers and tools.",
+    "JavaScript runs in browsers (and often on servers with Node).",
+    "React is a JavaScript library for building UIs — not its own language.",
+    "Pick language by runtime, ecosystem, and team — not by fashion alone."
+  ],
+  "interview_question": "Name Java, JavaScript, Python, and React — and say which one is a library, not a language."
+}

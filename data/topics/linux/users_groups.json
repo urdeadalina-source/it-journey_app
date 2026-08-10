@@ -1,0 +1,30 @@
+{
+  "id": "linux_users_groups",
+  "title": "Users and Groups",
+  "category": "Linux",
+  "difficulty": 1,
+  "estimated_minutes": 10,
+  "prerequisites": [
+    "linux_shell"
+  ],
+  "related_concepts": [
+    "File Permissions",
+    "Shell",
+    "Root User"
+  ],
+  "related_topics": [
+    "linux_permissions",
+    "linux_shell",
+    "linux_root_user"
+  ],
+  "definition_ro": "Utilizatorii și grupurile din Linux identifică cine acționează pe sistem și căror seturi de permisiuni partajate aparțin.",
+  "what_is_it": "Linux users and groups identify who is acting on the system and which shared permission sets they belong to.",
+  "definition_en": "Linux users and groups identify who is acting on the system and which shared permission sets they belong to.",
+  "remember": [
+    "UIDs and GIDs are the numeric identities the kernel actually checks.",
+    "See who you are with `id` or `whoami`.",
+    "Shared group membership is how several accounts get the same file access.",
+    "Privilege separation depends on distinct users and groups, not shared logins."
+  ],
+  "interview_question": "Why do Linux systems use users and groups?"
+}

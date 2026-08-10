@@ -1,0 +1,30 @@
+{
+  "id": "linux_traceroute",
+  "title": "Traceroute",
+  "category": "Linux",
+  "difficulty": 2,
+  "estimated_minutes": 10,
+  "prerequisites": [
+    "linux_routing_table"
+  ],
+  "related_concepts": [
+    "Routing Table",
+    "Router",
+    "netstat"
+  ],
+  "related_topics": [
+    "linux_routing_table",
+    "networking_router",
+    "linux_netstat"
+  ],
+  "definition_ro": "`traceroute` (sau `tracert` pe Windows) arată secvența de routere prin care trece un pachet pentru a ajunge la destinație, trimițând pachete cu TTL crescător și înregistrând cine răspunde la fiecare hop.",
+  "what_is_it": "`traceroute` (or `tracert` on Windows) shows the sequence of routers a packet passes through to reach a destination, by sending packets with an increasing TTL and recording who replies at each hop.",
+  "definition_en": "`traceroute` (or `tracert` on Windows) shows the sequence of routers a packet passes through to reach a destination, by sending packets with an increasing TTL and recording who replies at each hop.",
+  "remember": [
+    "Each hop is a router along the path; the reply comes from where the TTL expired.",
+    "A hop with no reply does not always mean it is down — some routers or firewalls just do not answer.",
+    "It helps tell 'my network is fine, the problem is further out' from 'my own gateway is unreachable'.",
+    "A sudden latency jump at one hop points to where the delay is introduced."
+  ],
+  "interview_question": "How does traceroute figure out each router along the path?"
+}

@@ -1,0 +1,34 @@
+{
+  "id": "devops_kubernetes",
+  "title": "Kubernetes",
+  "category": "DevOps",
+  "difficulty": 2,
+  "estimated_minutes": 10,
+  "prerequisites": [
+    "devops_containers"
+  ],
+  "related_concepts": [
+    "Docker",
+    "Helm",
+    "Skaffold",
+    "Containers",
+    "Microservices"
+  ],
+  "related_topics": [
+    "devops_docker",
+    "devops_helm",
+    "devops_skaffold",
+    "devops_containers",
+    "devops_microservices"
+  ],
+  "definition_ro": "Kubernetes rulează și gestionează containere pe un grup de mașini. Le plasează, le repornește, le scalează și le leagă în rețea.",
+  "what_is_it": "Kubernetes runs and manages containers across a group of machines. It places them, restarts them, scales them, and connects them on a network.",
+  "definition_en": "Kubernetes runs and manages containers across a group of machines. It places them, restarts them, scales them, and connects them on a network.",
+  "remember": [
+    "Desired state reconciliation restarts and reschedules workloads when reality drifts.",
+    "Inspect the cluster with the Kubernetes CLI — list pods, services, and nodes.",
+    "It solves multi-host operation beyond one container on one server.",
+    "Pods are the smallest deployable units; they land on nodes in the cluster."
+  ],
+  "interview_question": "What problem does Kubernetes solve that 'run one container on one server' does not?"
+}

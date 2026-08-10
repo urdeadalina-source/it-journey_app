@@ -1,0 +1,26 @@
+{
+  "id": "mobile_msisdn",
+  "title": "MSISDN",
+  "category": "Mobile",
+  "difficulty": 1,
+  "estimated_minutes": 10,
+  "prerequisites": [],
+  "related_concepts": [
+    "SIM Card",
+    "IMEI"
+  ],
+  "related_topics": [
+    "telecom_sim",
+    "mobile_imei"
+  ],
+  "definition_ro": "MSISDN este numărul internațional de telefon care apelează un abonat mobil — numărul pe care oamenii îl sună sau la care trimit SMS.",
+  "what_is_it": "MSISDN is the international phone number that dials a mobile subscriber — the number people call or text.",
+  "definition_en": "MSISDN is the international phone number that dials a mobile subscriber — the number people call or text.",
+  "remember": [
+    "IMSI identifies the subscription; MSISDN is the dialable number.",
+    "Number portability can move an MSISDN across operators.",
+    "Services address users by MSISDN for voice/SMS reachability.",
+    "One subscription identity can map to different numbers over time."
+  ],
+  "interview_question": "What is an MSISDN?"
+}

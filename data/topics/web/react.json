@@ -1,0 +1,32 @@
+{
+  "id": "web_react",
+  "title": "React",
+  "category": "Web",
+  "difficulty": 2,
+  "estimated_minutes": 10,
+  "prerequisites": [
+    "web_javascript"
+  ],
+  "related_concepts": [
+    "Programming Languages",
+    "JavaScript Basics",
+    "HTML",
+    "CSS"
+  ],
+  "related_topics": [
+    "web_languages",
+    "web_javascript",
+    "web_html",
+    "web_css"
+  ],
+  "definition_ro": "React este o bibliotecă JavaScript pentru construirea de interfețe UI din componente. Nu este un limbaj separat — scrii tot JavaScript (adesea cu JSX).",
+  "what_is_it": "React is a JavaScript library for building UIs from components. It is not a separate language — you still write JavaScript (often with JSX).",
+  "definition_en": "React is a JavaScript library for building UIs from components. It is not a separate language — you still write JavaScript (often with JSX).",
+  "remember": [
+    "UIs are built from reusable components.",
+    "State changes re-render the parts of the UI that depend on that state.",
+    "JSX lets you write UI structure in a syntax that looks like HTML inside JS.",
+    "React is a library — routing, data fetching, and build tools sit around it."
+  ],
+  "interview_question": "Is React a programming language? What is it, in one sentence?"
+}

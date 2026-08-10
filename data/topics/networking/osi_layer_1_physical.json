@@ -1,0 +1,30 @@
+{
+  "id": "networking_osi_layer_1_physical",
+  "title": "OSI Layer 1 Physical",
+  "category": "Networking",
+  "difficulty": 1,
+  "estimated_minutes": 10,
+  "prerequisites": [
+    "networking_osi_model"
+  ],
+  "related_concepts": [
+    "OSI Model",
+    "NIC",
+    "Switch"
+  ],
+  "related_topics": [
+    "networking_osi_model",
+    "hardware_nic",
+    "networking_switch"
+  ],
+  "definition_ro": "OSI Layer 1 (Physical) este stratul „biților pe fir”: cabluri, fibră, semnale radio, conectori, leduri de link.",
+  "what_is_it": "OSI Layer 1 (Physical) is the bits-on-the-wire layer — cables, fiber, radio signals, connectors, link lights.",
+  "definition_en": "OSI Layer 1 (Physical) is the bits-on-the-wire layer — cables, fiber, radio signals, connectors, link lights.",
+  "remember": [
+    "Link down and signal problems are classic Layer 1 faults.",
+    "No amount of app config fixes a dead cable.",
+    "Confirm the medium and link state before debugging higher layers.",
+    "`ethtool` or link LEDs help verify physical link state."
+  ],
+  "interview_question": "Give an example of a Layer 1 problem."
+}

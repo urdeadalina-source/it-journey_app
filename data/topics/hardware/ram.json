@@ -1,0 +1,30 @@
+{
+  "id": "hardware_ram",
+  "title": "RAM",
+  "category": "Hardware",
+  "difficulty": 1,
+  "estimated_minutes": 10,
+  "prerequisites": [
+    "hardware_motherboard"
+  ],
+  "related_concepts": [
+    "SSD",
+    "CPU",
+    "Cache"
+  ],
+  "related_topics": [
+    "hardware_ssd",
+    "hardware_cpu",
+    "hardware_cache"
+  ],
+  "definition_ro": "RAM-ul este memorie rapidă și volatilă, pe care o folosește CPU-ul pentru programele în rulare și datele active — conținutul se pierde când dispare alimentarea.",
+  "what_is_it": "RAM is fast volatile memory the CPU uses for running programs and active data — contents are lost when power is gone.",
+  "definition_en": "RAM is fast volatile memory the CPU uses for running programs and active data — contents are lost when power is gone.",
+  "remember": [
+    "Too little RAM forces swapping and slows the system.",
+    "RAM is not a substitute for durable disk storage.",
+    "Speed and channel count affect memory bandwidth to the CPU.",
+    "ECC memory trades cost for detecting/correcting bit errors on servers."
+  ],
+  "interview_question": "What is RAM used for?"
+}

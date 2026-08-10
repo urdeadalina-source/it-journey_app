@@ -1,0 +1,30 @@
+{
+  "id": "qa_performance_testing",
+  "title": "Performance Testing",
+  "category": "QA",
+  "difficulty": 2,
+  "estimated_minutes": 10,
+  "prerequisites": [
+    "qa_non_functional_testing"
+  ],
+  "related_concepts": [
+    "Non-functional Testing",
+    "Load Balancer",
+    "Metrics"
+  ],
+  "related_topics": [
+    "qa_non_functional_testing",
+    "networking_load_balancer",
+    "monitoring_metrics"
+  ],
+  "what_is_it": "Performance testing measures how fast and stable a system responds under a defined load — latency, throughput, and error rate — including load and stress variants that push or exceed expected traffic.",
+  "definition_en": "Performance testing measures how fast and stable a system responds under a defined load — latency, throughput, and error rate — including load and stress variants that push or exceed expected traffic.",
+  "definition_ro": "Testarea de performanță măsoară cât de rapid și de stabil răspunde un sistem la o încărcare definită — latență, throughput și rată de erori — inclusiv variante load/stress care împing sau depășesc traficul așteptat.",
+  "remember": [
+    "Performance tests need a defined load and clear metrics.",
+    "Load testing checks expected peak; stress testing pushes beyond it.",
+    "Watch latency, throughput, and errors together — not speed alone.",
+    "Results are about capacity and bottlenecks, not a single happy click."
+  ],
+  "interview_question": "What is the difference between load testing and stress testing?"
+}

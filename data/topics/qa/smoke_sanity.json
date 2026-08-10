@@ -1,0 +1,30 @@
+{
+  "id": "qa_smoke_sanity",
+  "title": "Smoke and Sanity",
+  "category": "QA",
+  "difficulty": 1,
+  "estimated_minutes": 10,
+  "prerequisites": [
+    "qa_functional_testing"
+  ],
+  "related_concepts": [
+    "Functional Testing",
+    "Regression Testing",
+    "Test Types"
+  ],
+  "related_topics": [
+    "qa_functional_testing",
+    "qa_regression",
+    "qa_test_types"
+  ],
+  "what_is_it": "Smoke tests are a very small set of critical checks that a build is basically usable. Sanity tests are a narrow, deeper check that a specific fix or area still makes sense — not a full regression.",
+  "definition_en": "Smoke tests are a very small set of critical checks that a build is basically usable. Sanity tests are a narrow, deeper check that a specific fix or area still makes sense — not a full regression.",
+  "definition_ro": "Testele smoke sunt un set foarte mic de verificări critice că un build e în linii mari utilizabil. Testele sanity sunt o verificare îngustă, mai profundă, că un fix sau o zonă încă are sens — nu o regresie completă.",
+  "remember": [
+    "Smoke: wide and shallow — 'is the build alive?'",
+    "Sanity: narrow and a bit deeper — 'does this change look right?'",
+    "Neither replaces a full regression suite.",
+    "Teams often run smoke after every deploy; sanity after a targeted fix."
+  ],
+  "interview_question": "When would you run a smoke test versus a sanity test?"
+}

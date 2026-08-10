@@ -1,0 +1,28 @@
+{
+  "id": "cloud_object_storage",
+  "title": "Object Storage",
+  "category": "Cloud",
+  "difficulty": 1,
+  "estimated_minutes": 10,
+  "prerequisites": [
+    "cloud_cloud"
+  ],
+  "related_concepts": [
+    "Ceph",
+    "Cloud"
+  ],
+  "related_topics": [
+    "cloud_ceph",
+    "cloud_cloud"
+  ],
+  "definition_ro": "Object storage păstrează fișierele ca obiecte (date + metadate + un ID) în bucket-uri — potrivit pentru blob-uri, backup-uri și date mari nestructurate.",
+  "what_is_it": "Object storage keeps files as objects (data + metadata + an ID) in buckets — built for blobs, backups, and large unstructured data.",
+  "definition_en": "Object storage keeps files as objects (data + metadata + an ID) in buckets — built for blobs, backups, and large unstructured data.",
+  "remember": [
+    "Metadata travels with the object.",
+    "Designed for durable large unstructured data and blobs.",
+    "Not a drop-in replacement for every low-latency disk workload.",
+    "Objects are addressed by ID/key inside buckets, not a POSIX disk tree."
+  ],
+  "interview_question": "What is object storage good for?"
+}

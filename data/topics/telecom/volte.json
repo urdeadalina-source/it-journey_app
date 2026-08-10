@@ -1,0 +1,28 @@
+{
+  "id": "telecom_volte",
+  "title": "VoLTE",
+  "category": "Telecom",
+  "difficulty": 2,
+  "estimated_minutes": 10,
+  "prerequisites": [
+    "telecom_4g"
+  ],
+  "related_concepts": [
+    "4G",
+    "IMS"
+  ],
+  "related_topics": [
+    "telecom_4g",
+    "telecom_ims"
+  ],
+  "definition_ro": "VoLTE înseamnă că apelurile vocale merg pe rețeaua de date 4G/LTE ca pachete IP, în loc să cadă pe voce circuit-switched mai veche.",
+  "what_is_it": "VoLTE means voice calls ride on the 4G/LTE data network as IP packets, instead of falling back to older circuit-switched voice.",
+  "definition_en": "VoLTE means voice calls ride on the 4G/LTE data network as IP packets, instead of falling back to older circuit-switched voice.",
+  "remember": [
+    "It avoids fallback to older circuit-switched voice when available.",
+    "IMS typically provides the voice service layer.",
+    "VoLTE quality still depends on radio and core health.",
+    "Both ends and the network path must support VoLTE for the IP voice path."
+  ],
+  "interview_question": "What does VoLTE change about how a mobile voice call is carried?"
+}

@@ -1,0 +1,30 @@
+{
+  "id": "devops_helm",
+  "title": "Helm",
+  "category": "DevOps",
+  "difficulty": 2,
+  "estimated_minutes": 10,
+  "prerequisites": [
+    "devops_kubernetes"
+  ],
+  "related_concepts": [
+    "Kubernetes",
+    "CI CD",
+    "Infrastructure as Code"
+  ],
+  "related_topics": [
+    "devops_kubernetes",
+    "devops_ci_cd",
+    "devops_iac"
+  ],
+  "definition_ro": "Helm este un manager de pachete pentru Kubernetes. Un chart este un set reutilizabil de manifeste Kubernetes, cu valori pe care le poți schimba pe mediu.",
+  "what_is_it": "Helm is a package manager for Kubernetes. A chart is a reusable set of Kubernetes manifests with values you can change per environment.",
+  "definition_en": "Helm is a package manager for Kubernetes. A chart is a reusable set of Kubernetes manifests with values you can change per environment.",
+  "remember": [
+    "Override values per environment instead of copying whole manifest sets.",
+    "A release records what was applied and supports upgrade or rollback.",
+    "Charts template Kubernetes resources; you still need to understand those resources.",
+    "Treat chart values like config — wrong values deploy the wrong shape."
+  ],
+  "interview_question": "What problem does Helm solve for Kubernetes deploys?"
+}

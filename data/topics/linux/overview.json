@@ -1,0 +1,28 @@
+{
+  "id": "linux_overview",
+  "title": "Linux Overview",
+  "category": "Linux",
+  "difficulty": 1,
+  "estimated_minutes": 10,
+  "prerequisites": [],
+  "related_concepts": [
+    "Shell",
+    "Distributions",
+    "SSH"
+  ],
+  "related_topics": [
+    "linux_shell",
+    "linux_distributions",
+    "linux_ssh"
+  ],
+  "definition_ro": "Linux este un kernel de sistem de operare (și, în vorbirea curentă, distribuțiile construite în jurul lui) folosit pe servere, în cloud, pe dispozitive și pe desktop-uri.",
+  "what_is_it": "Linux is an operating system kernel (and, in common speech, whole OS distributions built around that kernel) used on servers, clouds, devices, and desktops.",
+  "definition_en": "Linux is an operating system kernel (and, in common speech, whole OS distributions built around that kernel) used on servers, clouds, devices, and desktops.",
+  "remember": [
+    "Kernel vs distribution: the kernel alone is not a full desktop or server product.",
+    "It dominates servers, containers, and cloud workloads.",
+    "Userspace tools talk to the kernel through system calls — that pair is 'the system'.",
+    "Permissions and processes are the everyday mental models once you log in."
+  ],
+  "interview_question": "What is Linux, in practical terms?"
+}

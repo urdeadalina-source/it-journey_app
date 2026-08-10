@@ -1,0 +1,30 @@
+{
+  "id": "linux_special_filesystems",
+  "title": "Special Filesystems",
+  "category": "Linux",
+  "difficulty": 2,
+  "estimated_minutes": 10,
+  "prerequisites": [
+    "linux_filesystem"
+  ],
+  "related_concepts": [
+    "Filesystem Hierarchy",
+    "Disk and Mounts",
+    "Processes"
+  ],
+  "related_topics": [
+    "linux_filesystem",
+    "linux_disk",
+    "linux_processes"
+  ],
+  "definition_ro": "`/dev`, `/proc` și `/sys` sunt sisteme de fișiere virtuale: expun dispozitive, procese în execuție și setări de kernel/hardware ca fișiere, generate live de kernel, nu stocate pe disc. `/tmp` și `/etc` sunt directoare obișnuite pentru fișiere temporare și configurare.",
+  "what_is_it": "`/dev`, `/proc`, and `/sys` are virtual filesystems: they expose devices, running processes, and kernel/hardware settings as files, generated live by the kernel rather than stored on disk. `/tmp` and `/etc` are ordinary directories for temporary files and configuration.",
+  "definition_en": "`/dev`, `/proc`, and `/sys` are virtual filesystems: they expose devices, running processes, and kernel/hardware settings as files, generated live by the kernel rather than stored on disk. `/tmp` and `/etc` are ordinary directories for temporary files and configuration.",
+  "remember": [
+    "`/proc/<pid>` holds live info about one running process; `/proc/cpuinfo` and `/proc/meminfo` show live hardware info — reading them does not touch a real disk.",
+    "`/dev` files represent devices (`/dev/sda`, `/dev/null`) that programs read and write like files.",
+    "`/sys` exposes kernel and hardware settings as files (like `/sys/class/net`) that some tools let you change by writing to them.",
+    "`/tmp` is cleared on reboot on many distros — do not store anything you need to keep."
+  ],
+  "interview_question": "Why does reading a file under /proc not count as normal disk I/O?"
+}

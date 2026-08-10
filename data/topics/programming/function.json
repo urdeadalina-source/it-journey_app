@@ -1,0 +1,30 @@
+{
+  "id": "programming_function",
+  "title": "Function",
+  "category": "Programming",
+  "difficulty": 1,
+  "estimated_minutes": 10,
+  "prerequisites": [
+    "programming_script"
+  ],
+  "related_concepts": [
+    "Class",
+    "Library",
+    "Object"
+  ],
+  "related_topics": [
+    "programming_class",
+    "programming_library",
+    "programming_object"
+  ],
+  "definition_ro": "O funcție este un bloc de cod numit și reutilizabil, care primește intrări (parametri), face o singură treabă și poate returna un rezultat. Împărțirea codului în funcții evită repetarea aceleiași logici peste tot.",
+  "what_is_it": "A function is a named, reusable block of code that takes inputs (parameters), does one job, and can return a result. Breaking code into functions avoids repeating the same logic everywhere.",
+  "definition_en": "A function is a named, reusable block of code that takes inputs (parameters), does one job, and can return a result. Breaking code into functions avoids repeating the same logic everywhere.",
+  "remember": [
+    "Parameters are the inputs; a return value is the output (`def add(a, b): return a + b`) — not every function returns one.",
+    "A pure function's output depends only on its inputs, with no side effects.",
+    "Good functions do one job well and have a clear name for that job.",
+    "Calling a function again with the same inputs should not surprise you."
+  ],
+  "interview_question": "What is a pure function, and why does it matter?"
+}

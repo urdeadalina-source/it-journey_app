@@ -1,0 +1,36 @@
+{
+  "id": "devops_ci_cd",
+  "title": "CI CD",
+  "category": "DevOps",
+  "difficulty": 2,
+  "estimated_minutes": 10,
+  "prerequisites": [
+    "git_basics"
+  ],
+  "related_concepts": [
+    "Build and Delivery",
+    "Pipeline",
+    "Build",
+    "Registry",
+    "Git Basics",
+    "Docker"
+  ],
+  "related_topics": [
+    "devops_build_chain",
+    "devops_pipeline",
+    "devops_build",
+    "devops_registry",
+    "git_basics",
+    "devops_docker"
+  ],
+  "definition_ro": "CI/CD leagă Continuous Integration de Continuous Delivery sau Deployment: CI construiește și testează automat fiecare schimbare; CD fie ține software-ul mereu eliberabil (Delivery), fie îl publică automat într-un mediu (Deployment).",
+  "what_is_it": "CI/CD pairs Continuous Integration with Continuous Delivery or Deployment: CI automatically builds and tests every change; CD either keeps software always releasable (Delivery) or auto-releases to an environment (Deployment).",
+  "definition_en": "CI/CD pairs Continuous Integration with Continuous Delivery or Deployment: CI automatically builds and tests every change; CD either keeps software always releasable (Delivery) or auto-releases to an environment (Deployment).",
+  "remember": [
+    "Frequent small integrations catch breakage early, before a huge merge.",
+    "Delivery means always releasable; Deployment means the release step is automatic too.",
+    "A red pipeline should stop promoting a bad change.",
+    "Pipelines are how teams encode CI/CD as repeatable automation."
+  ],
+  "interview_question": "What is the difference between CI and CD?"
+}

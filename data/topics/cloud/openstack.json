@@ -1,0 +1,30 @@
+{
+  "id": "cloud_openstack",
+  "title": "OpenStack",
+  "category": "Cloud",
+  "difficulty": 2,
+  "estimated_minutes": 10,
+  "prerequisites": [
+    "cloud_public_private"
+  ],
+  "related_concepts": [
+    "Cloud",
+    "Virtual Machine",
+    "Public and Private Cloud"
+  ],
+  "related_topics": [
+    "cloud_cloud",
+    "cloud_virtual_machine",
+    "cloud_public_private"
+  ],
+  "definition_ro": "OpenStack este software open-source folosit frecvent pentru a construi un cloud privat — VM-uri, rețele, imagini și servicii aferente, sub controlul tău. Poate susține și cloud-uri de furnizor.",
+  "what_is_it": "OpenStack is open-source software often used to build a private cloud — VMs, networks, images, and related services under your control. It can also back provider clouds.",
+  "definition_en": "OpenStack is open-source software often used to build a private cloud — VMs, networks, images, and related services under your control. It can also back provider clouds.",
+  "remember": [
+    "It provides APIs for compute, network, and image services.",
+    "You operate the cloud; you are not renting a public hyperscaler account.",
+    "Operational complexity is part of the tradeoff.",
+    "Projects/tenants isolate quotas and networks inside the same footprint."
+  ],
+  "interview_question": "What is OpenStack, and how does it differ from a public cloud provider?"
+}

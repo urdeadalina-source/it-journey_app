@@ -1,0 +1,28 @@
+{
+  "id": "api_status_codes",
+  "title": "Status Codes",
+  "category": "APIs",
+  "difficulty": 1,
+  "estimated_minutes": 10,
+  "prerequisites": [
+    "api_rest"
+  ],
+  "related_concepts": [
+    "REST API",
+    "HTTP Methods"
+  ],
+  "related_topics": [
+    "api_rest",
+    "api_http_methods"
+  ],
+  "definition_ro": "Codurile de status HTTP sunt numere scurte care spun cum a mers cererea — 200 OK, 404 not found, 500 eroare de server și altele asemănătoare.",
+  "what_is_it": "HTTP status codes are short numbers that say how the request went — 200 OK, 404 not found, 500 server error, and friends.",
+  "definition_en": "HTTP status codes are short numbers that say how the request went — 200 OK, 404 not found, 500 server error, and friends.",
+  "remember": [
+    "2xx means success; 4xx client problem; 5xx server problem.",
+    "Codes guide client retry and error handling.",
+    "Body detail should match the status class.",
+    "Misusing 200-with-error-body hides failures from clients and monitors."
+  ],
+  "interview_question": "What is the difference between a 4xx and a 5xx status code?"
+}

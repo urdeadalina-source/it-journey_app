@@ -1,0 +1,32 @@
+{
+  "id": "qa_functional_testing",
+  "title": "Functional Testing",
+  "category": "QA",
+  "difficulty": 1,
+  "estimated_minutes": 10,
+  "prerequisites": [
+    "qa_test_types"
+  ],
+  "related_concepts": [
+    "Test Types",
+    "Regression Testing",
+    "End to End Testing",
+    "Smoke and Sanity"
+  ],
+  "related_topics": [
+    "qa_test_types",
+    "qa_regression",
+    "qa_e2e_testing",
+    "qa_smoke_sanity"
+  ],
+  "what_is_it": "Functional testing checks that the product does the right thing for a user or API — features behave as specified. Common flavors include smoke, sanity, and broader functional suites.",
+  "definition_en": "Functional testing checks that the product does the right thing for a user or API — features behave as specified. Common flavors include smoke, sanity, and broader functional suites.",
+  "definition_ro": "Testarea funcțională verifică dacă produsul face ce trebuie pentru un user sau un API — funcțiile se comportă conform specificației. Variante frecvente: smoke, sanity și suite funcționale mai largi.",
+  "remember": [
+    "Smoke tests are a tiny critical path after a build or deploy.",
+    "Sanity tests are a focused check that a change or fix looks right.",
+    "Broader functional suites cover more cases than smoke or sanity.",
+    "Pass/fail is about specified behavior, not load or latency targets."
+  ],
+  "interview_question": "What is the difference between a smoke test and a broader functional test?"
+}

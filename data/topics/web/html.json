@@ -1,0 +1,26 @@
+{
+  "id": "web_html",
+  "title": "HTML",
+  "category": "Web",
+  "difficulty": 1,
+  "estimated_minutes": 10,
+  "prerequisites": [],
+  "related_concepts": [
+    "CSS",
+    "JavaScript Basics"
+  ],
+  "related_topics": [
+    "web_css",
+    "web_javascript"
+  ],
+  "definition_ro": "HTML este limbajul care structurează conținutul unei pagini web — titluri, paragrafe, linkuri, formulare și restul scheletului documentului.",
+  "what_is_it": "HTML is the language that structures web page content — headings, paragraphs, links, forms, and the rest of the document skeleton.",
+  "definition_en": "HTML is the language that structures web page content — headings, paragraphs, links, forms, and the rest of the document skeleton.",
+  "remember": [
+    "Elements nest to build the document tree.",
+    "Browsers parse HTML into a DOM.",
+    "HTML structure is separate from CSS styling and JS behavior.",
+    "Semantic tags help accessibility and machine understanding of content."
+  ],
+  "interview_question": "What is HTML responsible for in a web page?"
+}

@@ -1,0 +1,28 @@
+{
+  "id": "databases_primary_key",
+  "title": "Primary Key",
+  "category": "Databases",
+  "difficulty": 1,
+  "estimated_minutes": 10,
+  "prerequisites": [
+    "databases_sql"
+  ],
+  "related_concepts": [
+    "SQL Basics",
+    "Transactions"
+  ],
+  "related_topics": [
+    "databases_sql",
+    "databases_transactions"
+  ],
+  "definition_ro": "Cheia primară este o coloană (sau un set de coloane) care identifică unic fiecare rând dintr-un tabel — fără duplicate și fără valori nule în acea cheie.",
+  "what_is_it": "A primary key is a column (or set of columns) that uniquely identifies each row in a table — no duplicates, no nulls in that key.",
+  "definition_en": "A primary key is a column (or set of columns) that uniquely identifies each row in a table — no duplicates, no nulls in that key.",
+  "remember": [
+    "Primary key values must be unique and not null.",
+    "Other tables often reference it, or another unique key, via foreign keys.",
+    "Good keys are stable identifiers for rows.",
+    "Surrogate keys (IDs) often beat natural keys that can change."
+  ],
+  "interview_question": "What is a primary key, and why is it good practice on most tables?"
+}

@@ -1,0 +1,32 @@
+{
+  "id": "telecom_latency",
+  "title": "Latency",
+  "category": "Telecom",
+  "difficulty": 1,
+  "estimated_minutes": 10,
+  "prerequisites": [
+    "networking_network"
+  ],
+  "related_concepts": [
+    "Bandwidth",
+    "Network",
+    "5G",
+    "TCP and UDP"
+  ],
+  "related_topics": [
+    "telecom_bandwidth",
+    "networking_network",
+    "telecom_5g",
+    "networking_tcp_udp"
+  ],
+  "definition_ro": "Latența este cât durează ca datele să călătorească — întârzierea pe cale. Gândește-te la delay — nu la cât de multe date poți împinge.",
+  "what_is_it": "Latency is how long data takes to travel — delay on the path. Think delay — not how much data you can push.",
+  "definition_en": "Latency is how long data takes to travel — delay on the path. Think delay — not how much data you can push.",
+  "remember": [
+    "Latency is delay; bandwidth is capacity.",
+    "Round-trip time (RTT) is a common way to measure latency.",
+    "High latency hurts interactive apps even with high bandwidth.",
+    "Distance, congestion, and processing all add delay."
+  ],
+  "interview_question": "How is latency different from bandwidth?"
+}

@@ -1,0 +1,30 @@
+{
+  "id": "linux_environment_variables",
+  "title": "Environment Variables",
+  "category": "Linux",
+  "difficulty": 1,
+  "estimated_minutes": 10,
+  "prerequisites": [
+    "linux_shell"
+  ],
+  "related_concepts": [
+    "Shell",
+    "Alias",
+    "Shell Startup Files"
+  ],
+  "related_topics": [
+    "linux_shell",
+    "linux_alias",
+    "linux_bashrc"
+  ],
+  "definition_ro": "Variabilele de mediu sunt valori numite (precum `PATH` sau `HOME`) pe care shell-ul le transmite programelor pe care le pornește. Un proces copil primește mediul părintelui, dacă acesta nu îl modifică.",
+  "what_is_it": "Environment variables are named values (like `PATH` or `HOME`) that a shell passes to the programs it starts. A child process inherits its parent's environment unless it changes it.",
+  "definition_en": "Environment variables are named values (like `PATH` or `HOME`) that a shell passes to the programs it starts. A child process inherits its parent's environment unless it changes it.",
+  "remember": [
+    "`export VAR=value` sets a variable and marks it to pass to child processes.",
+    "`PATH` is the list of directories the shell searches to find a command.",
+    "`echo $VAR` (or `printenv`) shows a variable's current value.",
+    "A variable set only in one shell session disappears when that session ends, unless saved in a startup file."
+  ],
+  "interview_question": "What is the difference between a shell variable and an environment variable?"
+}

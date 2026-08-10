@@ -1,0 +1,34 @@
+{
+  "id": "hardware_nic",
+  "title": "NIC (Network Card)",
+  "category": "Hardware",
+  "difficulty": 1,
+  "estimated_minutes": 10,
+  "prerequisites": [
+    "hardware_motherboard"
+  ],
+  "related_concepts": [
+    "Network",
+    "Switch",
+    "IP Address",
+    "LAN, WAN, and WLAN",
+    "Link Bonding"
+  ],
+  "related_topics": [
+    "networking_network",
+    "networking_switch",
+    "networking_ip_address",
+    "networking_lan_wan_wlan",
+    "networking_bonding"
+  ],
+  "definition_ro": "NIC-ul (placa de rețea) este hardware-ul care leagă un calculator la o rețea — de obicei Ethernet, uneori Wi‑Fi sau alte tipuri de legătură.",
+  "what_is_it": "A NIC (network interface card) is the hardware that connects a computer to a network — usually Ethernet, sometimes Wi‑Fi or other link types.",
+  "definition_en": "A NIC (network interface card) is the hardware that connects a computer to a network — usually Ethernet, sometimes Wi‑Fi or other link types.",
+  "remember": [
+    "Each Ethernet NIC has a MAC address used on the local link.",
+    "Link lights and interface state are first checks when connectivity fails.",
+    "Servers may have several NICs for speed, bonding, or separate networks.",
+    "Driver and firmware bugs can look like network outages."
+  ],
+  "interview_question": "What does a NIC do?"
+}

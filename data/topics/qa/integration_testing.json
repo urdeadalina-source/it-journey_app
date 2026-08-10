@@ -1,0 +1,30 @@
+{
+  "id": "qa_integration_testing",
+  "title": "Integration Testing",
+  "category": "QA",
+  "difficulty": 1,
+  "estimated_minutes": 10,
+  "prerequisites": [
+    "qa_test_types"
+  ],
+  "related_concepts": [
+    "Unit Testing",
+    "End to End Testing",
+    "REST API"
+  ],
+  "related_topics": [
+    "qa_unit_testing",
+    "qa_e2e_testing",
+    "api_rest"
+  ],
+  "definition_ro": "Testele de integrare verifică dacă mai multe părți lucrează împreună — module, servicii sau o aplicație plus o bază de date reală/de test — nu doar o funcție izolată.",
+  "what_is_it": "Integration tests check that several parts work together — modules, services, or an app plus a real/test database — not only one function in isolation.",
+  "definition_en": "Integration tests check that several parts work together — modules, services, or an app plus a real/test database — not only one function in isolation.",
+  "remember": [
+    "They catch interface and wiring mistakes unit tests miss.",
+    "They are usually slower and heavier than unit tests.",
+    "Scope should still be intentional, not the entire product.",
+    "Test doubles vs real dependencies change which bugs you can see."
+  ],
+  "interview_question": "How do integration tests differ from unit tests?"
+}

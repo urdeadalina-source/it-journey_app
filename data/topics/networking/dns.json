@@ -1,0 +1,35 @@
+{
+  "id": "networking_dns",
+  "title": "DNS",
+  "category": "Networking",
+  "difficulty": 1,
+  "estimated_minutes": 10,
+  "prerequisites": [
+    "networking_ip_address"
+  ],
+  "related_concepts": [
+    "Network Protocols",
+    "DHCP",
+    "IP Address",
+    "HTTPS",
+    "DNS for Web"
+  ],
+  "related_topics": [
+    "networking_protocols",
+    "networking_dhcp",
+    "networking_ip_address",
+    "security_https",
+    "web_dns"
+  ],
+  "definition_ro": "DNS traduce nume precum google.com în adrese IP la care se conectează calculatoarele.",
+  "what_is_it": "DNS translates names like google.com into IP addresses computers connect to.",
+  "definition_en": "DNS translates names like google.com into IP addresses computers connect to.",
+  "remember": [
+    "Clients query resolvers; authoritative servers hold the records.",
+    "Wrong DNS breaks name-based connectivity even if IP routing works.",
+    "Caching shortens lookups but can delay seeing record changes.",
+    "`dig` or `nslookup` query DNS records from the command line."
+  ],
+  "interview_question": "What is DNS?",
+  "analogy": "Like phone contacts: names translated into numbers you can dial."
+}

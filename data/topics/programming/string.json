@@ -1,0 +1,30 @@
+{
+  "id": "programming_string",
+  "title": "String",
+  "category": "Programming",
+  "difficulty": 1,
+  "estimated_minutes": 10,
+  "prerequisites": [
+    "programming_software"
+  ],
+  "related_concepts": [
+    "List",
+    "Dictionary",
+    "JSON"
+  ],
+  "related_topics": [
+    "programming_list",
+    "programming_dictionary",
+    "api_json"
+  ],
+  "definition_ro": "Un string este text — o secvență de caractere. Majoritatea limbajelor tratează stringurile ca imutabile (fiecare modificare creează un string nou) și oferă metode pentru căutare, împărțire și formatare.",
+  "what_is_it": "A string is text data — a sequence of characters. Most languages treat strings as immutable (each change makes a new string) and provide methods to search, split, and format them.",
+  "definition_en": "A string is text data — a sequence of characters. Most languages treat strings as immutable (each change makes a new string) and provide methods to search, split, and format them.",
+  "remember": [
+    "Strings are usually immutable — `\"ab\" + \"c\"` returns a new string `\"abc\"`; the originals stay unchanged.",
+    "Encoding (like UTF-8) decides how characters map to bytes; mismatches cause garbled text.",
+    "Splitting and joining strings is a common way to move between text and lists.",
+    "Comparing strings for equality checks content, not memory location."
+  ],
+  "interview_question": "Why does string encoding matter when reading data from a file or network?"
+}

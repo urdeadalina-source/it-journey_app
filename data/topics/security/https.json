@@ -1,0 +1,36 @@
+{
+  "id": "security_https",
+  "title": "HTTPS",
+  "category": "Security",
+  "difficulty": 1,
+  "estimated_minutes": 10,
+  "prerequisites": [
+    "security_tls"
+  ],
+  "related_concepts": [
+    "Network Protocols",
+    "HTTP",
+    "TLS",
+    "Certificates",
+    "HTTP Methods",
+    "HTTP Cookies"
+  ],
+  "related_topics": [
+    "networking_protocols",
+    "networking_http",
+    "security_tls",
+    "security_certificates",
+    "api_http_methods",
+    "web_cookies"
+  ],
+  "definition_ro": "HTTPS este HTTP peste TLS — cereri web obișnuite, pe un transport criptat cu autentificarea serverului și, opțional, a clientului.",
+  "what_is_it": "HTTPS is HTTP over TLS — normal web requests inside encrypted transport with server authentication and optional client authentication.",
+  "definition_en": "HTTPS is HTTP over TLS — normal web requests inside encrypted transport with server authentication and optional client authentication.",
+  "remember": [
+    "It protects confidentiality and integrity of HTTP messages in transit.",
+    "Certificate validation is part of trusting the site.",
+    "HTTPS does not by itself fix XSS or bad auth logic.",
+    "Mixed content (HTTPS page loading HTTP assets) weakens the protection."
+  ],
+  "interview_question": "What is the difference between HTTP and HTTPS?"
+}

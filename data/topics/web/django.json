@@ -1,0 +1,30 @@
+{
+  "id": "web_django",
+  "title": "Django",
+  "category": "Web",
+  "difficulty": 2,
+  "estimated_minutes": 10,
+  "prerequisites": [
+    "web_flask"
+  ],
+  "related_concepts": [
+    "Flask",
+    "Python",
+    "Databases"
+  ],
+  "related_topics": [
+    "web_flask",
+    "web_python",
+    "databases_overview"
+  ],
+  "definition_ro": "Django este un framework web Python complet: include routing, un ORM (object-relational mapper) pentru baza de date, un panou de administrare și autentificare, deci scrii mai puțin cod repetitiv decât cu un microframework.",
+  "what_is_it": "Django is a full-featured Python web framework: it bundles routing, an ORM (object-relational mapper) for the database, an admin panel, and authentication, so you write less boilerplate than with a microframework.",
+  "definition_en": "Django is a full-featured Python web framework: it bundles routing, an ORM (object-relational mapper) for the database, an admin panel, and authentication, so you write less boilerplate than with a microframework.",
+  "remember": [
+    "Django's ORM lets you query the database using Python classes instead of raw SQL.",
+    "It follows convention over configuration — batteries-included, opinionated project structure.",
+    "The built-in admin panel generates a UI to manage your data models with little extra code.",
+    "Choosing Django vs Flask is a trade-off between built-in structure and flexibility."
+  ],
+  "interview_question": "What does Django give you out of the box that Flask does not?"
+}

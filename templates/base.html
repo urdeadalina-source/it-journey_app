@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{% block title %}IT Journey{% endblock %}</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='app.css') }}">
+</head>
+<body>
+  <aside>
+    <div class="brand-row"><div class="brand">IT Journey</div><button class="theme-toggle" type="button" aria-label="Toggle light or dark mode">◐</button></div>
+    <nav><a href="{{ url_for('home') }}">Home</a><a href="{{ url_for('search') }}">Search</a></nav>
+  </aside>
+  <main>{% block content %}{% endblock %}</main>
+  <script>
+    const savedTheme = localStorage.getItem("it-journey-theme");
+    if (savedTheme === "light") document.body.classList.add("light");
+    document.querySelector(".theme-toggle").addEventListener("click", () => {
+      document.body.classList.toggle("light");
+      localStorage.setItem("it-journey-theme", document.body.classList.contains("light") ? "light" : "dark");
+    });
+  </script>
+</body>
+</html>

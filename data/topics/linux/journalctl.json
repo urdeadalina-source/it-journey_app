@@ -1,0 +1,30 @@
+{
+  "id": "linux_journalctl",
+  "title": "Logs journalctl",
+  "category": "Linux",
+  "difficulty": 2,
+  "estimated_minutes": 10,
+  "prerequisites": [
+    "linux_systemd"
+  ],
+  "related_concepts": [
+    "systemd",
+    "Logs",
+    "Troubleshooting Basics"
+  ],
+  "related_topics": [
+    "linux_systemd",
+    "monitoring_logs",
+    "qa_troubleshooting"
+  ],
+  "definition_ro": "`journalctl` interoghează jurnalul systemd — logul structurat cules de la kernel, servicii și alte surse de journal.",
+  "what_is_it": "`journalctl` queries the systemd journal — the structured log collected from the kernel, services, and other journal sources.",
+  "definition_en": "`journalctl` queries the systemd journal — the structured log collected from the kernel, services, and other journal sources.",
+  "remember": [
+    "Filter with `journalctl -u <unit>` plus time or priority flags.",
+    "Persistent vs volatile storage depends on journal configuration.",
+    "Follow live output with `journalctl -f` while you reproduce a failure.",
+    "On systemd hosts, start service failure investigation in the journal."
+  ],
+  "interview_question": "What is journalctl for?"
+}

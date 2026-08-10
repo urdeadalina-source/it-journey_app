@@ -1,0 +1,30 @@
+{
+  "id": "networking_osi_layer_5_session",
+  "title": "OSI Layer 5 Session",
+  "category": "Networking",
+  "difficulty": 2,
+  "estimated_minutes": 10,
+  "prerequisites": [
+    "networking_osi_model",
+    "networking_osi_layer_4_transport"
+  ],
+  "related_concepts": [
+    "OSI Model",
+    "OSI Layer 4 Transport",
+    "OSI Layer 6 Presentation"
+  ],
+  "related_topics": [
+    "networking_osi_model",
+    "networking_osi_layer_4_transport",
+    "networking_osi_layer_6_presentation"
+  ],
+  "what_is_it": "OSI Layer 5 (Session) is about managing a conversation between applications — starting, coordinating, and ending a session. In modern stacks this role is often folded into the app or higher protocols.",
+  "definition_en": "OSI Layer 5 (Session) is about managing a conversation between applications — starting, coordinating, and ending a session. In modern stacks this role is often folded into the app or higher protocols.",
+  "definition_ro": "OSI Layer 5 (Session) ține de gestionarea unei conversații între aplicații — pornire, coordonare și încheierea sesiunii. În stivele moderne acest rol e adesea preluat de aplicație sau de protocoalele de sus.",
+  "remember": [
+    "Real TCP/IP stacks do not always keep a clean separate Layer 5.",
+    "Many 'session' behaviors live in the application protocol instead.",
+    "Use the name as vocabulary, not as a strict box in every packet capture."
+  ],
+  "interview_question": "What is OSI Layer 5 (Session) supposed to handle?"
+}

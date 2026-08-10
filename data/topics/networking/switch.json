@@ -1,0 +1,31 @@
+{
+  "id": "networking_switch",
+  "title": "Switch",
+  "category": "Networking",
+  "difficulty": 1,
+  "estimated_minutes": 10,
+  "prerequisites": [
+    "networking_network",
+    "networking_osi_model"
+  ],
+  "related_concepts": [
+    "Router",
+    "OSI Model",
+    "NIC"
+  ],
+  "related_topics": [
+    "networking_router",
+    "networking_osi_model",
+    "hardware_nic"
+  ],
+  "definition_ro": "Un switch leagă dispozitive într-o rețea locală și înaintează cadrele (frames) spre portul potrivit, pe baza adreselor MAC (în LAN-urile Ethernet obișnuite).",
+  "what_is_it": "A switch connects devices on a local network and forwards frames toward the right port using MAC addresses (in common Ethernet LANs).",
+  "definition_en": "A switch connects devices on a local network and forwards frames toward the right port using MAC addresses (in common Ethernet LANs).",
+  "remember": [
+    "Learning MAC-to-port mappings guides forwarding.",
+    "A pure Layer 2 switch does not route between IP networks.",
+    "Layer 3 switches can also route, but switching alone is not IP routing.",
+    "Unknown destinations are flooded until the MAC table learns the port."
+  ],
+  "interview_question": "What does an Ethernet switch do?"
+}

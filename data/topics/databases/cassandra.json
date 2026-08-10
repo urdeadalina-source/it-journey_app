@@ -1,0 +1,34 @@
+{
+  "id": "databases_cassandra",
+  "title": "Cassandra",
+  "category": "Databases",
+  "difficulty": 3,
+  "estimated_minutes": 10,
+  "prerequisites": [
+    "databases_nosql"
+  ],
+  "related_concepts": [
+    "Databases",
+    "NoSQL",
+    "MongoDB",
+    "Redis",
+    "Microservices"
+  ],
+  "related_topics": [
+    "databases_overview",
+    "databases_nosql",
+    "databases_mongodb",
+    "databases_redis",
+    "devops_microservices"
+  ],
+  "definition_ro": "Cassandra este o bază NoSQL distribuită, de tip wide-column. Împrăștie datele pe multe noduri și este construită pentru scrieri multe și scalare orizontală, cu consistență reglabilă.",
+  "what_is_it": "Cassandra is a distributed wide-column NoSQL database. It spreads data across many nodes and is built for high write throughput and horizontal scale with tunable consistency.",
+  "definition_en": "Cassandra is a distributed wide-column NoSQL database. It spreads data across many nodes and is built for high write throughput and horizontal scale with tunable consistency.",
+  "remember": [
+    "Data modeling follows query patterns, not classic SQL joins.",
+    "Consistency level sets how many replicas must respond to a read or acknowledge a write.",
+    "Operators often use `cqlsh` to run CQL (Cassandra Query Language).",
+    "Horizontal scale assumes careful partition keys — hot partitions hurt."
+  ],
+  "interview_question": "What is Cassandra good at, and what kind of problem is it built for?"
+}

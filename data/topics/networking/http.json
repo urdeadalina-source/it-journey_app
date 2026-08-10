@@ -1,0 +1,34 @@
+{
+  "id": "networking_http",
+  "title": "HTTP",
+  "category": "Networking",
+  "difficulty": 1,
+  "estimated_minutes": 10,
+  "prerequisites": [
+    "networking_protocols"
+  ],
+  "related_concepts": [
+    "Network Protocols",
+    "HTTPS",
+    "HTTP Methods",
+    "DNS",
+    "TCP and UDP"
+  ],
+  "related_topics": [
+    "networking_protocols",
+    "security_https",
+    "api_http_methods",
+    "networking_dns",
+    "networking_tcp_udp"
+  ],
+  "definition_ro": "HTTP este protocolul de cerere/răspuns pe care îl folosesc browserele și API-urile web: clientul cere o resursă, serverul răspunde cu un status și un corp.",
+  "what_is_it": "HTTP is the request/response protocol browsers and web APIs use: the client asks for a resource, the server answers with a status and a body.",
+  "definition_en": "HTTP is the request/response protocol browsers and web APIs use: the client asks for a resource, the server answers with a status and a body.",
+  "remember": [
+    "A request has a method, URL/path, headers, and optional body.",
+    "A response has a status code, headers, and optional body.",
+    "Plain HTTP is not encrypted; HTTPS adds TLS.",
+    "`curl -I` is a quick way to inspect response headers."
+  ],
+  "interview_question": "What is HTTP, and what are the main parts of a request and response?"
+}

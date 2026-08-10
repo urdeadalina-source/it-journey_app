@@ -1,0 +1,30 @@
+{
+  "id": "networking_load_balancer",
+  "title": "Load Balancer",
+  "category": "Networking",
+  "difficulty": 2,
+  "estimated_minutes": 10,
+  "prerequisites": [
+    "networking_ip_address"
+  ],
+  "related_concepts": [
+    "DNS",
+    "Kubernetes",
+    "API Gateway"
+  ],
+  "related_topics": [
+    "networking_dns",
+    "devops_kubernetes",
+    "api_gateway"
+  ],
+  "definition_ro": "Un load balancer stă în fața mai multor servere backend și împarte cererile primite, ca un singur server să nu fie copleșit.",
+  "what_is_it": "A load balancer sits in front of multiple backend servers and spreads incoming requests so one box is not overwhelmed.",
+  "definition_en": "A load balancer sits in front of multiple backend servers and spreads incoming requests so one box is not overwhelmed.",
+  "remember": [
+    "Health checks decide which backends receive traffic.",
+    "Balancing can be at L4 (connections) or L7 (HTTP content).",
+    "Clients usually hit one virtual IP or name in front of the pool.",
+    "Failed health checks remove a backend without taking the front door down."
+  ],
+  "interview_question": "Why use a load balancer?"
+}

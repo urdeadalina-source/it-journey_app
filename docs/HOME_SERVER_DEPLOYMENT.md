@@ -1,0 +1,86 @@
+# Public anonymous deployment
+
+The public version runs `app.py` (Flask) — the same entry point used for local
+development. It does not use accounts, profiles, personal notes, progress
+tracking, SQLite, or external services.
+
+## Before deployment
+
+On the home server, clone the private repository and run:
+
+```bash
+bash scripts/server-preflight.sh
+```
+
+Confirm all of the following before making the app public:
+
+- The server has current OS security updates.
+- SSH uses keys and root SSH login is disabled.
+- A firewall is enabled.
+- Docker and Docker Compose are installed.
+- The server has enough disk space and memory.
+- You control the router or have selected a tunnel provider if the ISP uses
+  CGNAT.
+
+Do not forward router ports or publish Flask directly.
+
+## Build and local network test
+
+```bash
+docker compose build
+IT_JOURNEY_PUBLIC_PORT=8503 docker compose up -d
+```
+
+Open `http://<server-local-ip>:8503` from a device on the home network. Then
+stop the test container:
+
+```bash
+docker compose down
+```
+
+## Public exposure
+
+Use a reverse proxy such as Caddy with HTTPS. Copy
+`deploy/Caddyfile.example` to the server only after choosing a domain, replace
+`IT_JOURNEY_DOMAIN`, and set that domain as an environment variable for Caddy.
+
+The Docker Compose file publishes Flask only to `127.0.0.1:5000`. Caddy is
+the only service that may accept public HTTPS traffic.
+
+Never expose these paths or services:
+
+- Docker socket or Docker API
+- SSH to the internet without key-only access and firewall rules
+- `.git/`, `.venv/`, `.env`, backups, logs, or `data/`
+- Flask directly on port 5000
+
+## Operation and rollback
+
+Start the public container:
+
+```bash
+docker compose up -d
+```
+
+Inspect its status and logs:
+
+```bash
+docker compose ps
+docker compose logs --tail=100
+```
+
+Stop it immediately if needed:
+
+```bash
+docker compose down
+```
+
+To roll back after pulling a bad Git revision, check out the last known good
+commit, rebuild, and restart:
+
+```bash
+git log --oneline
+git checkout <known-good-commit>
+docker compose build
+docker compose up -d
+```

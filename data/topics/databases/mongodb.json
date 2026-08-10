@@ -1,0 +1,32 @@
+{
+  "id": "databases_mongodb",
+  "title": "MongoDB",
+  "category": "Databases",
+  "difficulty": 2,
+  "estimated_minutes": 10,
+  "prerequisites": [
+    "databases_nosql"
+  ],
+  "related_concepts": [
+    "Databases",
+    "NoSQL",
+    "Redis",
+    "Cassandra"
+  ],
+  "related_topics": [
+    "databases_overview",
+    "databases_nosql",
+    "databases_redis",
+    "databases_cassandra"
+  ],
+  "definition_ro": "MongoDB este o bază NoSQL de tip document. Stochează date ca documente BSON (JSON-like) în colecții, nu ca rânduri fixe în tabele relaționale.",
+  "what_is_it": "MongoDB is a document-oriented NoSQL database. It stores data as BSON documents (JSON-like) in collections, not as fixed rows in relational tables.",
+  "definition_en": "MongoDB is a document-oriented NoSQL database. It stores data as BSON documents (JSON-like) in collections, not as fixed rows in relational tables.",
+  "remember": [
+    "Flexible document shape fits evolving fields better than rigid tables.",
+    "Query by document fields and indexes — not classic SQL joins as the main model.",
+    "Explore with the `mongosh` shell when you have a running instance.",
+    "Nested documents and arrays are first-class; over-nesting still hurts queries."
+  ],
+  "interview_question": "What data model does MongoDB use, and how does that differ from a relational table?"
+}

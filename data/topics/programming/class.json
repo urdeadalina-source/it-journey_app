@@ -1,0 +1,30 @@
+{
+  "id": "programming_class",
+  "title": "Class",
+  "category": "Programming",
+  "difficulty": 2,
+  "estimated_minutes": 10,
+  "prerequisites": [
+    "programming_function"
+  ],
+  "related_concepts": [
+    "Object",
+    "Function",
+    "Library"
+  ],
+  "related_topics": [
+    "programming_object",
+    "programming_function",
+    "programming_library"
+  ],
+  "definition_ro": "O clasă este un șablon care grupează date (atribute) și comportament (metode) împreună. Crearea unui obiect dintr-o clasă se numește instanțiere — fiecare obiect primește propria copie a datelor.",
+  "what_is_it": "A class is a blueprint that bundles data (attributes) and behavior (methods) together. Creating an object from a class is called instantiation — each object gets its own copy of the data.",
+  "definition_en": "A class is a blueprint that bundles data (attributes) and behavior (methods) together. Creating an object from a class is called instantiation — each object gets its own copy of the data.",
+  "remember": [
+    "A class is the blueprint (`class Car:`); an object is one instance made from it (`Car()`).",
+    "Methods are functions defined inside a class that act on that object's data (`car.start()`).",
+    "Inheritance lets a class reuse and extend another class's behavior.",
+    "Classes group related data and logic instead of scattering both."
+  ],
+  "interview_question": "What is the difference between a class and an object?"
+}

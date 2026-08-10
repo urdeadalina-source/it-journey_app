@@ -1,0 +1,30 @@
+{
+  "id": "linux_memory",
+  "title": "Memory and Swap",
+  "category": "Linux",
+  "difficulty": 2,
+  "estimated_minutes": 10,
+  "prerequisites": [
+    "linux_processes"
+  ],
+  "related_concepts": [
+    "Processes",
+    "RAM",
+    "Disk and Mounts"
+  ],
+  "related_topics": [
+    "linux_processes",
+    "hardware_ram",
+    "linux_disk"
+  ],
+  "what_is_it": "Linux memory management uses RAM for active work and may also use swap space on disk for anonymous pages. Commands like `free` show how much memory is used, available, and swapped.",
+  "definition_en": "Linux memory management uses RAM for active work and may also use swap space on disk for anonymous pages. Commands like `free` show how much memory is used, available, and swapped.",
+  "definition_ro": "Gestionarea memoriei pe Linux folosește RAM-ul pentru lucrul activ și poate folosi și spațiu swap pe disc pentru pagini anonime. Comenzi precum `free` arată câtă memorie e folosită, disponibilă și în swap.",
+  "remember": [
+    "RAM holds running programs and hot data; it is much faster than disk.",
+    "Swap is disk-backed virtual memory — slower than RAM; heavy swap can thrash the machine.",
+    "`free` summarizes used and available memory (and swap) on the host.",
+    "Under extreme pressure the OOM killer may still stop processes — swap is not a guarantee."
+  ],
+  "interview_question": "What is swap memory used for on Linux?"
+}

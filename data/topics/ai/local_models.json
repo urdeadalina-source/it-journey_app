@@ -1,0 +1,30 @@
+{
+  "id": "ai_local_models",
+  "title": "Local Models",
+  "category": "AI",
+  "difficulty": 2,
+  "estimated_minutes": 10,
+  "prerequisites": [
+    "ai_llm"
+  ],
+  "related_concepts": [
+    "Large Language Model",
+    "Fine-tuning",
+    "Tokens"
+  ],
+  "related_topics": [
+    "ai_llm",
+    "ai_fine_tuning",
+    "ai_tokens"
+  ],
+  "definition_ro": "Un model local este un LLM care rulează pe mașina ta sau pe un server privat, nu prin API-ul unui furnizor aflat la distanță.",
+  "what_is_it": "A local model is an LLM that runs on your own machine or private server instead of a remote vendor API.",
+  "definition_en": "A local model is an LLM that runs on your own machine or private server instead of a remote vendor API.",
+  "remember": [
+    "They trade convenience for privacy, more cost control, and offline options.",
+    "Hardware limits model size and speed.",
+    "Local does not automatically mean more accurate.",
+    "You own patching, access control, and operational uptime."
+  ],
+  "interview_question": "Why run a model locally instead of calling a public API?"
+}

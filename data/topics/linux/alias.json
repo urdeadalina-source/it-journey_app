@@ -1,0 +1,30 @@
+{
+  "id": "linux_alias",
+  "title": "Alias",
+  "category": "Linux",
+  "difficulty": 1,
+  "estimated_minutes": 10,
+  "prerequisites": [
+    "linux_shell"
+  ],
+  "related_concepts": [
+    "Shell",
+    "Shell Startup Files",
+    "Environment Variables"
+  ],
+  "related_topics": [
+    "linux_shell",
+    "linux_bashrc",
+    "linux_environment_variables"
+  ],
+  "definition_ro": "Un alias este un nume prescurtat pentru o comandă mai lungă, definit cu `alias nume='comanda'`. Există doar în shell-ul curent, dacă nu este salvat într-un fișier de startup precum `.bashrc`.",
+  "what_is_it": "An alias is a shortcut name for a longer command, defined with `alias name='command'`. It exists only in the current shell unless saved in a startup file like `.bashrc`.",
+  "definition_en": "An alias is a shortcut name for a longer command, defined with `alias name='command'`. It exists only in the current shell unless saved in a startup file like `.bashrc`.",
+  "remember": [
+    "`alias ll='ls -la'` makes `ll` run that exact command.",
+    "Aliases are shell-only — scripts run by a different interpreter will not see them.",
+    "An alias can shadow a real command name, which can surprise you when copying commands elsewhere.",
+    "`unalias name` removes it for the current session."
+  ],
+  "interview_question": "Why might a command work when you type it interactively but fail inside a script?"
+}

@@ -1,0 +1,30 @@
+{
+  "id": "monitoring_prometheus",
+  "title": "Prometheus",
+  "category": "Monitoring",
+  "difficulty": 2,
+  "estimated_minutes": 10,
+  "prerequisites": [
+    "monitoring_metrics"
+  ],
+  "related_concepts": [
+    "Grafana",
+    "Metrics",
+    "Kubernetes"
+  ],
+  "related_topics": [
+    "monitoring_grafana",
+    "monitoring_metrics",
+    "devops_kubernetes"
+  ],
+  "definition_ro": "Prometheus este un sistem open-source de monitorizare care colectează (scrape) metrici, le stochează ca serii temporale și evaluează reguli de alertă.",
+  "what_is_it": "Prometheus is an open-source monitoring system that scrapes metrics, stores them as time series, and evaluates alert rules.",
+  "definition_en": "Prometheus is an open-source monitoring system that scrapes metrics, stores them as time series, and evaluates alert rules.",
+  "remember": [
+    "PromQL queries those time series.",
+    "Alert rules evaluate conditions on the metrics.",
+    "Pull-based scrape of targets is the common model.",
+    "Exporters expose metrics from systems that do not speak Prometheus natively."
+  ],
+  "interview_question": "What does Prometheus do?"
+}

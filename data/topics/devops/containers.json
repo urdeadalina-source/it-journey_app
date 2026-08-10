@@ -1,0 +1,30 @@
+{
+  "id": "devops_containers",
+  "title": "Containers",
+  "category": "DevOps",
+  "difficulty": 1,
+  "estimated_minutes": 10,
+  "prerequisites": [
+    "cloud_virtual_machine"
+  ],
+  "related_concepts": [
+    "Docker",
+    "Kubernetes",
+    "Virtual Machine"
+  ],
+  "related_topics": [
+    "devops_docker",
+    "devops_kubernetes",
+    "cloud_virtual_machine"
+  ],
+  "definition_ro": "Un container împachetează o aplicație cu dependențele ei, ca să ruleze la fel pe mașini diferite — mai ușor decât să trimiți câte o mașină virtuală întreagă pentru fiecare aplicație.",
+  "what_is_it": "A container packages an app with its dependencies so it runs the same way across machines — lighter than shipping a full virtual machine for every app.",
+  "definition_en": "A container packages an app with its dependencies so it runs the same way across machines — lighter than shipping a full virtual machine for every app.",
+  "remember": [
+    "They share the host kernel; they are not full VMs.",
+    "Images are the packaged filesystem and config; containers are running instances.",
+    "Isolation is strong for many cases, weaker than VMs for some threats.",
+    "You can run many containers on one host with far less overhead than one VM per app."
+  ],
+  "interview_question": "How is a container different from a virtual machine?"
+}

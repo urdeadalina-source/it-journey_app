@@ -1,0 +1,28 @@
+{
+  "id": "git_conflict",
+  "title": "Git Conflict",
+  "category": "Git",
+  "difficulty": 2,
+  "estimated_minutes": 10,
+  "prerequisites": [
+    "git_branch_merge"
+  ],
+  "related_concepts": [
+    "Branch and Merge",
+    "Pull Request"
+  ],
+  "related_topics": [
+    "git_branch_merge",
+    "git_pull_request"
+  ],
+  "definition_ro": "Un conflict de merge apare când git nu poate combina automat două editări în același loc și are nevoie de o decizie umană.",
+  "what_is_it": "A merge conflict happens when git cannot automatically combine two edits to the same place and needs a human decision.",
+  "definition_en": "A merge conflict happens when git cannot automatically combine two edits to the same place and needs a human decision.",
+  "remember": [
+    "Humans choose the correct combined result.",
+    "Conflicts are about competing edits, not a broken git install.",
+    "Smaller commits and frequent integration reduce conflict pain.",
+    "Resolve in the working tree, then stage and complete the merge/rebase."
+  ],
+  "interview_question": "What is a merge conflict, and how do you resolve it?"
+}

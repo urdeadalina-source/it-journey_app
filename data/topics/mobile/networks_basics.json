@@ -1,0 +1,34 @@
+{
+  "id": "mobile_networks_basics",
+  "title": "Mobile Networks Basics",
+  "category": "Mobile",
+  "difficulty": 1,
+  "estimated_minutes": 10,
+  "prerequisites": [
+    "telecom_radio"
+  ],
+  "related_concepts": [
+    "Radio",
+    "Cell Towers",
+    "APN",
+    "4G",
+    "Push Notifications"
+  ],
+  "related_topics": [
+    "telecom_radio",
+    "telecom_cell_towers",
+    "telecom_apn",
+    "telecom_4g",
+    "mobile_push"
+  ],
+  "definition_ro": "Rețelele mobile leagă telefoanele de un operator prin celule radio, apoi de un nucleu de rețea care oferă identitate, mobilitate și servicii precum date și voce.",
+  "what_is_it": "Mobile networks connect phones to an operator over radio cells, then into a core network that provides identity, mobility, and services like data and voice.",
+  "definition_en": "Mobile networks connect phones to an operator over radio cells, then into a core network that provides identity, mobility, and services like data and voice.",
+  "remember": [
+    "The core handles identity, mobility, and service connectivity.",
+    "Coverage and capacity depend on radio sites and spectrum.",
+    "SIM/subscription identity is required to use the network.",
+    "Handover keeps sessions alive as the phone moves between cells."
+  ],
+  "interview_question": "What are the main parts of a mobile network path from phone to service?"
+}

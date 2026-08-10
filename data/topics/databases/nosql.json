@@ -1,0 +1,34 @@
+{
+  "id": "databases_nosql",
+  "title": "NoSQL",
+  "category": "Databases",
+  "difficulty": 2,
+  "estimated_minutes": 10,
+  "prerequisites": [
+    "databases_sql"
+  ],
+  "related_concepts": [
+    "Databases",
+    "MongoDB",
+    "Redis",
+    "Cassandra",
+    "SQL Basics"
+  ],
+  "related_topics": [
+    "databases_overview",
+    "databases_mongodb",
+    "databases_redis",
+    "databases_cassandra",
+    "databases_sql"
+  ],
+  "definition_ro": "NoSQL este o etichetă largă pentru baze care nu folosesc ca model principal tabelele SQL relaționale. Familii des întâlnite: documente (MongoDB), key-value (Redis), wide-column (Cassandra).",
+  "what_is_it": "NoSQL is a broad label for databases that do not use relational SQL tables as their main model. Common families: documents (MongoDB), key-value (Redis), wide-column (Cassandra).",
+  "definition_en": "NoSQL is a broad label for databases that do not use relational SQL tables as their main model. Common families: documents (MongoDB), key-value (Redis), wide-column (Cassandra).",
+  "remember": [
+    "Document: MongoDB; key-value: Redis; wide-column: Cassandra.",
+    "Choose based on access patterns and consistency needs.",
+    "NoSQL does not automatically mean 'no schema thinking'.",
+    "Many NoSQL systems favor simpler consistency models for scale and flexibility; some also support multi-document transactions."
+  ],
+  "interview_question": "What does NoSQL mean, and name one example from two different NoSQL families?"
+}

@@ -1,0 +1,30 @@
+{
+  "id": "ai_embeddings",
+  "title": "Embeddings",
+  "category": "AI",
+  "difficulty": 2,
+  "estimated_minutes": 10,
+  "prerequisites": [
+    "ai_llm"
+  ],
+  "related_concepts": [
+    "RAG",
+    "Large Language Model",
+    "Tokens"
+  ],
+  "related_topics": [
+    "ai_rag",
+    "ai_llm",
+    "ai_tokens"
+  ],
+  "definition_ro": "Embeddings transformă textul într-o listă de numere (un vector), astfel încât sensurile similare să fie apropiate. Așa funcționează căutarea semantică.",
+  "what_is_it": "Embeddings turn text into a list of numbers (a vector) so similar meanings sit close together. That is what powers semantic search.",
+  "definition_en": "Embeddings turn text into a list of numbers (a vector) so similar meanings sit close together. That is what powers semantic search.",
+  "remember": [
+    "Similar texts land near each other in vector space.",
+    "Semantic search uses distance between embeddings, not only keywords.",
+    "Embeddings enable clustering, ranking, and RAG retrieval.",
+    "Embedding model choice changes what 'similar' means."
+  ],
+  "interview_question": "What are embeddings used for, and how do they differ from exact keyword matching?"
+}

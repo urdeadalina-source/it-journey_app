@@ -1,0 +1,30 @@
+{
+  "id": "linux_vim",
+  "title": "Vim",
+  "category": "Linux",
+  "difficulty": 2,
+  "estimated_minutes": 10,
+  "prerequisites": [
+    "linux_essential_commands"
+  ],
+  "related_concepts": [
+    "Essential Commands",
+    "Shell",
+    "grep"
+  ],
+  "related_topics": [
+    "linux_essential_commands",
+    "linux_shell",
+    "linux_grep"
+  ],
+  "definition_ro": "Vim este un editor de text modal în terminal: are moduri separate pentru navigare/comenzi (normal), scrierea textului (insert) și selecție (visual), deci majoritatea tastelor sunt comenzi, nu caractere de tastat.",
+  "what_is_it": "Vim is a modal terminal text editor: separate modes for navigating/commanding (normal), typing text (insert), and selecting (visual), so most keys are commands rather than characters to type.",
+  "definition_en": "Vim is a modal terminal text editor: separate modes for navigating/commanding (normal), typing text (insert), and selecting (visual), so most keys are commands rather than characters to type.",
+  "remember": [
+    "`i` enters insert mode to type; `Esc` returns to normal mode to run commands.",
+    "`:wq` saves and quits; `:q!` quits and discards changes.",
+    "Editing over SSH without a GUI is the main reason it stays useful on servers.",
+    "Muscle memory takes practice — modal editing is unlike typical GUI editors."
+  ],
+  "interview_question": "Why is Vim called a modal editor, and why does that matter?"
+}

@@ -1,0 +1,32 @@
+{
+  "id": "ai_agent",
+  "title": "AI Agent",
+  "category": "AI",
+  "difficulty": 2,
+  "estimated_minutes": 10,
+  "prerequisites": [
+    "ai_llm"
+  ],
+  "related_concepts": [
+    "Large Language Model",
+    "MCP",
+    "RAG",
+    "Hallucination"
+  ],
+  "related_topics": [
+    "ai_llm",
+    "ai_mcp",
+    "ai_rag",
+    "ai_hallucination"
+  ],
+  "definition_ro": "Un agent AI folosește un LLM împreună cu unelte ca să facă treabă pe mai mulți pași — nu doar să discute. Poate căuta, apela API-uri și lua acțiuni. Forme tipice: agenți de coding, agenți de chat cu tool-uri și agenți de ops pe sisteme.",
+  "what_is_it": "An AI agent uses an LLM plus tools to do multi-step work — not only chat. It can search, call APIs, and take actions. Common shapes: coding agents, chat agents with tools, and ops agents that act on systems.",
+  "definition_en": "An AI agent uses an LLM plus tools to do multi-step work — not only chat. It can search, call APIs, and take actions. Common shapes: coding agents, chat agents with tools, and ops agents that act on systems.",
+  "remember": [
+    "Tool choice and step planning are part of the agent design.",
+    "Agents can still hallucinate, so actions need guardrails.",
+    "Failed tool calls and loops are operational failure modes to plan for.",
+    "Chat alone answers; an agent can also act on external systems."
+  ],
+  "interview_question": "How is an AI agent different from a chatbot?"
+}

@@ -1,0 +1,35 @@
+{
+  "id": "networking_tcp_udp",
+  "title": "TCP and UDP",
+  "category": "Networking",
+  "difficulty": 2,
+  "estimated_minutes": 10,
+  "prerequisites": [
+    "networking_osi_model",
+    "networking_ip_address"
+  ],
+  "related_concepts": [
+    "Network Protocols",
+    "OSI Model",
+    "Firewall",
+    "DNS",
+    "netstat"
+  ],
+  "related_topics": [
+    "networking_protocols",
+    "networking_osi_model",
+    "networking_firewall",
+    "networking_dns",
+    "linux_netstat"
+  ],
+  "definition_ro": "TCP și UDP sunt protocoale de transport. TCP oferă un flux ordonat și de încredere, cu conexiune. UDP trimite pachete separate și nu garantează livrarea sau ordinea.",
+  "what_is_it": "TCP and UDP are transport protocols. TCP gives you a reliable, ordered stream with a connection. UDP sends separate packets and does not promise delivery or order.",
+  "definition_en": "TCP and UDP are transport protocols. TCP gives you a reliable, ordered stream with a connection. UDP sends separate packets and does not promise delivery or order.",
+  "remember": [
+    "Ports identify applications on top of IP.",
+    "Choose UDP when low overhead or latency matters more than reliability.",
+    "Firewalls often filter by TCP/UDP port as well as IP.",
+    "TCP uses a handshake and acknowledgements; UDP does not."
+  ],
+  "interview_question": "When would you choose UDP instead of TCP?"
+}
