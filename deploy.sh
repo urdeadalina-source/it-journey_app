@@ -21,14 +21,23 @@ else
   VERSION="$((CURRENT_VERSION + 1))"
 fi
 
-if [ -f .env ]; then
-  set -a
-  # shellcheck disable=SC1091
-  source .env
-  set +a
-  PUBLIC_PORT="${IT_JOURNEY_PUBLIC_PORT:-8004}"
-else
-  echo "Missing .env. Run: cp .env.example .env" >&2
+if [ ! -f .env ]; then
+  if [ ! -f .env.example ]; then
+    echo "Missing .env and .env.example. Cannot create environment file." >&2
+    exit 1
+  fi
+  cp .env.example .env
+  echo "Created .env from .env.example"
+fi
+
+set -a
+# shellcheck disable=SC1091
+source .env
+set +a
+PUBLIC_PORT="${IT_JOURNEY_PUBLIC_PORT:-8004}"
+
+if [ ! -s .env ]; then
+  echo ".env is empty. Check your environment settings before deploy." >&2
   exit 1
 fi
 
