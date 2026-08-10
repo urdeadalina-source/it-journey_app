@@ -13,12 +13,9 @@
       <a href="{{ url_for('home') }}">Home</a>
       <a href="{{ url_for('search') }}">Search</a>
     </nav>
-    {% if feedback_email %}
     <div class="feedback-block">
-      <a href="mailto:{{ feedback_email }}?subject={{ 'IT Journey feedback'|urlencode }}&body={{ 'Suggest a topic or report a mistake:\n\n'|urlencode }}">Suggest a topic / Report a mistake</a>
-      <div class="feedback-fallback">No email app? Write to {{ feedback_email }}</div>
+      <a href="{{ feedback_url }}">Suggest a topic / Report a mistake</a>
     </div>
-    {% endif %}
   </aside>
   <main>{% block content %}{% endblock %}</main>
   <script>

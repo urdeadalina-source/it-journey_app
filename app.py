@@ -14,12 +14,12 @@ from ui.lesson_templates import build_related_chips
 
 app = Flask(__name__)
 
-FEEDBACK_EMAIL = "urdeadalina@gmail.com"
+FEEDBACK_URL = "https://github.com/urdeadalina-source/it-journey_app/issues"
 
 
 @app.context_processor
-def _inject_feedback_email() -> dict:
-    return {"feedback_email": FEEDBACK_EMAIL}
+def _inject_feedback_url() -> dict:
+    return {"feedback_url": FEEDBACK_URL}
 
 
 def _catalog() -> tuple[list[dict], dict[str, dict], dict[str, dict]]:
