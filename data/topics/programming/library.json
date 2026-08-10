@@ -19,9 +19,9 @@
     "linux_package_managers",
     "programming_framework"
   ],
-  "definition_ro": "O bibliotecă (library) este cod reutilizabil — funcții și clase — împachetat astfel încât alte programe să îl poată folosi fără a rescrie acea logică. Un framework (precum Flask sau Django) este un tip special de bibliotecă care controlează și structura generală a aplicației tale.",
-  "what_is_it": "A library is reusable code — functions and classes — packaged so other programs can call it without rewriting that logic. A framework (like Flask or Django) is a special kind of library that also controls the overall structure of your app.",
-  "definition_en": "A library is reusable code — functions and classes — packaged so other programs can call it without rewriting that logic. A framework (like Flask or Django) is a special kind of library that also controls the overall structure of your app.",
+  "definition_ro": "O bibliotecă (library) este cod reutilizabil — funcții și clase — împachetat astfel încât alte programe să îl poată folosi fără a rescrie acea logică. Codul tău rămâne la comandă și apelează biblioteca când are nevoie; un framework (precum Flask sau Django) inversează asta și îți apelează el codul.",
+  "what_is_it": "A library is reusable code — functions and classes — packaged so other programs can call it without rewriting that logic. Your code stays in charge and calls the library when it needs it; a framework (like Flask or Django) inverts that and calls your code instead.",
+  "definition_en": "A library is reusable code — functions and classes — packaged so other programs can call it without rewriting that logic. Your code stays in charge and calls the library when it needs it; a framework (like Flask or Django) inverts that and calls your code instead.",
   "remember": [
     "A library gives you tools you call; a framework calls your code inside its structure.",
     "Package managers (`pip`, `npm`) download and track library versions and dependencies.",

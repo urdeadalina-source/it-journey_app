@@ -13,7 +13,10 @@ python app.py
 
 Browser: http://localhost:5000
 
-## Run with Docker
+The command above uses Flask's development server, which is fine for a quick
+look on your own machine but should not serve real traffic.
+
+## Run with Docker (production)
 
 ```bash
 docker compose build
@@ -21,6 +24,9 @@ docker compose up -d
 ```
 
 Browser: http://localhost:5000 (or `${IT_JOURNEY_PUBLIC_PORT}`, see `.env.example`).
+
+The image serves the app with **gunicorn**, not `flask run` — see the `CMD` in
+`Dockerfile`. Production-only dependencies live in `requirements-prod.txt`.
 
 ## Public / home-server deployment
 

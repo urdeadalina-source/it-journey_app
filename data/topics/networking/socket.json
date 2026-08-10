@@ -19,10 +19,10 @@
   "what_is_it": "A socket is the endpoint of a network communication — an IP address plus a port, which a program uses to send and receive data over TCP or UDP.",
   "definition_en": "A socket is the endpoint of a network communication — an IP address plus a port, which a program uses to send and receive data over TCP or UDP.",
   "remember": [
-    "A socket is identified by IP address + port + protocol (TCP or UDP).",
+    "A listening socket is identified by IP + port + protocol; an established connection is identified by the addresses and ports of both ends.",
     "A server socket listens on a port; a client socket connects out to it.",
     "One process can hold many sockets open at once — typically one per connection.",
     "Closing a socket ends that specific communication channel, not the whole application."
   ],
-  "interview_question": "What three things identify a socket?"
+  "interview_question": "How can a server hold many sockets open on the same port at once?"
 }

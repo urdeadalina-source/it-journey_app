@@ -21,7 +21,7 @@
   "what_is_it": "curl is a command-line tool for sending HTTP (and other protocol) requests — useful for testing an API, downloading a file, or scripting a check without a browser or GUI.",
   "definition_en": "curl is a command-line tool for sending HTTP (and other protocol) requests — useful for testing an API, downloading a file, or scripting a check without a browser or GUI.",
   "remember": [
-    "`-X` sets the method, `-H` adds a header, `-d` sends a body — the default is a GET with no body.",
+    "`-X` sets the method, `-H` adds a header, `-d` sends a body and switches the request to POST unless `-X` overrides it.",
     "`-i` or `-v` shows response headers/status, which a plain browser tab hides.",
     "Being scriptable makes curl useful in shell scripts and CI pipelines, unlike a GUI client.",
     "curl works over more than HTTP (FTP, and others), though APIs are its most common use here."

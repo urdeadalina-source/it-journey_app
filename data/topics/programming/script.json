@@ -22,7 +22,7 @@
   "definition_en": "A script is a short program, usually interpreted line by line, written to automate a task — renaming files, calling an API, deploying a build. It trades some performance for fast iteration.",
   "remember": [
     "Scripts are usually interpreted, not compiled ahead of time.",
-    "A shebang line (`#!/usr/bin/env python3`) tells the shell which interpreter to use.",
+    "A shebang line (`#!/usr/bin/env python3`) tells the system which interpreter to run the file with.",
     "Good scripts are idempotent — running them twice does not break things.",
     "Automation and glue code are the most common use of scripts."
   ],

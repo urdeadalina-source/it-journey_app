@@ -24,7 +24,7 @@
     "`chmod +x file.sh` makes a script executable so it can run as `./file.sh`.",
     "`$?` holds the exit status of the last command — 0 means success by convention.",
     "Quoting variables (`\"$var\"`) avoids surprises from spaces or empty values.",
-    "Scripts fail silently by default unless you check exit statuses or use `set -e`."
+    "A failed command does not stop the script by default — it keeps going unless you check exit statuses or use `set -e`."
   ],
   "interview_question": "Why does quoting variables matter in a shell script?"
 }

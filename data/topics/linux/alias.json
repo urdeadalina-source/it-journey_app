@@ -22,7 +22,7 @@
   "definition_en": "An alias is a shortcut name for a longer command, defined with `alias name='command'`. It exists only in the current shell unless saved in a startup file like `.bashrc`.",
   "remember": [
     "`alias ll='ls -la'` makes `ll` run that exact command.",
-    "Aliases are shell-only — scripts run by a different interpreter will not see them.",
+    "Aliases are an interactive-shell feature — a script does not expand them, even when it runs the same shell.",
     "An alias can shadow a real command name, which can surprise you when copying commands elsewhere.",
     "`unalias name` removes it for the current session."
   ],

@@ -1,0 +1,7 @@
+# Dependencies for the production container image.
+#
+# requirements.txt is copied over from the development repo by
+# scripts/sync-deploy.sh, so anything deploy-only is pinned here instead —
+# otherwise the next sync would drop it.
+-r requirements.txt
+gunicorn>=26.0.0

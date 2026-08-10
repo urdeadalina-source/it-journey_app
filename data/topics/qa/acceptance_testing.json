@@ -21,7 +21,7 @@
   "what_is_it": "Acceptance testing is the last test level — it checks whether the finished system meets the original business requirements well enough to be accepted and released. User Acceptance Testing (UAT), done by real end users, is its most common form.",
   "definition_en": "Acceptance testing is the last test level — it checks whether the finished system meets the original business requirements well enough to be accepted and released. User Acceptance Testing (UAT), done by real end users, is its most common form.",
   "remember": [
-    "It is the top level of the classic pyramid: unit → integration → system → acceptance.",
+    "It is the top of the classic test levels: unit → integration → system → acceptance.",
     "It checks against the original business requirements, not the code — 'is this what we asked for?'",
     "UAT is its most common form, but acceptance criteria can also come from a contract, a regulation, or an internal sign-off process.",
     "Every earlier test level exists partly so acceptance testing does not surface expensive surprises this late."

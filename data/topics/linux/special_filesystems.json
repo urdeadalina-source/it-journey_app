@@ -17,9 +17,9 @@
     "linux_disk",
     "linux_processes"
   ],
-  "definition_ro": "`/dev`, `/proc` și `/sys` sunt sisteme de fișiere virtuale: expun dispozitive, procese în execuție și setări de kernel/hardware ca fișiere, generate live de kernel, nu stocate pe disc. `/tmp` și `/etc` sunt directoare obișnuite pentru fișiere temporare și configurare.",
-  "what_is_it": "`/dev`, `/proc`, and `/sys` are virtual filesystems: they expose devices, running processes, and kernel/hardware settings as files, generated live by the kernel rather than stored on disk. `/tmp` and `/etc` are ordinary directories for temporary files and configuration.",
-  "definition_en": "`/dev`, `/proc`, and `/sys` are virtual filesystems: they expose devices, running processes, and kernel/hardware settings as files, generated live by the kernel rather than stored on disk. `/tmp` and `/etc` are ordinary directories for temporary files and configuration.",
+  "definition_ro": "`/dev`, `/proc` și `/sys` sunt sisteme de fișiere virtuale: expun dispozitive, procese în execuție și setări de kernel/hardware ca fișiere, generate live de kernel, nu stocate pe disc. `/etc`, în schimb, este un director obișnuit pe disc pentru configurare, iar `/tmp` ține fișiere temporare și este el însuși adesea un tmpfs (în RAM).",
+  "what_is_it": "`/dev`, `/proc`, and `/sys` are virtual filesystems: they expose devices, running processes, and kernel/hardware settings as files, generated live by the kernel rather than stored on disk. `/etc` by contrast is an ordinary on-disk directory for configuration, while `/tmp` holds temporary files and is itself often a RAM-backed tmpfs.",
+  "definition_en": "`/dev`, `/proc`, and `/sys` are virtual filesystems: they expose devices, running processes, and kernel/hardware settings as files, generated live by the kernel rather than stored on disk. `/etc` by contrast is an ordinary on-disk directory for configuration, while `/tmp` holds temporary files and is itself often a RAM-backed tmpfs.",
   "remember": [
     "`/proc/<pid>` holds live info about one running process; `/proc/cpuinfo` and `/proc/meminfo` show live hardware info — reading them does not touch a real disk.",
     "`/dev` files represent devices (`/dev/sda`, `/dev/null`) that programs read and write like files.",

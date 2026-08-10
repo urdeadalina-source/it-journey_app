@@ -29,7 +29,7 @@
   "remember": [
     "`pom.xml` holds coordinates, dependencies, and plugin configuration.",
     "Maven resolves Java libraries from a package repository/registry.",
-    "Common goals: `mvn compile`, `mvn test`, `mvn package`.",
+    "Common lifecycle phases: `mvn compile`, `mvn test`, `mvn package` — a goal is a plugin task like `compiler:compile`.",
     "`mvn package` usually produces a JAR/WAR (or similar) artifact."
   ],
   "interview_question": "What is `pom.xml`, and what does Maven use it for?"

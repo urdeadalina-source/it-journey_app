@@ -1,8 +1,9 @@
 # Public anonymous deployment
 
-The public version runs `app.py` (Flask) — the same entry point used for local
-development. It does not use accounts, profiles, personal notes, progress
-tracking, SQLite, or external services.
+The public version serves `app.py` (Flask) through **gunicorn** inside the
+container — the same application code used for local development, but not the
+Flask development server. It does not use accounts, profiles, personal notes,
+progress tracking, SQLite, or external services.
 
 ## Before deployment
 
@@ -22,7 +23,7 @@ Confirm all of the following before making the app public:
 - You control the router or have selected a tunnel provider if the ISP uses
   CGNAT.
 
-Do not forward router ports or publish Flask directly.
+Do not forward router ports or publish the app's own port directly.
 
 ## Build and local network test
 
@@ -44,7 +45,7 @@ Use a reverse proxy such as Caddy with HTTPS. Copy
 `deploy/Caddyfile.example` to the server only after choosing a domain, replace
 `IT_JOURNEY_DOMAIN`, and set that domain as an environment variable for Caddy.
 
-The Docker Compose file publishes Flask only to `127.0.0.1:5000`. Caddy is
+The Docker Compose file publishes gunicorn only to `127.0.0.1:5000`. Caddy is
 the only service that may accept public HTTPS traffic.
 
 Never expose these paths or services:
@@ -52,7 +53,7 @@ Never expose these paths or services:
 - Docker socket or Docker API
 - SSH to the internet without key-only access and firewall rules
 - `.git/`, `.venv/`, `.env`, backups, logs, or `data/`
-- Flask directly on port 5000
+- The app's own port 5000, bypassing the reverse proxy
 
 ## Operation and rollback
 

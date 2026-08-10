@@ -21,7 +21,7 @@
   "what_is_it": "System testing checks the whole integrated application together, as a finished product, against its overall requirements — not one module or one connection between two parts.",
   "definition_en": "System testing checks the whole integrated application together, as a finished product, against its overall requirements — not one module or one connection between two parts.",
   "remember": [
-    "It sits after integration testing in the classic test-level pyramid: unit → integration → system → acceptance.",
+    "It sits after integration testing in the classic test levels: unit → integration → system → acceptance.",
     "It runs in an environment close to production, checking real user flows and both functional and non-functional requirements.",
     "End-to-end (e2e) tests are a common automated technique for exercising this level, but system testing can also include manual and non-functional checks (performance, security).",
     "A failure here can trace back to any lower layer — it does not pinpoint the broken module the way a unit test does."

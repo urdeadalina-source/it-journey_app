@@ -21,7 +21,7 @@
   "remember": [
     "OpenAPI is the specification (the document format); Swagger is the tooling built on top of it.",
     "Swagger UI renders the spec as a browsable, clickable API page — no separate client needed to try a call.",
-    "The name predates OpenAPI — the Swagger Specification was donated and renamed OpenAPI in 2015.",
+    "The name predates OpenAPI — the Swagger Specification was donated to the OpenAPI Initiative in 2015 and renamed the year after.",
     "Swagger Editor validates and previews an OpenAPI document while you write it."
   ],
   "interview_question": "What is the difference between OpenAPI and Swagger?"

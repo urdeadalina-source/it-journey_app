@@ -23,7 +23,7 @@
   "remember": [
     "Immutable means no append, remove, or item reassignment — `(1, 2)[0] = 9` raises an error.",
     "Functions can return a tuple to hand back several values at once.",
-    "Because tuples cannot change, they can be safely used as dictionary keys where lists cannot.",
+    "Because tuples cannot change, they can serve as dictionary keys where lists cannot — as long as the items inside are immutable too.",
     "Use a tuple for a fixed-shape group of values, a list for a growing collection."
   ],
   "interview_question": "Why would you use a tuple instead of a list?"

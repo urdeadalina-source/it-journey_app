@@ -24,7 +24,7 @@
     "A directory entry is identified by a DN, e.g. `uid=alice,ou=users,dc=example,dc=com`.",
     "Bind (authenticate) and Search (query by filter) are separate, distinct operations.",
     "LDAP directories are optimized for fast reads; they are not meant for frequent writes like a transactional database.",
-    "LDAPS (LDAP over TLS) encrypts the connection; plain LDAP does not."
+    "LDAPS wraps the connection in TLS on its own port (636); StartTLS upgrades a plain LDAP connection on 389 — plain LDAP alone is unencrypted."
   ],
   "interview_question": "What is a DN in LDAP, and how does a bind operation differ from a search operation?"
 }

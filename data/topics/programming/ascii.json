@@ -13,9 +13,9 @@
   "related_topics": [
     "programming_string"
   ],
-  "definition_ro": "ASCII este o codificare de caractere care mapează 128 de caractere — litere engleze, cifre și punctuație de bază — la numerele 0-127, câte un octet fiecare. Unicode/UTF-8 a extins ideea ca să acopere aproape orice sistem de scriere.",
-  "what_is_it": "ASCII is a character encoding that maps 128 characters — English letters, digits, and basic punctuation — to numbers 0-127, one byte each. Unicode/UTF-8 extended this idea to cover virtually every writing system.",
-  "definition_en": "ASCII is a character encoding that maps 128 characters — English letters, digits, and basic punctuation — to numbers 0-127, one byte each. Unicode/UTF-8 extended this idea to cover virtually every writing system.",
+  "definition_ro": "ASCII este o codificare de caractere care mapează 128 de caractere — litere engleze, cifre și punctuație de bază — la numerele 0-127, stocate câte un octet per caracter. Unicode/UTF-8 a extins ideea ca să acopere aproape orice sistem de scriere.",
+  "what_is_it": "ASCII is a character encoding that maps 128 characters — English letters, digits, and basic punctuation — to the numbers 0-127, stored one byte per character. Unicode/UTF-8 extended this idea to cover virtually every writing system.",
+  "definition_en": "ASCII is a character encoding that maps 128 characters — English letters, digits, and basic punctuation — to the numbers 0-127, stored one byte per character. Unicode/UTF-8 extended this idea to cover virtually every writing system.",
   "remember": [
     "Each ASCII character fits in 7 bits (0-127); the capital letter `A` is always code 65.",
     "ASCII has no accented letters or non-Latin scripts — that gap is why Unicode/UTF-8 exists.",
