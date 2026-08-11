@@ -99,6 +99,18 @@ def home():
     )
 
 
+@app.get("/path")
+def path_index():
+    _, _, paths = _catalog()
+    return render_template(
+        "path.html",
+        path=None,
+        path_id=None,
+        paths=paths,
+        lessons=[],
+    )
+
+
 @app.get("/path/<path_id>")
 def path(path_id: str):
     lessons, by_id, paths = _catalog()
@@ -160,7 +172,8 @@ def lesson(lesson_id: str):
         ),
         next_title=by_id[order[index + 1]]["title"] if index + 1 < len(order) else None,
         related=related,
-        home_url=url_for("path", path_id=path_id) if mode == "path" else url_for("home", focus=focus),
+        home_url=url_for("path", path_id=path_id) if mode == "path" else url_for("home"),
+        back_label="Back to learning path" if mode == "path" else "Back to Home",
     )
 
 

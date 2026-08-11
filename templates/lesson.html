@@ -1,6 +1,6 @@
 {% extends "base.html" %}
 {% block content %}
-<a class="back" href="{{ home_url }}">← Back to Home</a>
+<a class="back" href="{{ home_url }}">← {{ back_label }}</a>
 <h1>{{ lesson.title }}</h1>
 <p class="muted">{{ lesson.category }} · ~{{ lesson.estimated_minutes }} min</p>
 <h2>What is it?</h2><div class="info">{{ lesson.what_is_it or lesson.definition_en }}</div>
